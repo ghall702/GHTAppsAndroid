@@ -10,11 +10,13 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularWavyProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment.Companion.CenterHorizontally
@@ -27,6 +29,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.delay
 import org.fdroid.R
 import org.fdroid.download.NetworkState
 import org.fdroid.index.IndexUpdateResult
@@ -35,6 +38,8 @@ import org.fdroid.repo.RepoUpdateProgress
 import org.fdroid.repo.RepoUpdateState
 import org.fdroid.repo.RepoUpdateWorker
 import org.fdroid.ui.FDroidContent
+
+private const val RETRY_DELAY_MILLIS = 20_000L
 
 @Composable
 @OptIn(ExperimentalMaterial3ExpressiveApi::class)
@@ -45,12 +50,10 @@ fun FirstStart(
 ) {
   val context = LocalContext.current
   var override by rememberSaveable { mutableStateOf(false) }
+  var started by remember { mutableStateOf(false) }
+  val error = ((repoUpdateState as? RepoUpdateFinished)?.result as? IndexUpdateResult.Error)?.e
   // reset override on error, so user can press button again for re-try
-  LaunchedEffect(repoUpdateState) {
-    if (repoUpdateState is RepoUpdateFinished && repoUpdateState.result is IndexUpdateResult.Error)
-      override = false
-    // TODO it would be nice to surface normal update errors better and also let the user retry
-  }
+  LaunchedEffect(repoUpdateState) { if (error != null) override = false }
   Column(verticalArrangement = Center, modifier = modifier) {
     if ((!networkState.isOnline || networkState.showWarningDialog) && !override) {
       // offline or metered, not overridden
@@ -70,12 +73,46 @@ fun FirstStart(
         textAlign = TextAlign.Center,
         modifier = Modifier.padding(16.dp).fillMaxWidth(),
       )
-      Button(onClick = { override = true }, modifier = Modifier.align(CenterHorizontally)) {
+      Button(
+        onClick = {
+          started = false
+          override = true
+        },
+        modifier = Modifier.align(CenterHorizontally),
+      ) {
         Text(stringResource(R.string.first_start_button))
+      }
+    } else if (error != null) {
+      // keep trying, in case the problem goes away by itself
+      LaunchedEffect(error) {
+        started = true
+        delay(RETRY_DELAY_MILLIS)
+        RepoUpdateWorker.updateNow(context)
+      }
+      Text(
+        text = stringResource(R.string.ght_first_start_error),
+        textAlign = TextAlign.Center,
+        modifier = Modifier.padding(16.dp).fillMaxWidth(),
+      )
+      Text(
+        text = "${error::class.java.simpleName}: ${error.message?.take(300)}",
+        textAlign = TextAlign.Center,
+        style = MaterialTheme.typography.bodySmall,
+        modifier = Modifier.padding(16.dp).fillMaxWidth(),
+      )
+      Button(
+        onClick = { RepoUpdateWorker.updateNow(context) },
+        modifier = Modifier.align(CenterHorizontally),
+      ) {
+        Text(stringResource(R.string.ght_first_start_retry))
       }
     } else {
       // happy path or user set override
-      LaunchedEffect(Unit) { RepoUpdateWorker.updateNow(context) }
+      LaunchedEffect(Unit) {
+        // when we get back here from the error below, an update is already running
+        if (!started) RepoUpdateWorker.updateNow(context)
+        started = true
+      }
       Text(
         text = stringResource(R.string.first_start_loading),
         textAlign = TextAlign.Center,

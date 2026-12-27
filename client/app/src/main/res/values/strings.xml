@@ -5,6 +5,8 @@
     <string name="app_name_ght" translatable="false">GHT Apps</string>
     <string name="ght_about_title">About GHT Apps</string>
     <string name="ght_about_text">Apps from GEORGEHALLTUITION, kept up to date for you.\n\nGHT Apps is a modified version of the F-Droid client. It is not made, endorsed or supported by F-Droid.</string>
+    <string name="ght_first_start_error">Couldn\'t load the apps. Check the Wi-Fi, and that the tablet\'s date and time are right. Trying again shortly.</string>
+    <string name="ght_first_start_retry">Try again</string>
     <string name="ght_server_key">App server key</string>
     <string name="ght_server_key_enter">Needed to install Microsoft Authenticator</string>
     <string name="ght_server_key_on">Saved. Tap to change it</string>

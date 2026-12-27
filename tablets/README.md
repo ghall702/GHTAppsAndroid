@@ -6,19 +6,23 @@ Written for whoever does the setup, person or AI agent. It is made for Fire tabl
 
 ## Full setup (one command)
 
-For a brand-new tablet, `provision-tablet.sh` does everything in one go, on every tablet plugged in:
+For a brand-new tablet, `provision-tablet.sh` does the core setup on every tablet plugged in:
 
 ```
-tablets/provision-tablet.sh --key-file <file>
+tablets/provision-tablet.sh
 ```
 
-It, per tablet: keeps the Fire keyboard as the input method, disables the Amazon apps listed in `amazon-disable.txt`, installs the **GHT Learn** launcher (from its latest GitHub release) and turns on its lock (accessibility) service, then runs `setup-tablet.sh` for the store, catalogue and key, and finally makes GHT Learn the home screen and opens it.
+It, per tablet: keeps the Fire keyboard as the input method, disables the Amazon apps listed in `amazon-disable.txt`, installs the **GHT Learn** launcher (from its latest GitHub release) and turns on its lock (accessibility) service, makes GHT Learn the home screen and opens it. **The app store and catalogue are not installed by default** — add `--store` for that:
+
+```
+tablets/provision-tablet.sh --store --key-file <file>
+```
 
 - First do the one-time tablet prep in **Steps** below (USB debugging + authorise the cable).
-- `--no-store` skips the store/catalogue step; `--no-debloat` skips disabling Amazon apps; `--launcher-apk <file>` uses a local launcher APK instead of downloading one; `--owner` is passed through to `setup-tablet.sh`.
+- `--store` also installs the GHT Apps store + catalogue via `setup-tablet.sh`; pair it with `--key-file <file>` so our own-server apps (Microsoft Authenticator etc.) install too. `--no-debloat` skips disabling Amazon apps; `--launcher-apk <file>` uses a local launcher APK instead of downloading one; `--owner` is passed through to `setup-tablet.sh`.
 - After it finishes: **change the parent PIN** (long-press the "Let's Learn!" title → Change parent PIN). The default is a placeholder.
 - The Home button still drops to the stripped-down Fire home — stock Fire OS won't let a non-device-owner app own the Home key.
-- **Signing note:** each launcher build is currently signed with a throwaway key, so updating the launcher over an older, differently-signed build fails; the script falls back to uninstall + reinstall (which resets the PIN). A stable release signing key is the proper fix if the launcher will be updated in the field.
+- **Signing:** release builds are signed with a stable key (GitHub Actions secrets `GHT_KEYSTORE_*`; backup in the setter's keeping), so a newer launcher installs cleanly over an older one. A tablet still running an old debug-signed build takes a one-time uninstall + reinstall (which resets the PIN) when it moves to a release-signed build; the script does this automatically.
 
 `setup-tablet.sh` below is the store-only step, and is still useful on its own to add or update apps on tablets that are already set up.
 

@@ -5,14 +5,17 @@
 #   1. keeps the Fire keyboard working and sets it as the input method,
 #   2. disables the Amazon apps listed in tablets/amazon-disable.txt,
 #   3. installs the GHT Learn launcher and turns on its lock (accessibility) service,
-#   4. installs the GHT Apps store + catalogue apps (by calling setup-tablet.sh),
+#   4. (only with --store) installs the GHT Apps store + catalogue apps (via setup-tablet.sh),
 #   5. makes GHT Learn the home screen and opens it.
 #
+# The store/catalogue step is OFF by default. Add --store (with --key-file for Microsoft
+# Authenticator) to include it.
+#
 # Usage:
-#   tablets/provision-tablet.sh --key-file /path/to/mediahub-dl.env
-#   tablets/provision-tablet.sh --key-file FILE --launcher-apk /path/GHTLauncher.apk
-#   tablets/provision-tablet.sh --key-file FILE --no-store      # skip the store/catalogue step
-#   tablets/provision-tablet.sh --key-file FILE --no-debloat    # skip disabling Amazon apps
+#   tablets/provision-tablet.sh                                 # keyboard + debloat + launcher (no store)
+#   tablets/provision-tablet.sh --store --key-file FILE         # ALSO install the GHT Apps store + catalogue
+#   tablets/provision-tablet.sh --launcher-apk /path/GHTLauncher.apk
+#   tablets/provision-tablet.sh --no-debloat                    # skip disabling Amazon apps
 #
 # Each tablet first: factory reset, Wi-Fi connected, USB debugging on, USB cable authorised.
 # Needs: adb, curl (and gh if you want it to fetch the launcher from GitHub releases).
@@ -27,7 +30,7 @@ keyboard=com.amazon.redstone                 # Fire Keyboard — the ONLY input 
 ime="$keyboard/.FireKeyboardService"
 
 launcher_apk=
-do_store=true
+do_store=false   # store/catalogue is opt-in; enable with --store
 do_debloat=true
 pass_args=()   # options forwarded to setup-tablet.sh (e.g. --key-file, --owner)
 
@@ -36,7 +39,8 @@ while [ $# -gt 0 ]; do
     --key-file)     pass_args+=(--key-file "${2:?--key-file needs a file}"); shift ;;
     --owner)        pass_args+=(--owner) ;;
     --launcher-apk) launcher_apk=${2:?--launcher-apk needs a file}; shift ;;
-    --no-store)     do_store=false ;;
+    --store)        do_store=true ;;
+    --no-store)     do_store=false ;;   # accepted for compatibility; this is the default
     --no-debloat)   do_debloat=false ;;
     *) echo "Unknown option: $1" >&2; exit 2 ;;
   esac

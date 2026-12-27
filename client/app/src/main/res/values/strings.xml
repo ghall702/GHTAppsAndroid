@@ -8,7 +8,7 @@
     <string name="ght_first_start_error">Couldn\'t load the apps. Check the Wi-Fi, and that the tablet\'s date and time are right. Trying again shortly.</string>
     <string name="ght_first_start_retry">Try again</string>
     <string name="ght_server_key">App server key</string>
-    <string name="ght_server_key_enter">Needed to install Microsoft Authenticator</string>
+    <string name="ght_server_key_enter">Needed for Microsoft Authenticator and Reading Eggs</string>
     <string name="ght_server_key_on">Saved. Tap to change it</string>
     <string name="ght_server_key_label">Key</string>
     <string name="ght_server_key_wrong">That key isn\'t right.</string>

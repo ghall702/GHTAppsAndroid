@@ -20,7 +20,7 @@ It installs your apps, then keeps them and itself up to date.
 | **GHT Learning Browser** | [GHTLearningBrowserAndroid releases](https://github.com/ghall702/GHTLearningBrowserAndroid/releases), test builds included |
 | **Moodle** | Moodle's official Android download, signed by Moodle |
 | **Aegis Authenticator** | [Aegis releases](https://github.com/beemdevelopment/Aegis/releases). Makes 6-digit sign-in codes without Google services |
-| **Microsoft Authenticator** | Your own server. Listed here, but only tablets with the key can download it |
+| **Microsoft Authenticator**, **Reading Eggs** | Your own server. Listed here, but only tablets with the key can download them |
 
 ## Switch it on (once)
 

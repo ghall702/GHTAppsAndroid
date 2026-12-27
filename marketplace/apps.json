@@ -33,5 +33,10 @@
     "id": "com.azure.authenticator",
     "server": "microsoft-authenticator.apk",
     "signer": "eebd0f16e629af8b8381bfedfdd649605fe90f763f5cb7ba473eb9eef94d9af1"
+  },
+  {
+    "id": "com.blake.readingeggs.android",
+    "server": "reading-eggs.apk",
+    "signer": "c2bd7af31d3f9459fbfb4bcbdaef8e96aa34de707415ecfed2e1fb1d4b1f74d2"
   }
 ]

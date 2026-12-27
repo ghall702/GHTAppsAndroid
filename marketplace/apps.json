@@ -38,5 +38,10 @@
     "id": "com.blake.readingeggs.android",
     "server": "reading-eggs.apk",
     "signer": "c2bd7af31d3f9459fbfb4bcbdaef8e96aa34de707415ecfed2e1fb1d4b1f74d2"
+  },
+  {
+    "id": "com.whiterosemaths.questionstore_pupil",
+    "server": "white-rose-infinity.apk",
+    "signer": "c53ec3eb5af5a11e8d8391d3d41fa498f4bebee399caa3c06456c8446380b128"
   }
 ]

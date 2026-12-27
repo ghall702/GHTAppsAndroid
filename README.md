@@ -20,7 +20,7 @@ It installs your apps, then keeps them and itself up to date.
 | **GHT Learning Browser** | [GHTLearningBrowserAndroid releases](https://github.com/ghall702/GHTLearningBrowserAndroid/releases), test builds included |
 | **Moodle** | Moodle's official Android download, signed by Moodle |
 | **Aegis Authenticator** | [Aegis releases](https://github.com/beemdevelopment/Aegis/releases). Makes 6-digit sign-in codes without Google services |
-| **Microsoft Authenticator**, **Reading Eggs** | Your own server. Listed here, but only tablets with the key can download them |
+| **Microsoft Authenticator**, **Reading Eggs**, **White Rose Infinity** | Your own server. Listed here, but only tablets with the key can download them |
 
 ## Switch it on (once)
 
@@ -53,7 +53,7 @@ If an app's signing key changes, update `signer` here. Android won't update acro
 
 This catalogue is public, so only add apps you may share with anyone.
 
-**Apps on your own server** are listed the same way, but GitHub never publishes the APK. Put the APK on the server next to `microsoft-authenticator.apk`, add its file name to [`server_apps.json`](client/app/src/main/assets/server_apps.json), and use `"server": "<file name>"` instead of `github` and `tag`. To update one, overwrite the file on the server. It must be a single `.apk`.
+**Apps on your own server** are listed the same way, but GitHub never publishes the APK. Put the APK on the server next to `microsoft-authenticator.apk`, with a name like `my-app.apk`, and use `"server": "<file name>"` instead of `github` and `tag`. To update one, overwrite the file on the server. It must be a single `.apk`.
 
 ## For developers
 

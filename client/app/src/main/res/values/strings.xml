@@ -7,8 +7,23 @@
     <string name="ght_about_text">Apps from GEORGEHALLTUITION, kept up to date for you.\n\nGHT Apps is a modified version of the F-Droid client. It is not made, endorsed or supported by F-Droid.</string>
     <string name="ght_first_start_error">Couldn\'t load the apps. Check the Wi-Fi, and that the tablet\'s date and time are right. Trying again shortly.</string>
     <string name="ght_first_start_retry">Try again</string>
+    <string name="ght_update_check">Check for updates</string>
+    <string name="ght_update_checking">Checking for updates…</string>
+    <string name="ght_update_none">Everything is up to date</string>
+    <string name="ght_update_unknown">Not checked for updates yet</string>
+    <string name="ght_update_failed">Couldn\'t check for updates. Check the Wi-Fi and try again.</string>
+    <string name="ght_update_store_ready">A new version of GHT Apps is ready</string>
+    <string name="ght_update_store">Update GHT Apps</string>
+    <string name="ght_update_store_busy">Updating GHT Apps. It closes when it\'s done, so open it again.</string>
+    <string name="ght_update_apps_busy">Installing…</string>
+    <string name="ght_update_version">GHT Apps version %1$s</string>
+    <string name="ght_update_last">Last checked: %1$s</string>
+    <plurals name="ght_update_apps_ready">
+        <item quantity="one">%1$d app update is ready</item>
+        <item quantity="other">%1$d app updates are ready</item>
+    </plurals>
     <string name="ght_server_key">App server key</string>
-    <string name="ght_server_key_enter">Needed for Microsoft Authenticator and Reading Eggs</string>
+    <string name="ght_server_key_enter">Needed for some apps, like Microsoft Authenticator</string>
     <string name="ght_server_key_on">Saved. Tap to change it</string>
     <string name="ght_server_key_label">Key</string>
     <string name="ght_server_key_wrong">That key isn\'t right.</string>

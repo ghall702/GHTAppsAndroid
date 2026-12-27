@@ -60,6 +60,7 @@ fun MyApps(
   onAppItemClick: (String) -> Unit,
   onNav: (NavKey) -> Unit,
   modifier: Modifier = Modifier,
+  updateCard: @Composable () -> Unit = {},
 ) {
   val myAppsModel = myAppsInfo.model
   // Ask user to confirm appToConfirm whenever it changes and we are in STARTED state.
@@ -176,6 +177,7 @@ fun MyApps(
         lazyListState = lazyListState,
         onAppItemClick = onAppItemClick,
         paddingValues = paddingValues,
+        updateCard = updateCard,
       )
     }
   }

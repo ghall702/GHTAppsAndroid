@@ -50,6 +50,7 @@ fun MyAppsList(
   onAppItemClick: (String) -> Unit,
   paddingValues: PaddingValues,
   modifier: Modifier = Modifier,
+  updateCard: @Composable () -> Unit = {},
 ) {
   val updatableApps = myAppsInfo.model.appUpdates
   val installingApps = myAppsInfo.model.installingApps
@@ -75,6 +76,9 @@ fun MyAppsList(
     modifier =
       modifier.then(if (currentPackageName == null) Modifier else Modifier.selectableGroup()),
   ) {
+    if (!myAppsInfo.model.isSearching) {
+      item(key = "updateCard", contentType = "updateCard") { updateCard() }
+    }
     // Updates header with Update all button
     if (
       updatableApps != null &&

@@ -27,7 +27,7 @@ import org.fdroid.settings.SettingsConstants
 import org.fdroid.settings.SettingsManager
 import org.fdroid.updates.UpdatesManager
 
-private const val MIN_UPDATE_INTERVAL_MILLIS = 15_000
+internal const val MIN_UPDATE_INTERVAL_MILLIS = 15_000
 private const val MAX_UPDATE_INTERVAL_MILLIS = 12 * 60 * 60 * 1000L // 12 hours
 
 @Singleton

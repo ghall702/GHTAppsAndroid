@@ -22,8 +22,10 @@ fun DiscoverContent(
   onAppTap: (AppDiscoverItem) -> Unit,
   onNav: (NavKey) -> Unit,
   modifier: Modifier = Modifier,
+  updateCard: @Composable () -> Unit = {},
 ) {
   Column(verticalArrangement = spacedBy(18.dp), modifier = modifier) {
+    updateCard()
     AnimatedVisibility(discoverModel.newApps.isNotEmpty()) {
       val listNew = AppListType.New(stringResource(R.string.app_list_new))
       AppCarousel(

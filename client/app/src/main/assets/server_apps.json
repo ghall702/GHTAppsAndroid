@@ -1,4 +1,4 @@
 {
   "address": "https://mediahub-lm-1.georgehalltuition.com/dl",
-  "files": ["microsoft-authenticator.apk", "reading-eggs.apk"]
+  "checkFile": "microsoft-authenticator.apk"
 }

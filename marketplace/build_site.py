@@ -68,6 +68,9 @@ def download(app, target):
         key, published = os.environ.get("GHT_SERVER_KEY"), None
         if not key:
             return None
+        if not re.fullmatch(r"[a-z0-9-]+\.apk", app["server"]):
+            # The store tells these files from the public ones, <app ID>_<version code>.apk, by their name.
+            raise SystemExit(f"{app['id']}: name the file on the server like my-app.apk")
         url = f"{SERVER}/{app['server']}"
     elif "github" in app:
         asset = newest_release(app["github"], app["tag"], app.get("test_builds", False))

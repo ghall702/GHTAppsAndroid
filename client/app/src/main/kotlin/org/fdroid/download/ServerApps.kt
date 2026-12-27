@@ -18,10 +18,18 @@ import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 
-/** The APKs that are listed in our catalogue, but downloaded from our own server with a key. */
+/**
+ * The APKs that are listed in our catalogue, but downloaded from our own server with a key.
+ *
+ * marketplace/build_site.py names public APKs `<app ID>_<version code>.apk`, and never gives a file
+ * on the server such a name. So new ones work without updating the store first.
+ *
+ * @property checkFile a file on the server, for checking whether a key is right
+ */
 @Serializable
-data class ServerAppsConfig(val address: String, val files: Set<String>) {
-  fun has(fileName: String): Boolean = fileName.removePrefix("/") in files
+data class ServerAppsConfig(val address: String, val checkFile: String) {
+  fun has(fileName: String): Boolean =
+    fileName.endsWith(".apk") && !fileName.contains(PUBLIC_APK_NAME)
 
   /** Sends downloads of our server's files there, and the key nowhere else. */
   fun redirect(request: DownloadRequest, key: String?): DownloadRequest =
@@ -36,6 +44,10 @@ data class ServerAppsConfig(val address: String, val files: Set<String>) {
     } else {
       request
     }
+
+  private companion object {
+    val PUBLIC_APK_NAME = Regex("_[0-9]+\\.apk$")
+  }
 }
 
 enum class KeyResult {
@@ -69,7 +81,7 @@ class ServerApps @Inject constructor(@ApplicationContext context: Context) {
   suspend fun checkAndSave(newKey: String): KeyResult =
     withContext(Dispatchers.IO) {
       try {
-        val url = URL("${config.address}/${config.files.first()}")
+        val url = URL("${config.address}/${config.checkFile}")
         val connection = url.openConnection() as HttpURLConnection
         try {
           connection.requestMethod = "HEAD"

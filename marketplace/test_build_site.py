@@ -52,11 +52,15 @@ class Signers(unittest.TestCase):
 
 
 class ServerApps(unittest.TestCase):
-    def test_the_store_knows_which_files_are_on_the_server(self):
+    def test_the_file_for_checking_keys_is_on_the_server(self):
         here = Path(build_site.__file__).parent
         apps = json.loads((here / "apps.json").read_text())
         client = json.loads((here.parent / "client/app/src/main/assets/server_apps.json").read_text())
-        self.assertEqual(sorted(client["files"]), sorted(a["server"] for a in apps if "server" in a))
+        self.assertIn(client["checkFile"], [a.get("server") for a in apps])
+
+    def test_refuses_names_the_store_would_take_for_public_apps(self):
+        with mock.patch.dict("os.environ", GHT_SERVER_KEY="k"):
+            self.assertRaises(SystemExit, build_site.download, {"id": "a.b", "server": "my-app_12.apk"}, None)
 
     def test_never_publishes_the_apk(self):
         with tempfile.TemporaryDirectory() as temp:

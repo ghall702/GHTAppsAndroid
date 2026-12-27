@@ -8,6 +8,7 @@ import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavKey
 import org.fdroid.ui.navigation.NavigationKey
 import org.fdroid.ui.navigation.Navigator
+import org.fdroid.ui.updatecard.UpdateCard
 
 @OptIn(ExperimentalMaterial3AdaptiveApi::class)
 fun EntryProviderScope<NavKey>.myAppsEntry(navigator: Navigator, isBigScreen: Boolean) {
@@ -33,6 +34,7 @@ fun EntryProviderScope<NavKey>.myAppsEntry(navigator: Navigator, isBigScreen: Bo
         }
       },
       onNav = { navKey -> navigator.navigate(navKey) },
+      updateCard = { UpdateCard(showUpdateAll = false, onUpdating = {}) },
     )
   }
 }

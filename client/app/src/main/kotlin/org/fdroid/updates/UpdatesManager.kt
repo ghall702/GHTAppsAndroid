@@ -154,4 +154,10 @@ constructor(
     val appsToUpdate = updates.value ?: updates.firstOrNull() ?: return
     updateInstaller.updateAll(appsToUpdate, canAskPreApprovalNow)
   }
+
+  /** Updates only this app, after the user asked for it. */
+  suspend fun updateOwnApp() {
+    val update = updates.value?.find { it.packageName == context.packageName } ?: return
+    updateInstaller.updateAll(listOf(update), true)
+  }
 }

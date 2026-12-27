@@ -43,6 +43,7 @@ fun Discover(
   onAppTap: (AppDiscoverItem) -> Unit,
   onNav: (NavKey) -> Unit,
   modifier: Modifier = Modifier,
+  updateCard: @Composable () -> Unit = {},
 ) {
   val scrollBehavior = enterAlwaysScrollBehavior(rememberTopAppBarState())
   Scaffold(
@@ -91,6 +92,7 @@ fun Discover(
           onListTap = onListTap,
           onAppTap = onAppTap,
           onNav = onNav,
+          updateCard = updateCard,
           modifier =
             Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(paddingValues),
         )

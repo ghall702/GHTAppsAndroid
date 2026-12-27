@@ -9,7 +9,7 @@ Written for whoever does the setup, person or AI agent. It is made for Fire tabl
 1. On the tablet: **Settings → Device Options → About**, tap the serial number seven times, then turn on **USB debugging** in Developer Options.
 2. Plug it in, accept the prompt on its screen, and check `adb devices` lists it.
 3. Run `tablets/setup-tablet.sh`. It installs the store, lets it install apps, and installs every app that anyone may download. Any APKs in `tablets/apks/` (git ignores them) are installed too.
-4. For Microsoft Authenticator and Reading Eggs too, add `--key-file` with the file that holds `MEDIAHUB_DL_KEY`. The script installs them and gives the store the key, so it can fetch updates. Don't commit or print that file. The key can also be typed in, under **Settings → App server key** in the store.
+4. For the apps on our own server too (Microsoft Authenticator, Reading Eggs and White Rose Infinity), add `--key-file` with the file that holds `MEDIAHUB_DL_KEY`. The script installs them and gives the store the key, so it can fetch updates. Don't commit or print that file. The key can also be typed in, under **Settings → App server key** in the store.
 
 ## Updates without tapping Install
 
@@ -32,7 +32,7 @@ Allow these packages, or installing and updating will be blocked:
 | Package | Why |
 | --- | --- |
 | `com.georgehalltuition.apps` | The store |
-| `com.georgehalltuition.library`, `com.georgehalltuition.browser`, `com.moodle.moodlemobile`, `com.beemdevelopment.aegis`, `com.azure.authenticator`, `com.blake.readingeggs.android` | The apps |
+| `com.georgehalltuition.library`, `com.georgehalltuition.browser`, `com.moodle.moodlemobile`, `com.beemdevelopment.aegis`, `com.azure.authenticator`, `com.blake.readingeggs.android`, `com.whiterosemaths.questionstore_pupil` | The apps |
 | `com.android.packageinstaller` or `com.google.android.packageinstaller` | The Install prompt. Check which one the tablet has |
 
 The store can't be used to add other app sources, but the launcher should still block the browser, Amazon Appstore and Settings.

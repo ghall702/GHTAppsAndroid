@@ -6,7 +6,7 @@ import org.fdroid.IndexFile
 import org.junit.Test
 
 class ServerAppsTest {
-  private val config = ServerAppsConfig("https://server.example/dl", setOf("secret.apk"))
+  private val config = ServerAppsConfig("https://server.example/dl", "check.apk")
   private val public = Mirror("https://public.example/repo")
 
   private fun request(fileName: String) =
@@ -40,8 +40,10 @@ class ServerAppsTest {
 
   @Test
   fun testKeyIsNotSentAnywhereElse() {
-    val request = request("/other.apk")
-    assertEquals(request, config.redirect(request, "key"))
-    assertNull(request.bearerToken)
+    listOf("/com.example.app_12.apk", "/index-v2.json", "/entry.jar", "/a.b/en-US/icon_x=.png").forEach {
+      val request = request(it)
+      assertEquals(request, config.redirect(request, "key"))
+      assertNull(request.bearerToken)
+    }
   }
 }

@@ -1,0 +1,14 @@
+Categories:
+  - Printing & PDF
+License: Proprietary
+AuthorName: Seiko Epson
+WebSite: https://www.epson.com/
+
+Name: Epson Print Enabler
+Summary: Print to Epson printers
+Description: |-
+    Lets the tablet print over Wi-Fi to Epson printers. There is nothing to open:
+    choose Print in another app and pick the printer.
+
+    This is Seiko Epson's own app, unchanged. If it won't download, the tablet needs
+    its key: Settings, then App server key.

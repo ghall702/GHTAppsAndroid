@@ -79,5 +79,30 @@
     "id": "me.zhanghai.android.files",
     "fdroid": true,
     "signer": "9c22a742fa200c85bafbc9924a02ddc8f3a0b975d4d7b5a8da21d7cf34ce2b20"
+  },
+  {
+    "id": "com.microsoft.office.word",
+    "server": "microsoft-word.apk",
+    "signer": "b925136f3ea7c0a1951690a1ab313910da81f40994a85342ec622888f1287051"
+  },
+  {
+    "id": "com.microsoft.office.powerpoint",
+    "server": "microsoft-powerpoint.apk",
+    "signer": "b925136f3ea7c0a1951690a1ab313910da81f40994a85342ec622888f1287051"
+  },
+  {
+    "id": "org.mopria.printplugin",
+    "server": "mopria-print-service.apk",
+    "signer": "f04365a801bad9c665e0a7a6c193e31ad5dc9251b12a2d87b3fe49f782b1281b"
+  },
+  {
+    "id": "com.hp.android.printservice",
+    "server": "hp-print-service.apk",
+    "signer": "794015a7d3a5bce86f7fcd5eef80bcdca4069c67b48b7798ce00d4658fd0154d"
+  },
+  {
+    "id": "com.epson.mobilephone.android.epsonprintserviceplugin",
+    "server": "epson-print-enabler.apk",
+    "signer": "7f5788e9ac075e711689b4b2b7fc29a51b85aa19d9b724c0da1a3930af1ff620"
   }
 ]

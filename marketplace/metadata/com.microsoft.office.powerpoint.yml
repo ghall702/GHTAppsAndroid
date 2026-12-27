@@ -1,0 +1,15 @@
+Categories:
+  - Writing
+License: Proprietary
+AuthorName: Microsoft
+WebSite: https://www.microsoft.com/microsoft-365/powerpoint
+
+Name: Microsoft PowerPoint
+Summary: Make, edit and show presentations
+Description: |-
+    Sign in with a Microsoft account to edit and save presentations.
+
+    Needs Android 10 or newer.
+
+    This is Microsoft's own app, unchanged. If it won't download, the tablet needs
+    its key: Settings, then App server key.

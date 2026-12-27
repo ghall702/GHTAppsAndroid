@@ -1,0 +1,15 @@
+Categories:
+  - Writing
+License: Proprietary
+AuthorName: Microsoft
+WebSite: https://www.microsoft.com/microsoft-365/word
+
+Name: Microsoft Word
+Summary: Read, write and edit documents
+Description: |-
+    Sign in with a Microsoft account to edit and save documents.
+
+    Needs Android 10 or newer.
+
+    This is Microsoft's own app, unchanged. If it won't download, the tablet needs
+    its key: Settings, then App server key.

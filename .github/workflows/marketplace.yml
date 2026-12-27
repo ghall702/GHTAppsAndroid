@@ -58,6 +58,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
       - name: Test
         working-directory: client
+        env:
+          # Robolectric downloads Android itself, and Maven Central often turns GitHub's machines away.
+          JAVA_TOOL_OPTIONS: -Drobolectric.dependency.repo.url=https://maven-central.storage-download.googleapis.com/maven2
         run: ./gradlew :app:testBasicDefaultDebugUnitTest
       - name: Build the signed store
         working-directory: client

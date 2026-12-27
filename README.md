@@ -21,7 +21,7 @@ It installs your apps, then keeps them and itself up to date.
 | **Moodle** | Moodle's official Android download, signed by Moodle |
 | **Aegis Authenticator** | [Aegis releases](https://github.com/beemdevelopment/Aegis/releases). Makes 6-digit sign-in codes without Google services |
 | **PDF Reader** (MuPDF mini), **PDF Scanner** (Folio), **Print tools**, **Camera** and **Gallery** (Fossify), **QR Scanner**, **Files** (Material Files) | [F-Droid](https://f-droid.org/) |
-| **Microsoft Authenticator**, **Reading Eggs**, **White Rose Infinity** | Your own server. Listed here, but only tablets with the key can download them |
+| **Microsoft Authenticator**, **Word** and **PowerPoint**, **Reading Eggs**, **White Rose Infinity**, and the **Mopria**, **HP** and **Epson** printer apps | Your own server. Listed here, but only tablets with the key can download them |
 
 ## Switch it on (once)
 

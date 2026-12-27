@@ -1,0 +1,14 @@
+Categories:
+  - Printing & PDF
+License: Proprietary
+AuthorName: Mopria Alliance
+WebSite: https://mopria.org/
+
+Name: Mopria Print Service
+Summary: Print to most makes of printer
+Description: |-
+    Lets the tablet print over Wi-Fi to most printers. There is nothing to open:
+    choose Print in another app and pick the printer.
+
+    This is Mopria Alliance's own app, unchanged. If it won't download, the tablet needs
+    its key: Settings, then App server key.

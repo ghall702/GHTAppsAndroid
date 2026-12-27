@@ -2,6 +2,15 @@
 <resources>
 
     <!-- The Android strings follow the Material Design writing style: https://m3.material.io/foundations/content-design and https://m1.material.io/style/writing.html The guidelines are only available in English, but they are intended to apply to all languages. -->
+    <string name="app_name_ght" translatable="false">GHT Apps</string>
+    <string name="ght_about_title">About GHT Apps</string>
+    <string name="ght_about_text">Apps from GEORGEHALLTUITION, kept up to date for you.\n\nGHT Apps is a modified version of the F-Droid client. It is not made, endorsed or supported by F-Droid.</string>
+    <string name="ght_private_apps">Private apps</string>
+    <string name="ght_private_apps_enter">Enter access code</string>
+    <string name="ght_private_apps_on">Unlocked. Tap to change the access code</string>
+    <string name="ght_private_apps_code">Access code</string>
+    <string name="ght_private_apps_wrong">That code isn\'t right.</string>
+    <string name="ght_private_apps_offline">Couldn\'t reach the server. Check the Wi-Fi and try again.</string>
     <string name="app_name_full">F-Droid</string>
     <string name="app_name_basic">F-Droid Basic</string>
     <!-- The app name of nightly builds, shortened to fit reduced space for app names -->
@@ -258,7 +267,7 @@
     <string name="clear_search">Clear search</string>
     <string name="sort_search">Sort search</string>
 
-    <string name="repo_intro">A repository is an additional source of apps. Third-party ones you add here have different standards than those providing apps built by F-Droid itself.\n\nPlease ensure that the repository you are adding is trustworthy.</string>
+    <string name="repo_intro">A repository is an additional source of apps. Third-party ones you add here have different standards than those providing apps built by GHT Apps itself.\n\nPlease ensure that the repository you are adding is trustworthy.</string>
     <string name="repo_scan_qr_code">Scan QR code</string>
     <string name="repo_state_fetching">Fetching repository…</string>
     <string name="repo_state_adding">Adding repository…</string>
@@ -511,8 +520,8 @@
     <string name="theme_dark">Dark</string>
     <string name="theme_follow_system">Follow system</string>
 
-    <string name="crash_dialog_title">F-Droid has crashed</string>
-    <string name="crash_dialog_title_old">F-Droid had crashed</string>
+    <string name="crash_dialog_title">GHT Apps has crashed</string>
+    <string name="crash_dialog_title_old">GHT Apps had crashed</string>
 
     <string name="crash_report_text">An unexpected error occurred.
         This is not your fault.

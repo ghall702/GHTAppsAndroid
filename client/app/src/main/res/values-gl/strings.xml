@@ -93,7 +93,7 @@
     <string name="menu_settings">Axustes</string>
     <string name="main_menu__categories">Categorías</string>
     <string name="main_menu__swap_nearby">Próximo</string>
-    <string name="crash_dialog_title">O F-Droid quebrou</string>
+    <string name="crash_dialog_title">O GHT Apps quebrou</string>
     <string name="notification_title_single_update_available">Actualización dispoñíbel</string>
     <string name="notification_title_summary_install_error">A instalación fallou</string>
     <string name="by_author_format">por %s</string>
@@ -382,7 +382,7 @@
     <string name="repo_basic_auth_title">Autenticación básica</string>
     <string name="repo_has_update_error">Erros de actualización</string>
     <string name="repo_has_update_error_intro">Ocorreu un erro ao actualizar este repositorio:</string>
-    <string name="crash_dialog_title_old">F-Droid trabouse</string>
+    <string name="crash_dialog_title_old">GHT Apps trabouse</string>
     <string name="crash_report_text">Ocorreu un erro inesperado. Non é a túa culpa. Queres mandar un e-mail cos detalles para nos axudar a resolver o problema?</string>
     <string name="crash_report_comment_hint">Cóntanos que pasou xusto antes de se trabar</string>
     <string name="crash_report_button_send">Enviar reporte</string>

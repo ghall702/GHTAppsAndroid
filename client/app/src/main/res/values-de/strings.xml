@@ -93,7 +93,7 @@
     <string name="swap_join_same_wifi_desc">Um über WLAN zu tauschen, musst du dich im selben Netzwerk befinden. Wenn du keinen gemeinsamen Netzwerkzugang hast, kann einer von euch einen WLAN-Hotspot einrichten.</string>
     <string name="swap_nearby">Direktübertragung</string>
     <string name="about_license">Lizenz</string>
-    <string name="crash_dialog_title">F-Droid ist abgestürzt</string>
+    <string name="crash_dialog_title">GHT Apps ist abgestürzt</string>
     <string name="menu_email">Eine E-Mail an den Autor senden</string>
     <string name="swap_stopping_wifi">WLAN anhalten …</string>
     <string name="install_error_notify_title">Fehler beim Installieren von %s</string>
@@ -184,7 +184,7 @@
     <string name="repo_exists">Diese Paketquelle wurde bereits hinzugefügt.</string>
     <string name="swap_banner_message">Zum Tausch von Apps aktiviere dein WLAN und verbinde dich mit demselben Netzwerk wie dein Freund.</string>
     <string name="repo_invalid">Ungültiges Repository. \n \nKontaktiere die Maintainer und teile ihnen das Problem mit.</string>
-    <string name="repo_intro">Ein Repository ist eine zusätzliche Quelle für Apps. Apps von Drittanbietern, die du hier hinzufügst, haben andere Standards als die von F-Droid selbst bereitgestellten Apps.\n\nBitte stelle sicher, dass das Repository, das du hinzufügst, vertrauenswürdig ist.</string>
+    <string name="repo_intro">Ein Repository ist eine zusätzliche Quelle für Apps. Apps von Drittanbietern, die du hier hinzufügst, haben andere Standards als die von GHT Apps selbst bereitgestellten Apps.\n\nBitte stelle sicher, dass das Repository, das du hinzufügst, vertrauenswürdig ist.</string>
     <string name="repo_enter_url">Repository-URL manuell eingeben</string>
     <string name="nearby_splace__external_storage_permission_button">Probieren</string>
     <string name="nearby_splach__external_storage_permission_explainer">F-Droid kann auf der SD-Karte nach Paketquellen und Spiegelservern suchen, benötigt dafür aber deine Erlaubnis.</string>
@@ -248,7 +248,7 @@
         <item quantity="one">%1$d Aktualisierung verfügbar</item>
         <item quantity="other">%1$d Aktualisierungen verfügbar</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid ist abgestürzt</string>
+    <string name="crash_dialog_title_old">GHT Apps ist abgestürzt</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
     <string name="call_to_action_keepandroidopen">F-Droid ist in Gefahr. Google ändert die Art und Weise, wie du Apps auf deinem Gerät installierst. Wir brauchen deine Hilfe.</string>

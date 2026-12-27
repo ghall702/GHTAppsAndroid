@@ -1,0 +1,18 @@
+Categories:
+  - Security
+License: GPL-3.0-only
+AuthorName: Beem Development
+WebSite: https://getaegis.app/
+SourceCode: https://github.com/beemdevelopment/Aegis
+IssueTracker: https://github.com/beemdevelopment/Aegis/issues
+
+Name: Aegis Authenticator
+Summary: 6-digit sign-in codes, kept in an encrypted vault
+Description: |-
+    Makes the 6-digit codes you need to sign in. Works offline and without
+    Google services.
+
+    Tap +, scan the QR code from the account you're adding, and you're done.
+    Works with Microsoft 365, Google and most other accounts.
+
+    This is Aegis's own app, unchanged and signed by its developer.

@@ -95,7 +95,7 @@
     <string name="menu_settings">Ustawienia</string>
     <string name="about_license">Licencja</string>
     <string name="menu_email">Wyślij e-mail do autora</string>
-    <string name="crash_dialog_title">F-Droid uległ awarii</string>
+    <string name="crash_dialog_title">GHT Apps uległ awarii</string>
     <string name="swap_stopping_wifi">Zatrzymywanie Wi-Fi…</string>
     <string name="install_error_notify_title">Błąd podczas instalacji %s</string>
     <string name="installing">Instalowanie…</string>
@@ -181,7 +181,7 @@
     <string name="swap_banner_message">Aby zamienić aplikacje, włącz Wi-Fi i połącz się z tą samą siecią co druga osoba.</string>
     <string name="turn_on_wifi">Włącz Wi-Fi</string>
     <string name="repo_add_new_title">Dodaj repozytorium</string>
-    <string name="repo_intro">Repozytorium jest dodatkowym źródłem aplikacji. Dodane tutaj aplikacje innych firm mają inne standardy niż te dostarczające aplikacje zbudowane przez samego F-Droid.
+    <string name="repo_intro">Repozytorium jest dodatkowym źródłem aplikacji. Dodane tutaj aplikacje innych firm mają inne standardy niż te dostarczające aplikacje zbudowane przez samego GHT Apps.
 \n
 \nUpewnij się, że dodawane przez Ciebie repozytorium jest godne zaufania.</string>
     <string name="repo_state_fetching">Pobieranie repozytorium…</string>
@@ -260,7 +260,7 @@
         <item quantity="many">%1$d dostępnych aktualizacji</item>
         <item quantity="other">%1$d dostępnych aktualizacji</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid uległ awarii</string>
+    <string name="crash_dialog_title_old">GHT Apps uległ awarii</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
     <string name="call_to_action_keepandroidopen">F-Droid jest zagrożony. Google zmienia sposób, w jaki instalujesz aplikacje na swoim urządzeniu. Potrzebujemy Twojej pomocy.</string>

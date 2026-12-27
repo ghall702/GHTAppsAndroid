@@ -39,7 +39,7 @@
     <string name="repo_details">Saugykla</string>
     <string name="wifi">Wi-Fi</string>
     <string name="swap_send_fdroid">Nusiųsti F-Droid</string>
-    <string name="crash_dialog_title">F-Droid užstrigo</string>
+    <string name="crash_dialog_title">GHT Apps užstrigo</string>
     <string name="notification_title_single_update_available">Yra prieinamas atnaujinimas</string>
     <string name="notification_title_summary_install_error">Įdiegimas nepavyko</string>
     <string name="SignatureMismatch">Ši nauja versija pasirašyta kitu raktu palyginus su praeitu. Norėdami ją įdiegti, Jūs turite pašalinti senąją versiją. Atlikite tai ir tada bandykite dar kartą. (Įspėjame, kad ištrynus programėlę, jo duomenys tai pat bus pašalinti, būkite atsargūs)</string>
@@ -201,7 +201,7 @@
     <string name="menu_share_apk">Bendrinti APK failą</string>
     <string name="useDnsCache">Naudoti DNS podėlį</string>
     <string name="app_details_repository_preferred">(pageidaujama)</string>
-    <string name="repo_intro">Saugykla yra papildomas programėlių šaltinis. Čia jūsų pridedamos trečiųjų šalių programėlės yra kitokių standartų nei tos, kurias teikia F-Droid.\n\nĮsitikinkite, kad pridedama saugykla yra patikima.</string>
+    <string name="repo_intro">Saugykla yra papildomas programėlių šaltinis. Čia jūsų pridedamos trečiųjų šalių programėlės yra kitokių standartų nei tos, kurias teikia GHT Apps.\n\nĮsitikinkite, kad pridedama saugykla yra patikima.</string>
     <string name="repo_exists">Ši saugykla jau buvo pridėta.</string>
     <string name="repo_disable_warning_button">Išjungti</string>
     <string name="nearby_splach__external_storage_permission_explainer">F-Droid gali atlikti saugyklų ir tinklaviečių paiešką jūsų SD kortelėje, bet tam reikia jūsų leidimo.</string>
@@ -301,7 +301,7 @@
     <string name="repo_basicauth_username">Naudotojo vardas</string>
     <string name="repo_basicauth_password">Slaptažodis</string>
     <string name="repo_basicauth_edit">Įrašyti pakeitimus</string>
-    <string name="crash_dialog_title_old">F-Droid užstrigo</string>
+    <string name="crash_dialog_title_old">GHT Apps užstrigo</string>
     <string name="crash_report_comment_hint">Papasakokite, kas nutiko prieš strigtį</string>
     <string name="crash_report_save">Įrašyti strigties ataskaitą kaip failą</string>
     <string name="crash_report_saved">Ataskaita įrašyta į failą</string>

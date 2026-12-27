@@ -89,7 +89,7 @@
     <string name="theme_light">Lys</string>
     <string name="theme_dark">Mørk</string>
     <string name="menu_email">Send en e-mail til udvikleren</string>
-    <string name="crash_dialog_title">F-Droid er gået ned</string>
+    <string name="crash_dialog_title">GHT Apps er gået ned</string>
     <string name="swap_stopping_wifi">Stopper Wi-Fi…</string>
     <string name="install_error_notify_title">Fejl ved installation af %s</string>
     <string name="installing">Installerer…</string>
@@ -211,7 +211,7 @@
     <string name="copied_to_clipboard">Kopieret til udklipsholder</string>
     <string name="paste">Indsæt</string>
     <string name="swap_connection_indexv0_error">Du forsøger at forbinde til nogen med en forældet version af F-Droid. For at oprette forbindelse skal de opdatere deres F-Droid-app. De kan bruge udveksling til at opdatere den fra dig.</string>
-    <string name="repo_intro">Et repository er en ekstra kilde til apps. De tredjeparter, du tilføjer her, har andre standarder end dem, der leverer apps udviklet af selve F-Droid.\n\nSørg venligst for, at det repository, du tilføjer, er pålideligt.</string>
+    <string name="repo_intro">Et repository er en ekstra kilde til apps. De tredjeparter, du tilføjer her, har andre standarder end dem, der leverer apps udviklet af selve GHT Apps.\n\nSørg venligst for, at det repository, du tilføjer, er pålideligt.</string>
     <string name="ipfsgw_add_add">Tilføj</string>
     <string name="auto_update_time">Tidligste næste opdatering: %s</string>
     <string name="ipfsgw_add_title">Tilføj IPFS-gateway</string>
@@ -283,7 +283,7 @@
     <string name="whats_new_title">Nyheder</string>
     <string name="category_group_storage">Filer &amp; Lagring</string>
     <string name="category_group_misc">Diverse</string>
-    <string name="crash_dialog_title_old">F-Droid er brudt sammen</string>
+    <string name="crash_dialog_title_old">GHT Apps er brudt sammen</string>
     <string name="call_to_action_keepandroidopen">F-Droid er truet. Google ændrer hvordan du kan installere apps på din enhed. Vi har brug for din hjælp.</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org</string>
     <string name="ipfsgw_summary_new">Hent apps ved brug af IPFS-webendpoints</string>

@@ -92,7 +92,7 @@
     <string name="swap_qr_isnt_for_swap">QR-koden du skannade verkar inte vara avsedd för apputbyte.</string>
     <string name="theme_light">Ljust</string>
     <string name="theme_dark">Mörkt</string>
-    <string name="crash_dialog_title">F-Droid har kraschat</string>
+    <string name="crash_dialog_title">GHT Apps har kraschat</string>
     <string name="swap_nearby">Byt appar i närheten</string>
     <string name="install_error_notify_title">Fel vid installation av %s</string>
     <string name="installing">Installerar…</string>
@@ -192,7 +192,7 @@
     <string name="repo_num_apps_button">Visa apparna</string>
     <string name="paste">Klistra in</string>PluralsCandidate
 
-    <string name="repo_intro">Ett förråd är en källa till ytterligare appar. Tredjepartsförråd som du lägger till här kan följa andra standarder än förråden med appar som byggts av F-Droid.\n\nKontrollera att förrådet du lägger till är tillförlitligt.</string>
+    <string name="repo_intro">Ett förråd är en källa till ytterligare appar. Tredjepartsförråd som du lägger till här kan följa andra standarder än förråden med appar som byggts av GHT Apps.\n\nKontrollera att förrådet du lägger till är tillförlitligt.</string>
     <string name="swap_connection_indexv0_error">Du försöker ansluta till någon som använder en föråldrad version av F-Droid. Personen måste uppdatera F-Droid för att ni ska kunna ansluta. Apputbytesfunktionen kan användas för att hämta uppdateringen från dig.</string>
     <string name="useDnsCache">Använd DNS-cache</string>
     <string name="useDnsCacheSummary">Använd cachelagrade resultat för att minska antalet DNS-förfrågningar.</string>
@@ -249,7 +249,7 @@
         <item quantity="one">%1$d uppdatering tillgänglig</item>
         <item quantity="other">%1$d uppdateringar tillgängliga</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid har kraschat</string>
+    <string name="crash_dialog_title_old">GHT Apps har kraschat</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Standard</string>
     <string name="call_to_action_keepandroidopen">F-Droid är hotat. Google ändrar hur appar kan installeras på din enhet. Vi behöver din hjälp.</string>

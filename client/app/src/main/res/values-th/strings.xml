@@ -64,7 +64,7 @@
     <string name="installing">กำลังติดตั้ง…</string>
     <string name="theme_light">สว่าง</string>
     <string name="theme_dark">มืด</string>
-    <string name="crash_dialog_title">F-Droid เกิดข้อผิดพลาด</string>
+    <string name="crash_dialog_title">GHT Apps เกิดข้อผิดพลาด</string>
     <string name="SignatureMismatch">เวอร์ชันใหม่มีการลงนามด้วยคีย์อื่นกับเวอร์ชันเก่า เพื่อติดตั้งเวอร์ชันใหม่ ต้องถอนการติดตั้งเวอร์ชันเก่าก่อน โปรดดำเนินการนี้และลองอีกครั้ง (โปรดทราบว่าการถอนการติดตั้งจะลบข้อมูลภายในที่จัดเก็บโดยแอป)</string>
     <string name="updates">อัปเดต</string>
     <string name="banner_updating_repositories">กำลังอัปเดตที่เก็บข้อมูล</string>
@@ -174,7 +174,7 @@
     <string name="panic_exit_summary">แอพนี้จะถูกปิด</string>
     <string name="swap_toast_hotspot_enabled">เปิดใช้งานฮอตสปอต Wi-Fi แล้ว</string>
     <string name="panic_app_dialog_message">คุณแน่ใจหรือไม่ว่าต้องการอนุญาตให้ %1$s ทริกเกอร์การทำงานของปุ่มตื่นตระหนกแบบทำลายล้าง\?</string>
-    <string name="repo_intro">พื้นที่เก็บข้อมูลเป็นแหล่งที่มาของแอปเพิ่มเติม บุคคลที่สามที่คุณเพิ่มที่นี่มีมาตรฐานที่แตกต่างจากที่ให้บริการแอปที่สร้างโดย F-Droid เอง
+    <string name="repo_intro">พื้นที่เก็บข้อมูลเป็นแหล่งที่มาของแอปเพิ่มเติม บุคคลที่สามที่คุณเพิ่มที่นี่มีมาตรฐานที่แตกต่างจากที่ให้บริการแอปที่สร้างโดย GHT Apps เอง
 \n
 \nโปรดตรวจสอบให้แน่ใจว่าพื้นที่เก็บข้อมูลที่คุณกำลังเพิ่มนั้นเชื่อถือได้ไม่งั้นอาจเป็น“อันตราย”ต่อคุณได้</string>
     <string name="swap_connection_indexv0_error">คุณกำลังพยายามเชื่อมต่อกับบุคคลที่มี F-Droid เวอร์ชันล้าสมัย หากต้องการเชื่อมต่อต้องอัปเกรดแอป F-Droid พวกเขาสามารถใช้ การสลับแลกเปลี่ยน เพื่ออัปเดตแอป F-Droid จากคุณได้</string>
@@ -234,7 +234,7 @@
     <string name="search_placeholder">ค้นหา…</string>
     <string name="app_list_author">แอพพลิเคชั่นโดย %s</string>
     <string name="app_list_new">แอพพลิเคชั่นใหม่</string>
-    <string name="crash_dialog_title_old">F-Droid เกิดข้อผิดพลาด</string>
+    <string name="crash_dialog_title_old">GHT Apps เกิดข้อผิดพลาด</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly พื้นฐาน</string>
     <string name="menu_discover">สำรวจ</string>

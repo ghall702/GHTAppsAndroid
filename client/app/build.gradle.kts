@@ -11,22 +11,26 @@ plugins {
   alias(libs.plugins.ktfmt)
 }
 
+// Marketplace builds are numbered and signed by CI (see .github/workflows/marketplace.yml).
+fun env(name: String): String? =
+  providers.environmentVariable(name).orNull?.takeIf { it.isNotBlank() }
+
 android {
   namespace = "org.fdroid"
   compileSdk = libs.versions.compileSdk.get().toInt()
 
   defaultConfig {
-    applicationId = "org.fdroid"
+    applicationId = "com.georgehalltuition.apps"
     minSdk = 24
     targetSdk = 37
-    versionCode = 2000053
-    versionName = "2.0.3"
+    versionCode = env("GHT_VERSION_CODE")?.toInt() ?: 1
+    versionName = "1.0.$versionCode"
 
     testInstrumentationRunner = "org.fdroid.HiltTestRunner"
   }
 
-  // filter out incomplete translations from stable releases (which end in 50+)
-  val isStableRelease = (defaultConfig.versionCode ?: 0) % 100 >= 50
+  // filter out incomplete translations from stable releases (always true for GHT Apps)
+  val isStableRelease = true
   if (isStableRelease) {
     androidResources {
       val locales = getLocalesConfig(file("src/main/res/xml/locales_config.xml"))
@@ -35,9 +39,26 @@ android {
     }
   }
 
+  signingConfigs {
+    env("GHT_KEYSTORE_FILE")?.let { path ->
+      create("store") {
+        storeFile = file(path)
+        storePassword = env("GHT_KEYSTORE_PASSWORD")
+        keyAlias = "store"
+        keyPassword = env("GHT_KEYSTORE_PASSWORD")
+      }
+    }
+  }
+
   buildTypes {
-    all { buildConfigField("String", "ACRA_REPORT_EMAIL", "\"reports@f-droid.org\"") }
+    // Crash reports are only ever sent by the person's own mail app. Without an address,
+    // they choose who to send it to; F-Droid must not receive reports about this fork.
+    all {
+      val address = env("GHT_SUPPORT_EMAIL").orEmpty()
+      buildConfigField("String", "ACRA_REPORT_EMAIL", "\"$address\"")
+    }
     getByName("release") {
+      signingConfig = signingConfigs.findByName("store")
       isMinifyEnabled = true
       isShrinkResources = true
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
@@ -50,10 +71,8 @@ android {
   }
   flavorDimensions += listOf("variant", "release")
   productFlavors {
-    create("basic") {
-      dimension = "variant"
-      applicationIdSuffix = ".basic"
-    }
+    // GHT Apps is the basic variant, so it has the plain application ID.
+    create("basic") { dimension = "variant" }
     create("full") {
       dimension = "variant"
       applicationIdSuffix = ".fdroid"

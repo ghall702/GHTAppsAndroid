@@ -54,7 +54,7 @@
     <string name="repo_fingerprint">簽署金鑰指紋 (SHA-256)</string>
     <string name="theme">主題</string>
     <string name="theme_light">亮色</string>
-    <string name="crash_dialog_title">F-Droid 已當機</string>
+    <string name="crash_dialog_title">GHT Apps 已當機</string>
     <string name="bad_fingerprint">指紋無效</string>
     <string name="swap_join_this_hotspot">協助您的朋友加入您的熱點</string>
     <string name="swap">交換應用程式</string>
@@ -249,7 +249,7 @@
     <plurals name="notification_summary_app_updates">
         <item quantity="other">%1$d 個更新可用</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid 當機</string>
+    <string name="crash_dialog_title_old">GHT Apps 當機</string>
     <string name="call_to_action_keepandroidopen">F-Droid 有事：Google 正顛覆您在您的裝置上安裝應用程式的方式，亟需眾人合力平反。請出手襄助</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org/zh-TW</string>
     <string name="app_name_full_nightly">F-Nightly</string>

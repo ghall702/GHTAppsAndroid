@@ -57,7 +57,7 @@
     <string name="cancel">Cuir ar ceal</string>
     <string name="clear_search">Glan an cuardach</string>
     <string name="sort_search">Cuardaigh sórtála</string>
-    <string name="repo_intro">Is foinse bhreise feidhmchlár é stór. Tá caighdeáin éagsúla ag na cinn tríú páirtí a chuireann tú leis anseo ná iad siúd a sholáthraíonn aipeanna a thóg F-Droid féin.
+    <string name="repo_intro">Is foinse bhreise feidhmchlár é stór. Tá caighdeáin éagsúla ag na cinn tríú páirtí a chuireann tú leis anseo ná iad siúd a sholáthraíonn aipeanna a thóg GHT Apps féin.
 \n
 \nCinntigh le do thoil go bhfuil an stór atá á chur leis agat iontaofa.</string>
     <string name="repo_scan_qr_code">Scan an cód QR</string>
@@ -215,7 +215,7 @@
     <string name="theme_light">Solas</string>
     <string name="theme_dark">Dorcha</string>
     <string name="theme_follow_system">Lean an córas</string>
-    <string name="crash_dialog_title">Tá F-Droid tar éis tuairteáil</string>
+    <string name="crash_dialog_title">Tá GHT Apps tar éis tuairteáil</string>
     <string name="notification_title_single_update_available">Nuashonrú ar fáil</string>
     <string name="notification_title_summary_install_error">Theip ar an tsuiteáil</string>
     <string name="notification_channel_installs_title">Suiteálacha</string>
@@ -261,7 +261,7 @@
         <item quantity="many">%1$d nuashonruithe ar fáil</item>
         <item quantity="other">%1$d nuashonruithe ar fáil</item>
     </plurals>
-    <string name="crash_dialog_title_old">Bhí F-Droid tar éis tuairteáil</string>
+    <string name="crash_dialog_title_old">Bhí GHT Apps tar éis tuairteáil</string>
     <string name="app_name_full_nightly">F-Oíche</string>
     <string name="app_name_basic_nightly">Bunúsach F-Oíche</string>
     <string name="menu_about">Maidir</string>

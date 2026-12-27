@@ -94,7 +94,7 @@
     <string name="menu_settings">Instellingen</string>
     <string name="about_license">Licentie</string>
     <string name="menu_email">Stuur een e-mail naar de auteur</string>
-    <string name="crash_dialog_title">F-Droid is gestopt</string>
+    <string name="crash_dialog_title">GHT Apps is gestopt</string>
     <string name="swap_stopping_wifi">Wifi stoppen…</string>
     <string name="install_error_notify_title">Fout bij het installeren van %s</string>
     <string name="installing">Installeren…</string>
@@ -189,7 +189,7 @@
     <string name="repo_state_fetching">Gegevensbank aan het ophalen…</string>
     <string name="repo_io_error">Fout tijdens het verbinden met de gegevensbank.</string>
     <string name="repo_enter_url">Voeg gegevensbank URL handmatig in</string>
-    <string name="repo_intro">Een gegevensbank is een additionele bron van apps. Gegevensbanken van derden die je toevoegt hebben andere standaarden om apps te leveren dan die door F-Droid zelf zijn gebouwd.
+    <string name="repo_intro">Een gegevensbank is een additionele bron van apps. Gegevensbanken van derden die je toevoegt hebben andere standaarden om apps te leveren dan die door GHT Apps zelf zijn gebouwd.
 \n
 \nZorg ervoor dat de gegevensbank die je toevoegt betrouwbaar is.</string>
     <string name="swap_connection_indexv0_error">U probeert te verbinden met iemand met een verouderde versie van de F-Droid. Om te kunnen verbinden moeten zij hun F-Droid app updaten. Ze kunnen de uitwisseling gebruiken om F-Droid vanuit u te updaten.</string>
@@ -287,7 +287,7 @@
     <string name="technical_info">Technische informatie</string>
     <string name="package_name">Pakketnaam:</string>
     <string name="installed_version">Geïnstalleerde versie:</string>
-    <string name="crash_dialog_title_old">F-Droid was gecrasht</string>
+    <string name="crash_dialog_title_old">GHT Apps was gecrasht</string>
     <plurals name="notification_summary_app_updates">
         <item quantity="one">%1$d update beschikbaar</item>
         <item quantity="other">%1$d updates beschikbaar</item>

@@ -89,7 +89,7 @@
     <string name="swap_qr_isnt_for_swap">La skanita QR-kodo ne estas interŝanĝa kodo.</string>
     <string name="theme_light">Hela</string>
     <string name="theme_dark">Malhela</string>
-    <string name="crash_dialog_title">F-Droid paneis</string>
+    <string name="crash_dialog_title">GHT Apps paneis</string>
     <string name="swap_stopping_wifi">Haltigado de vifio…</string>
     <string name="install_error_notify_title">Eraro dum instalado de %s</string>
     <string name="installing">Instalado…</string>
@@ -184,7 +184,7 @@
     <string name="repo_state_adding">Aldonado de deponejo…</string>
     <string name="repo_exists">Tiu ĉi deponejo jam estas aldonita.</string>
     <string name="repo_enter_url">Permane enigi ligilon de deponejo</string>
-    <string name="repo_intro">Deponejo estas plia fonto de aplikaĵoj. Deponejoj de aliaj firmaoj – aldoneblaj tie ĉi – havas aliajn normojn ol tiuj oficiale liverataj de F-Droid. \n \nCertiĝu por ke la aldonota deponejo estu fidinda.</string>
+    <string name="repo_intro">Deponejo estas plia fonto de aplikaĵoj. Deponejoj de aliaj firmaoj – aldoneblaj tie ĉi – havas aliajn normojn ol tiuj oficiale liverataj de GHT Apps. \n \nCertiĝu por ke la aldonota deponejo estu fidinda.</string>
     <string name="repo_invalid">Malĝusta deponejo. \n \nKontaktu kun ĝia prizorganto kaj informu lin pri la problemo.</string>
     <string name="nearby_splace__external_storage_permission_button">Provi</string>
     <string name="nearby_splach__external_storage_permission_explainer">F-Droid povas trovi deponejojn kaj spegulservilojn en via SD-karto, tamen ĝi bezonas vian permeson.</string>
@@ -248,7 +248,7 @@
         <item quantity="one">%1$d ĝisdatigo disponebla</item>
         <item quantity="other">%1$d ĝisdatigoj disponeblaj</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid estis paneinta</string>
+    <string name="crash_dialog_title_old">GHT Apps estis paneinta</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Baza</string>
     <string name="menu_about">Pri</string>

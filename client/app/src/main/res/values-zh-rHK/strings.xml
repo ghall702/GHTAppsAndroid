@@ -91,7 +91,7 @@
     <string name="swap_join_this_hotspot">協助你的朋友加入你的熱點</string>
     <string name="swap_active_hotspot">%1$s（你的熱點）</string>
     <string name="about_license">特許條款</string>
-    <string name="crash_dialog_title">F-Droid 已崩潰</string>
+    <string name="crash_dialog_title">GHT Apps 已崩潰</string>
     <string name="repo_fingerprint">鑰匙指紋（SHA-256）</string>
     <string name="menu_email">電郵作者</string>
     <string name="swap_stopping_wifi">正在停止 Wi-Fi…</string>
@@ -189,7 +189,7 @@
     <string name="repo_state_fetching">正在提取軟件庫…</string>
     <string name="repo_io_error">連線至軟件庫時發生錯誤。</string>
     <string name="repo_enter_url">手動輸入軟件庫 URL</string>
-    <string name="repo_intro">軟件庫乃應用程式的額外來源。您在此新增的第三方軟件庫，與提供 F-Droid 自行組建之應用程式的軟件庫，採用不同標準。
+    <string name="repo_intro">軟件庫乃應用程式的額外來源。您在此新增的第三方軟件庫，與提供 GHT Apps 自行組建之應用程式的軟件庫，採用不同標準。
 \n
 \n請確保您所加入的軟件庫值得信賴。</string>
     <string name="swap_banner_message">若要交換應用程式，請開啟您的 Wi-Fi，並與您的朋友連接同一個網絡。</string>

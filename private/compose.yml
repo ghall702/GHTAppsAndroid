@@ -1,0 +1,15 @@
+services:
+  apps:
+    image: caddy:2
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    env_file:
+      # raw: the hash contains $ signs
+      - path: .env
+        format: raw
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./www:/srv:ro
+      - caddy:/data
+volumes:
+  caddy:

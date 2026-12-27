@@ -20,7 +20,7 @@
     <string name="wifi">ཝའི་ཕའི།</string>
     <string name="swap_send_fdroid">F-Droid གཏོང་རོགས།</string>
     <string name="apps">ལྟ་བ།</string>
-    <string name="crash_dialog_title">F-Droid ལ་སྐྱོན་བྱུང་འདུག།</string>
+    <string name="crash_dialog_title">GHT Apps ལ་སྐྱོན་བྱུང་འདུག།</string>
     <string name="notification_title_single_update_available">མཉེན་ཆས་གསར་བསྒྱུར་འདུག།</string>
     <string name="notification_title_summary_install_error">སྒྲིག་འཇུག་བྱེད་ཐུབ་མ་སོང་།</string>
     <string name="SignatureMismatch">ཐོན་རིམ་རྙིང་པ་དེའི་སྒང་ལ་ལྡེ་མིག་གཞན་ཞིག་རྒྱུད་ཐོན་གསར་པའི་མིང་རྟགས་བཀོད་འདུག ཐོན་རིམ་གསར་པ་འདི་འགྲིག་བཅུག་བྱེད་འདོད་ན། དང་པོ་ཐོན་རྙིང་པ་དེ་ངེས་པར་འགྲིག་བཅུག་ཕྱིར་འཐེན་བྱེད་དགོས། འདི་འདྲ་བྱས་ནས་ཡང་སྐྱར་ཐབས་ཤེས་གནང་རོགས། (མཁྱེན་རྟོགས་ཀྱི་སླད་དུ་ཞུ་རྒྱུར། འགྲིག་བཅུག་ཕྱིར་འཐེན་བྱས་པ་འདིས་མཉེན་ཆས་ནང་གསོག་ཉར་བྱས་པའི་ཡིག་ཚགས་སུབ་ཀྱི་རེད།)</string>

@@ -71,7 +71,7 @@
     <string name="swap_scan_qr">QR-код</string>
     <string name="swap_wifi_device_name">Название устройства</string>
     <string name="swap_connecting">Подключение</string>
-    <string name="crash_dialog_title">Произошел сбой F-Droid</string>
+    <string name="crash_dialog_title">Произошел сбой GHT Apps</string>
     <string name="swap_join_this_hotspot">Помогите своему другу подключиться к вашей точке доступа</string>
     <string name="swap_join_same_wifi_desc">Для обмена с использованием Wi-Fi убедитесь, что вы находитесь в одной сети. Если у вас нет доступа к одной сети, один из вас может создать точку доступа Wi-Fi.</string>
     <string name="swap_success">Обмен прошел успешно!</string>
@@ -177,7 +177,7 @@
     <string name="repo_add_new_title">Добавить репозиторий</string>
     <string name="repo_exists">Этот репозиторий уже был добавлен.</string>
     <string name="repo_io_error">Ошибка подключения к репозиторию.</string>
-    <string name="repo_intro">Репозиторий - это дополнительный источник приложений. Сторонние репозитории, которые вы сюда добавляете, имеют иные стандарты, нежели созданные F-Droid.\n\nУбедитесь, что добавляемый вами репозиторий заслуживает доверия.</string>
+    <string name="repo_intro">Репозиторий - это дополнительный источник приложений. Сторонние репозитории, которые вы сюда добавляете, имеют иные стандарты, нежели созданные GHT Apps.\n\nУбедитесь, что добавляемый вами репозиторий заслуживает доверия.</string>
     <string name="repo_invalid">Недопустимый репозиторий.\n\nСвяжитесь с сопровождающим и сообщите ему о проблеме.</string>
     <string name="swap_banner_message">Для обмена приложениями включите Wi-Fi и подключитесь к той же сети, что и ваш друг.</string>
     <string name="turn_on_wifi">Включить Wi-Fi</string>
@@ -249,7 +249,7 @@
         <item quantity="many">Доступно %1$d обновлений</item>
         <item quantity="other">Доступно %1$d обновлений</item>
     </plurals>
-    <string name="crash_dialog_title_old">Сбой F-Droid</string>
+    <string name="crash_dialog_title_old">Сбой GHT Apps</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
     <string name="call_to_action_keepandroidopen">F-Droid в опасности. Google меняет способ установки приложений на вашем устройстве. Нам нужна ваша помощь.</string>

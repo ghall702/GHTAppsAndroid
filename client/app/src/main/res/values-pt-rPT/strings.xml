@@ -91,7 +91,7 @@
     <string name="less">Menos</string>
     <string name="menu_settings">Definições</string>
     <string name="about_license">Licença</string>
-    <string name="crash_dialog_title">O F-Droid terminou abruptamente</string>
+    <string name="crash_dialog_title">O GHT Apps terminou abruptamente</string>
     <string name="menu_email">Enviar um e-mail para o autor</string>
     <string name="swap_stopping_wifi">A parar Wi-Fi…</string>
     <string name="install_error_notify_title">Erro ao instalar %s</string>
@@ -192,7 +192,7 @@
     <string name="app_details_repository_expand">Expandir a lista de repositórios</string>
     <string name="repo_error_adding_archive">Os repositórios de arquivos não podem ser adicionados diretamente. Toque no repositório da lista e ative o arquivo nesse local.</string>
     <string name="app_details_repository_button_prefer">Repositório preferido</string>
-    <string name="repo_intro">Um repositório é uma fonte adicional de apps. Os de terceiros que adiciona aqui têm padrões diferentes àqueles que fornecem aps construídos pelo próprio F-Droid. \n \nCertifique-se que o repositório que está a adicionar é confiável.</string>
+    <string name="repo_intro">Um repositório é uma fonte adicional de apps. Os de terceiros que adiciona aqui têm padrões diferentes àqueles que fornecem aps construídos pelo próprio GHT Apps. \n \nCertifique-se que o repositório que está a adicionar é confiável.</string>
     <string name="repo_state_fetching">A obter o repositório…</string>
     <string name="repo_io_error">Erro ao conectar com o repositório.</string>
     <string name="repo_list_info_title">Lista de repositórios</string>
@@ -250,7 +250,7 @@
         <item quantity="many">%1$d atualizações disponíveis</item>
         <item quantity="other">%1$d atualizações disponíveis</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid travou</string>
+    <string name="crash_dialog_title_old">GHT Apps travou</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Básico</string>
     <string name="menu_about">Sobre</string>

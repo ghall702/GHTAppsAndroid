@@ -27,7 +27,7 @@
     <string name="wifi">Wi-Fi</string>
     <string name="swap_send_fdroid">Oversend F-Droid</string>
     <string name="apps">Appar</string>
-    <string name="crash_dialog_title">F-Droid har krasja</string>
+    <string name="crash_dialog_title">GHT Apps har krasja</string>
     <string name="notification_title_single_update_available">Oppdatering tilgjengeleg</string>
     <string name="notification_title_summary_install_error">Feil ved installering</string>
     <string name="SignatureMismatch">Den nye versjonen er signert med ein annan nøkkel enn den gamle. For å installera den nye versjonen må du derfor først avinstallera den gamle. Gjer dette og prøv på nytt. (Merk at avinstallering av appen vil sletta eventuelle data han har lagra.)</string>
@@ -328,7 +328,7 @@
     <string name="nearby_splace__external_storage_permission_button">Prøv no</string>
     <string name="auto_update_time">Tidlegaste neste oppdatering: %s</string>
     <string name="auto_update_time_past">Neste oppdatering når vilkåra er oppfylde</string>
-    <string name="crash_dialog_title_old">F-Droid krasja</string>
+    <string name="crash_dialog_title_old">GHT Apps krasja</string>
     <string name="crash_report_text">Det oppstod ein uventa feil. Men det er ikkje din feil at det skjedde. Vil du senda oss ein e-post med detaljar om feilen, for å hjelpa til å retta problemet?</string>
     <string name="crash_report_comment_hint">Skriv kva som skjedde rett før appen krasja</string>
     <string name="crash_report_button_send">Send rapport</string>
@@ -440,7 +440,7 @@
     <string name="notification_channel_updates_available_description">Viser ei varsling etter at pakke­brønnar vert oppdaterte og app­oppdateringar funne</string>
     <string name="notification_channel_self_update_description">Varslar når appen oppdaterte seg sjølv og vart lukka, slik at du lett kan opna han att</string>
     <string name="permission_camera_denied">Gje kameraløyve viss du vil skanna QR-koden. Trykk for å gje løyva i innstillingane.</string>
-    <string name="repo_intro">Ein pakkebrønn er ei kjelde til appar. Tredjeparts­pakke­brønnar du legg til her, har andre standardar enn dei offisielle F-Droid-pakke­brønnane.\n\nDu bør sikra deg at pakkebrønnane du legg til, er til å stola på.</string>
+    <string name="repo_intro">Ein pakkebrønn er ei kjelde til appar. Tredjeparts­pakke­brønnar du legg til her, har andre standardar enn dei offisielle GHT Apps-pakke­brønnane.\n\nDu bør sikra deg at pakkebrønnane du legg til, er til å stola på.</string>
     <string name="bitcoin">Bitcoin</string>
     <string name="litecoin">Litecoin</string>
     <string name="ipfsgw_explainer">Last ned appar frå IPFS-vev­endepunkt. (Verkar berre for F-Droid-pakkebrønnar med IPFS-støtte.)</string>

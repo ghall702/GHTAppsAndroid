@@ -1,0 +1,25 @@
+[
+  {
+    "id": "com.georgehalltuition.apps",
+    "github": "ghall702/GHTAppsAndroid",
+    "tag": "store-v",
+    "signer": "c1f04f0907fb5e417d150e39144012ce3766f4545dbcc4ce9892b7da3e3b9fc1"
+  },
+  {
+    "id": "com.georgehalltuition.library",
+    "github": "ghall702/GHTLibraryAndroid",
+    "tag": "v",
+    "signer": "325294573eba6129e30a1edd6888bbaa32e66213f31e056cf1a1a4fe82f6ee8e"
+  },
+  {
+    "id": "com.moodle.moodlemobile",
+    "url": "https://packaging.moodle.org/desktop/download.php?platform=android",
+    "signer": "58a37258542eb40513483adff24e62708a53c034ea5cf1ceb42a294b47f6378a"
+  },
+  {
+    "id": "com.beemdevelopment.aegis",
+    "github": "beemdevelopment/Aegis",
+    "tag": "v",
+    "signer": "c6db80a8e14e5230c1de8415ef820d13dc901d8fe33cf3acb57b6862d858a823"
+  }
+]

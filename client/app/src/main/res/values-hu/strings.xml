@@ -54,7 +54,7 @@
     <string name="wifi">Wi-Fi</string>
     <string name="theme_light">Világos</string>
     <string name="theme_dark">Sötét</string>
-    <string name="crash_dialog_title">Az F-Droid összeomlott</string>
+    <string name="crash_dialog_title">Az GHT Apps összeomlott</string>
     <string name="wifi_ap">Hotspot</string>
     <string name="menu_email">E-mail a készítőnek</string>
     <string name="swap_join_same_wifi">Kapcsolódjon a barátjával azonos WiFi-hálózathoz</string>
@@ -185,7 +185,7 @@
     <string name="repo_state_adding">Tároló hozzáadása…</string>
     <string name="repo_enter_url">Tároló webcímének kézi megadása</string>
     <string name="repo_exists">Ez a tároló már hozzá lett adva.</string>
-    <string name="repo_intro">Egy tároló egy további alkalmazásforrás. Az itt hozzáadott, harmadik féltől származó tárolók eltérő szabályokkal rendelkeznek, mint az F-Droid által biztosított alkalmazások tárolói.\n\nGyőződjön meg arról, hogy a hozzáadandó tároló megbízható.</string>
+    <string name="repo_intro">Egy tároló egy további alkalmazásforrás. Az itt hozzáadott, harmadik féltől származó tárolók eltérő szabályokkal rendelkeznek, mint az GHT Apps által biztosított alkalmazások tárolói.\n\nGyőződjön meg arról, hogy a hozzáadandó tároló megbízható.</string>
     <string name="nearby_splace__external_storage_permission_button">Kipróbálás</string>
     <string name="nearby_splach__external_storage_permission_explainer">Az F-Droid képes keresni a SD-kártyán lévő tárolókban és tükrökben, de ehhez engedélyre van szüksége.</string>
     <string name="swap_connection_indexv0_error">Olyan valakihez próbál kapcsolódni, akinek elavult F-Droid verziója van. A kapcsolódáshoz frissítenie kell az F-Droid alkalmazást. Használhatja a cserét, hogy frissítse az F-Droid alkalmazását.</string>
@@ -248,7 +248,7 @@
         <item quantity="one">%1$d frissítés érhető el</item>
         <item quantity="other">%1$d frissítés érhető el</item>
     </plurals>
-    <string name="crash_dialog_title_old">Az F-Droid összeomlott</string>
+    <string name="crash_dialog_title_old">Az GHT Apps összeomlott</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Alap</string>
     <string name="menu_about">Névjegy</string>

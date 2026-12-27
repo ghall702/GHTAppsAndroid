@@ -94,7 +94,7 @@
     <string name="swap_confirm">Bekreft sirkulering</string>
     <string name="swap_qr_isnt_for_swap">QR-koden du skannet later til ikke å være en sirkuleringskode.</string>
     <string name="about_license">Lisens</string>
-    <string name="crash_dialog_title">F-Droid har krasjet</string>
+    <string name="crash_dialog_title">GHT Apps har krasjet</string>
     <string name="menu_email">Utviklerens e-post</string>
     <string name="swap_stopping_wifi">Stopper Wi-Fi…</string>
     <string name="install_error_notify_title">Feil ved installasjon av %s</string>
@@ -194,7 +194,7 @@
     <string name="repo_add_new_title">Legg til pakkebrønn</string>
     <string name="repo_add_repo_and_mirror">Legg til pakkebrønn og speil</string>
     <string name="repo_view_repo">Se pakkebrønn</string>
-    <string name="repo_intro">En pakkebrønn er en ekstra kilde for apper. Tredjepartspakkebrønner du legger til her har andre standarder enn det F-Droid selv har til apper. \n\nPass på at pakkebrønnen du legger til kan stoles på.</string>
+    <string name="repo_intro">En pakkebrønn er en ekstra kilde for apper. Tredjepartspakkebrønner du legger til her har andre standarder enn det GHT Apps selv har til apper. \n\nPass på at pakkebrønnen du legger til kan stoles på.</string>
     <string name="repo_scan_qr_code">Skann QR-kode</string>
     <string name="repo_state_fetching">Henter pakkebrønn…</string>
     <string name="repo_state_adding">Legger til pakkebrønn…</string>
@@ -252,7 +252,7 @@
     <string name="ipfsgw_caption_custom_gateways">Brukerdefinerte IPFS-gatewayer</string>
     <string name="expand">Utvid</string>
     <string name="collapse">Minimer</string>
-    <string name="crash_dialog_title_old">F-Droid krasjet</string>
+    <string name="crash_dialog_title_old">GHT Apps krasjet</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
     <string name="menu_about">Om</string>

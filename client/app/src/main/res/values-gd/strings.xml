@@ -74,7 +74,7 @@
     <string name="scan_removable_storage_toast">A’ sganadh %s…</string>
     <string name="update_auto_install">Stàlaich ùrachaidhean gu fèin-obrachail</string>
     <string name="notification_title_single_update_available">Tha ùrachadh ri fhaighinn</string>
-    <string name="crash_dialog_title">Thuislich F-Droid</string>
+    <string name="crash_dialog_title">Thuislich GHT Apps</string>
     <string name="theme_follow_system">Fear an t-siostaim</string>
     <string name="theme_dark">Dorcha</string>
     <string name="theme_light">Soilleir</string>
@@ -189,7 +189,7 @@
     <string name="repo_state_fetching">A’ faighinn an ionaid-thasgaidh…</string>
     <string name="repo_io_error">Mearachd a’ ceangal ris an ionad-tasgaidh.</string>
     <string name="repo_enter_url">Cuir a-steach URL an ionaid-thasgaidh a làimh</string>
-    <string name="repo_intro">’S e tùs a bharrachd do dh’aplacaidean a th’ ann an ionad-tasgaidh. Tha stannardan eadar-dhealaichte aig feadhainn threas-phàrtaidhean a chuireas tu ris an-seo na tha aig an fheadhainn a sholaireas aplacaidean a chaidh a thogail le F-Droid fhèin.
+    <string name="repo_intro">’S e tùs a bharrachd do dh’aplacaidean a th’ ann an ionad-tasgaidh. Tha stannardan eadar-dhealaichte aig feadhainn threas-phàrtaidhean a chuireas tu ris an-seo na tha aig an fheadhainn a sholaireas aplacaidean a chaidh a thogail le GHT Apps fhèin.
 \n
 \nDèan cinnteach gu bheil an t-ionad-tasgaidh a tha thu a’ cur ris airidh air d’ earbsa.</string>
     <string name="swap_connection_indexv0_error">Tha thu a’ feuchainn ri ceangal le cuideigin aig a bheil seann-tionndadh dhe F-Droid. Airson ceangal a dhèanamh, feumaidh iad an aplacaid F-Droid aca àrdachadh. ’S urrainn dhaibh gleus an iomaid a chleachdadh airson an aplacaid F-Droid aca ùrachadh uat-sa.</string>

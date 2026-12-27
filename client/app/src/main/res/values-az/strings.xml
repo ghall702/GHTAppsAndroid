@@ -30,7 +30,7 @@
     <string name="not_on_same_wifi">Cihazınız əlavə etdiyiniz Lokal Repo ilə eyni Wi-Fi-da deyil! Bu şəbəkəyə qoşulun: %s</string>
     <string name="wifi">Wi-Fi</string>
     <string name="swap_send_fdroid">F-Droid-i göndər</string>
-    <string name="crash_dialog_title">F-Droid çökdü</string>
+    <string name="crash_dialog_title">GHT Apps çökdü</string>
     <string name="notification_title_single_update_available">Yeniləmə mövcuddur</string>
     <string name="notification_title_summary_install_error">Quraşdırılmadı</string>
     <string name="app_name_basic">F-Droid Əsas</string>

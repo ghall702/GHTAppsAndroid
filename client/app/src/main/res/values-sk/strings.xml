@@ -99,7 +99,7 @@
     <string name="swap_intro">Pripojte sa a vymente si aplikácie medzi sebou.</string>
     <string name="swap_confirm">Potvrdiť výmenu</string>
     <string name="swap_qr_isnt_for_swap">Naskenovaný QR kód nevyzerá ako kód na výmenu.</string>
-    <string name="crash_dialog_title">F-Droid spadol</string>
+    <string name="crash_dialog_title">GHT Apps spadol</string>
     <string name="swap_scan_or_type_url">Naskenujte kód alebo zadajte URL v prehliadači.</string>
     <string name="swap_stopping_wifi">Vypínanie Wi-Fi…</string>
     <string name="install_error_notify_title">Chyba pri inštalácií %s</string>
@@ -202,7 +202,7 @@
     <string name="repositories_last_update_never">nikdy</string>
     <string name="app_details_repository_preferred">(preferovaný)</string>
     <string name="app_details_repository_button_prefer">Preferovať repozitár</string>
-    <string name="repo_intro">Repozitár je prídavný zdroj aplikácií. Tie z tretích strán, ktoré sem pridáte majú iné štandardy ako tie, ktoré poskytujú aplikácie postavené samotným F-Droidom.
+    <string name="repo_intro">Repozitár je prídavný zdroj aplikácií. Tie z tretích strán, ktoré sem pridáte majú iné štandardy ako tie, ktoré poskytujú aplikácie postavené samotným GHT Appsom.
 \n
 \nProsím uistite sa, že repozitár, ktorý pridávate je dôveryhodný.</string>
     <string name="repo_state_adding">Pridávanie repozitára…</string>
@@ -287,7 +287,7 @@
     <string name="swap_connection_indexv0_error">Snažíte sa pripojiť k niekomu, kto má zastaranú verziu aplikácie F-Droid. Aby sa mohli pripojiť, musia si aktualizovať aplikáciu F-Droid. Pomocou funkcie „swap“ si môžu aktualizovať aplikáciu F-Droid od vás.</string>
     <string name="auto_update_time">Najskoršia nasledujúca aktualizácia: %s</string>
     <string name="auto_update_time_past">Ďalšia aktualizácia, keď budú splnené podmienky</string>
-    <string name="crash_dialog_title_old">F-Droid sa zrútil</string>
+    <string name="crash_dialog_title_old">GHT Apps sa zrútil</string>
     <plurals name="notification_summary_app_updates">
         <item quantity="one">K dispozícii je %1$d aktualizácia</item>
         <item quantity="few">K dispozícii sú %1$d aktualizácie</item>

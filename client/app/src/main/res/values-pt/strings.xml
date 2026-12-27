@@ -28,7 +28,7 @@
     <string name="wifi">Wi-Fi</string>
     <string name="swap_send_fdroid">Enviar F-Droid</string>
     <string name="apps">Apps</string>
-    <string name="crash_dialog_title">O F-Droid terminou abruptamente</string>
+    <string name="crash_dialog_title">O GHT Apps terminou abruptamente</string>
     <string name="notification_title_single_update_available">Atualização disponível</string>
     <string name="notification_title_summary_install_error">Falha ao instalar</string>
     <string name="SignatureMismatch">A nova versão está assinada com uma chave diferente da antiga. Para instalar a nova versão, tem que desinstalar a antiga. Remova a app e tente novamente. (Tenha em atenção que irá apagar todos os dados guardados pela app)</string>
@@ -190,7 +190,7 @@
     <string name="repo_state_fetching">A obter o repositório…</string>
     <string name="repo_io_error">Erro ao conectar com o repositório.</string>
     <string name="repo_enter_url">Digite a URL do repositório manualmente</string>
-    <string name="repo_intro">Um repositório é uma fonte adicional de apps. Os de terceiros que adiciona aqui têm padrões diferentes àqueles que fornecem aps construídos pelo próprio F-Droid.
+    <string name="repo_intro">Um repositório é uma fonte adicional de apps. Os de terceiros que adiciona aqui têm padrões diferentes àqueles que fornecem aps construídos pelo próprio GHT Apps.
 \n
 \nCertifique-se que o repositório que está a adicionar é confiável.</string>
     <string name="swap_connection_indexv0_error">Está a tentar ligar-se a alguém com uma versão desatualizada do F-Droid. Para se conectar, o outro dispositivo precisa de atualizar a aplicação F-Droid. Podem utilizar a troca para atualizar a sua aplicação F-Droid a partir de si.</string>
@@ -255,7 +255,7 @@
         <item quantity="many">%1$d atualizações disponíveis</item>
         <item quantity="other">%1$d atualizações disponíveis</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid travou</string>
+    <string name="crash_dialog_title_old">GHT Apps travou</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Básico</string>
     <string name="menu_about">Sobre</string>

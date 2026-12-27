@@ -43,7 +43,7 @@
     <string name="swap_welcome">Tervetuloa F-Droidiin!</string>
     <string name="swap_confirm_connect">Haluatko ladata sovelluksia lähteestä %1$s nyt?</string>
     <string name="app_name_full">F-Droid</string>
-    <string name="crash_dialog_title">F-Droid on kaatunut</string>
+    <string name="crash_dialog_title">GHT Apps on kaatunut</string>
     <string name="about_source">Lähdekoodi</string>
     <string name="about_license">Lisenssi</string>
     <string name="app_incompatible">Yhteensopimaton</string>
@@ -190,7 +190,7 @@
     <string name="repo_state_fetching">Haetaan ohjelmavarasto…</string>
     <string name="repo_io_error">Virhe yhdistyessä ohjelmavarastoon.</string>
     <string name="repo_enter_url">Syötä ohjelmavaraston URL manuaalisesti</string>
-    <string name="repo_intro">Ohjelmavarasto on lisälähde sovelluksille. Kolmannansien osapuolien ohjelmavarastoilla, jotka lisäät tänne on erilaiset standardit kuin niillä, jotka tarjoavat F-Droidin itse rakentamia sovelluksia.
+    <string name="repo_intro">Ohjelmavarasto on lisälähde sovelluksille. Kolmannansien osapuolien ohjelmavarastoilla, jotka lisäät tänne on erilaiset standardit kuin niillä, jotka tarjoavat GHT Appsin itse rakentamia sovelluksia.
 \n
 \nVarmista, että ohjelmavarasto jota olet lisäämässä on luotettava.</string>
     <string name="swap_connection_indexv0_error">Yrität yhdistää henkilöön, jolla on käytössä vanhentunut F-Droidin versio. Yhdistääkseen hänen täytyy päivittää F-Droid-sovelluksensa. Hän voi käyttää vaihtoa päivittääkseen F-Droid sovelluksensa sinulta.</string>
@@ -271,7 +271,7 @@
     <string name="installed_version">Asennettu versio:</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org</string>
     <string name="call_to_action_keepandroidopen">F-Droid on uhattuna. Google on muuttamassa sovellusten asentamistapaa. Tarvitsemme apuasi.</string>
-    <string name="crash_dialog_title_old">F-Droid kaatui</string>
+    <string name="crash_dialog_title_old">GHT Apps kaatui</string>
     <string name="first_start_loading">Noudetaan ohjelmavarastoja…</string>
     <string name="my_apps_empty">Vain ohjelmat saatavilla %1$s:n tietovarastoissa näkyvät tässä</string>
     <string name="my_apps_header_apps_with_issue">Sovellukset, joissa on ongelmia</string>

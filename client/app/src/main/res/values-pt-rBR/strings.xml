@@ -91,7 +91,7 @@
     <string name="repo_details">Repositório</string>
     <string name="menu_settings">Configurações</string>
     <string name="about_license">Licença</string>
-    <string name="crash_dialog_title">O F-Droid travou</string>
+    <string name="crash_dialog_title">O GHT Apps travou</string>
     <string name="menu_email">Enviar um e-mail ao autor(a)</string>
     <string name="swap_stopping_wifi">Parando o Wi-Fi…</string>
     <string name="install_error_notify_title">Erro ao instalar %s</string>
@@ -178,7 +178,7 @@
     <string name="app_name_basic">F-Droid Básico</string>
     <string name="about_title_basic">Sobre o F-Droid Básico</string>
     <string name="repo_add_new_title">Adicionar repositório</string>
-    <string name="repo_intro">Um repositório é uma fonte adicional de apps. Os repositórios de terceiros que você adiciona aqui possuem padrões diferentes dos fornecidos pelo próprio F-Droid.\n\nCertifique-se de que o repositório que você está adicionando é confiável.</string>
+    <string name="repo_intro">Um repositório é uma fonte adicional de apps. Os repositórios de terceiros que você adiciona aqui possuem padrões diferentes dos fornecidos pelo próprio GHT Apps.\n\nCertifique-se de que o repositório que você está adicionando é confiável.</string>
     <string name="repo_state_fetching">Buscando o repositório…</string>
     <string name="repo_state_adding">Adicionando o repositório…</string>
     <string name="repo_enter_url">Digitar URL do repositório manualmente</string>
@@ -253,7 +253,7 @@
         <item quantity="many">%1$d de atualizações disponíveis</item>
         <item quantity="other">%1$d atualizações disponíveis</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid tinha travado</string>
+    <string name="crash_dialog_title_old">GHT Apps tinha travado</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Básico</string>
     <string name="call_to_action_keepandroidopen">O F-Droid está sob ameaça. O Google está mudando a forma como você instala aplicativos no seu dispositivo. Precisamos da sua ajuda.</string>

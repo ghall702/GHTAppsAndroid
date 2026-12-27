@@ -1,0 +1,13 @@
+Categories:
+  - Education
+License: GPL-3.0-or-later
+AuthorName: GEORGEHALLTUITION
+SourceCode: https://github.com/ghall702/GHTAppsAndroid
+
+Name: GHT Apps
+Summary: This store. Keeps itself and your apps up to date
+Description: |-
+    Install apps from GEORGEHALLTUITION and keep them up to date automatically.
+
+    GHT Apps is a modified version of the F-Droid client. It is not made,
+    endorsed or supported by F-Droid.

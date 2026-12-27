@@ -95,7 +95,7 @@
     <string name="swap_stopping_wifi">Ukončování Wi-Fi…</string>
     <string name="install_error_notify_title">Chyba při instalaci aplikace %s</string>
     <string name="installing">Instalace…</string>
-    <string name="crash_dialog_title">F-Droid se zhroutil</string>
+    <string name="crash_dialog_title">GHT Apps se zhroutil</string>
     <string name="update_auto_install">Automaticky instalovat aktualizace</string>
     <string name="versions">Verze</string>
     <string name="clear_search">Vymazat hledání</string>
@@ -180,7 +180,7 @@
     <string name="swap_banner_message">Pro výměnu aplikací zapněte svou Wi-Fi a připojte se ke stejné síti, jako váš přítel.</string>
     <string name="turn_on_wifi">Zapnout Wi-Fi</string>
     <string name="repo_add_new_title">Přidat repozitář</string>
-    <string name="repo_intro">Repozitář je dodatečný zdroj aplikací. Repozitáře třetích stran, které sem můžete přidat, mají jiné standardy než ty, které poskytují aplikace sestavené přímo projektem F-Droid.\n\nUjistěte se prosím, že repozitář, který přidáváte, je důvěryhodný.</string>
+    <string name="repo_intro">Repozitář je dodatečný zdroj aplikací. Repozitáře třetích stran, které sem můžete přidat, mají jiné standardy než ty, které poskytují aplikace sestavené přímo projektem GHT Apps.\n\nUjistěte se prosím, že repozitář, který přidáváte, je důvěryhodný.</string>
     <string name="repo_state_fetching">Načítání repozitáře…</string>
     <string name="repo_state_adding">Přidávání repozitáře…</string>
     <string name="repo_enter_url">Ruční zadání adresy URL repozitáře</string>
@@ -252,7 +252,7 @@
         <item quantity="many">Je k dispozici %1$d aktualizací</item>
         <item quantity="other">Je k dispozici %1$d aktualizací</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid havaroval</string>
+    <string name="crash_dialog_title_old">GHT Apps havaroval</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
     <string name="menu_about">O aplikaci</string>

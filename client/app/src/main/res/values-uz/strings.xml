@@ -311,8 +311,8 @@
     <string name="installing">Örnatilmoqda…</string>
     <string name="theme_light">Yoruğ</string>
     <string name="theme_dark">Qoronğu</string>
-    <string name="crash_dialog_title">F-Droid işdan çiqdi</string>
-    <string name="crash_dialog_title_old">F-Droid işdan çiqdi</string>
+    <string name="crash_dialog_title">GHT Apps işdan çiqdi</string>
+    <string name="crash_dialog_title_old">GHT Apps işdan çiqdi</string>
     <string name="crash_report_text">Kutilmagan xatolik yuz berdi. Bu sizning aybingiz emas. Muammoni tuzatişga yordam beriş uçun tafsilotlarni bizga e-poçta orqali yuborasizmi?</string>
     <string name="crash_report_comment_hint">Işdan çiqişdan oldin nima bölganini bizga aytib bering</string>
     <string name="crash_report_button_send">Hisobot yuboriş</string>
@@ -381,7 +381,7 @@
     <string name="app_issue_update_other_repo">Yangilaniş boşqa repozitoriyda mavjud. Yangilaş uçun afzal körilgan repozitoriyni özgartiring</string>
     <string name="app_issue_not_available_text">Ilova öçirib taşlangan bölişi mumkin yoki siz öçirib taşlagan yoki öçirib qöygan repozitoriyda bölgan</string>
     <string name="app_issue_hint">Quyidagi ilovalar eʼtiboringizni talab qiladi. Uzoq bosib turiş orqali ilova muammosini e’tiborsiz qoldirişingiz mumkin.</string>
-    <string name="repo_intro">Repozitoriy — ilovalar uçun qöşimça manbadir. Bu yerga qöşiladigan taşqi repozitoriylar F-Droidʼning rasmiy repozitoriylaridan farqli qoida va standartlarga ega bölişi mumkin.\n\nQöşayotgan repozitoriyingiz işonçli ekaniga işonç hosil qiling.</string>
+    <string name="repo_intro">Repozitoriy — ilovalar uçun qöşimça manbadir. Bu yerga qöşiladigan taşqi repozitoriylar GHT Appsʼning rasmiy repozitoriylaridan farqli qoida va standartlarga ega bölişi mumkin.\n\nQöşayotgan repozitoriyingiz işonçli ekaniga işonç hosil qiling.</string>
     <string name="repo_state_fetching">Repozitoriy yuklab olinmoqda…</string>
     <string name="repo_mirror_exists">Bu mirror allaqaçon qöşilgan (%s).</string>
     <string name="repo_mirror_add_info">Siz qöşmoqçi bölgan URL (%s) mavjud repozitoriyning mirrorʼidir.</string>

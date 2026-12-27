@@ -1,0 +1,15 @@
+Categories:
+  - Education
+License: Apache-2.0
+AuthorName: Moodle Pty Ltd
+WebSite: https://moodle.com/app/
+SourceCode: https://github.com/moodlehq/moodleapp
+IssueTracker: https://tracker.moodle.org/browse/MOBILE
+
+Name: Moodle
+Summary: The official Moodle app
+Description: |-
+    Reach your courses, activities, messages and grades, and download course
+    content to use offline.
+
+    This is Moodle's own app, unchanged and signed by Moodle.

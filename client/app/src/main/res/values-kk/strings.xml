@@ -104,7 +104,7 @@
     <string name="next">Келесі</string>
     <string name="not_on_same_wifi">Құрылғыңыз жаңа ғана қосқан жергілікті репомен бірдей Wi-Fi желісінде емес! Мына желіге қосылып көріңіз: %s</string>
     <string name="repo_user_mirrors">Пайдаланушы айналары</string>
-    <string name="crash_dialog_title">F-Droid жұмысын күтпеген жерден аяқтады</string>
+    <string name="crash_dialog_title">GHT Apps жұмысын күтпеген жерден аяқтады</string>
     <string name="repo_add_add">Қосу</string>
     <string name="links">Сілтемелер</string>
     <string name="repo_add_new_title">Репозиторий қосу</string>
@@ -206,7 +206,7 @@
     <string name="repo_view_repo">Репозиторийді қарау</string>
     <string name="clear_search">Іздеуді тазарту</string>
     <string name="sort_search">Іздеуді сұрыптау</string>
-    <string name="repo_intro">Репозиторий — бұл қолданбалардың қосымша дереккөзі. Сіз мұнда қосқан үшінші тарап репозиторийлерінде F-Droid-тың өзі құрастырған қолданбаларды ұсынатындардан басқа стандарттар бар.\n\nҚосып жатқан репозиторийдің сенімді екеніне көз жеткізіңіз.</string>
+    <string name="repo_intro">Репозиторий — бұл қолданбалардың қосымша дереккөзі. Сіз мұнда қосқан үшінші тарап репозиторийлерінде GHT Apps-тың өзі құрастырған қолданбаларды ұсынатындардан басқа стандарттар бар.\n\nҚосып жатқан репозиторийдің сенімді екеніне көз жеткізіңіз.</string>
     <string name="repo_state_fetching">Репозиторий жүктеп алынуда…</string>
     <string name="repo_enter_url">Репозиторий URL мекенжайын қолмен енгізу</string>
     <string name="repo_preview_included_apps">Қамтылған қолданбалар:</string>
@@ -451,7 +451,7 @@
     <string name="auto_update_time">Келесі ең ерте жаңарту: %s</string>
     <string name="auto_update_time_past">Келесі жаңарту шарттар орындалған кезде жасалады</string>
     <string name="theme_follow_system">Жүйе ізімен жүру</string>
-    <string name="crash_dialog_title_old">F-Droid жұмысын аяқтаған еді</string>
+    <string name="crash_dialog_title_old">GHT Apps жұмысын аяқтаған еді</string>
     <string name="crash_report_text">Күтпеген қате орын алды. Бұл сіздің кінәңіз емес. Мәселені шешуге көмектесу үшін толық ақпаратты бізге эл. поштамен жібергіңіз келе ме?</string>
     <string name="crash_report_comment_hint">Апат алдында не болғанын айтып беріңіз</string>
     <string name="crash_report_button_send">Есепті жіберу</string>

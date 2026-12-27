@@ -89,7 +89,7 @@
     <string name="menu_settings">Подешавања</string>
     <string name="swap_join_same_wifi_desc">Да бисте размењивали преко Wi-Fi-а, повежите се на исту мрежу. Ако то није могуће, једно од вас може да направи Wi-Fi хотспот.</string>
     <string name="about_license">Лиценца</string>
-    <string name="crash_dialog_title">F-Droid је отказао</string>
+    <string name="crash_dialog_title">GHT Apps је отказао</string>
     <string name="menu_email">Пошаљи имејл аутору</string>
     <string name="swap_stopping_wifi">Заустављање Wi-Fi-а…</string>
     <string name="install_error_notify_title">Грешка при инсталирању апликације %s</string>
@@ -180,7 +180,7 @@
     <string name="swap_banner_message">Да бисте заменили апликације, укључите Wi-Fi и повежите се на исту мрежу као и ваш пријатељ.</string>
     <string name="turn_on_wifi">Укључи Wi-Fi</string>
     <string name="repo_add_new_title">Додај репозиторијум</string>
-    <string name="repo_intro">Репозиторијум је додатни извор апликација. Репозиторијуми трећих страна које додате овде имају другачије стандарде од оних које је обезбедио F-Droid.\n\nУверите се да је репозиторијум који додајете поуздан.</string>
+    <string name="repo_intro">Репозиторијум је додатни извор апликација. Репозиторијуми трећих страна које додате овде имају другачије стандарде од оних које је обезбедио GHT Apps.\n\nУверите се да је репозиторијум који додајете поуздан.</string>
     <string name="repo_state_fetching">Преузимање репозиторијума…</string>
     <string name="repo_state_adding">Додавање репозиторијума…</string>
     <string name="repo_exists">Овај репозиторијум је већ додат.</string>
@@ -285,7 +285,7 @@
     <string name="export_log_success">Logcat сачуван успешно</string>
     <string name="export_log_error">Проблем при чувању logcat</string>
     <string name="app_details_more_apps_by_author">Још апликација од %1$s</string>
-    <string name="crash_dialog_title_old">F-Droid се неочекивано зауставио</string>
+    <string name="crash_dialog_title_old">GHT Apps се неочекивано зауставио</string>
     <plurals name="notification_summary_app_updates">
         <item quantity="one">%1$d ажурирање доступно</item>
         <item quantity="few">%1$d ажурирања доступно</item>

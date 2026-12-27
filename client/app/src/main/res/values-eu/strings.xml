@@ -186,7 +186,7 @@
     <string name="turn_on_wifi">Aktibatu wifia</string>
     <string name="app_name_basic">F-Droid Basic</string>
     <string name="about_title_basic">F-Droid Basic-i buruz</string>
-    <string name="repo_intro">Biltegi bat aplikazioen iturri gehigarria da. Hemen gehitzen dituzun hirugarrenen biltegiek estandar desberdinak dituzte F-Droidek berak sortutako aplikazioak eskaintzen dituztenek baino.
+    <string name="repo_intro">Biltegi bat aplikazioen iturri gehigarria da. Hemen gehitzen dituzun hirugarrenen biltegiek estandar desberdinak dituzte GHT Appsek berak sortutako aplikazioak eskaintzen dituztenek baino.
 \n
 \nMesedez, ziurtatu gehitzen ari zaren biltegia fidagarria dela.</string>
     <string name="repo_enter_url">Sartu biltegiaren URLa eskuz</string>
@@ -301,7 +301,7 @@
     <string name="technical_info">Informazio teknikoa</string>
     <string name="package_name">Paketearen izena:</string>
     <string name="installed_version">Instalatutako bertsioa:</string>
-    <string name="crash_dialog_title_old">F-Droidek huts egin du</string>
+    <string name="crash_dialog_title_old">GHT Appsek huts egin du</string>
     <string name="ipfsgw_summary_new">Deskargatu aplikazioak IPFS web amaierako puntuak erabiliz</string>
     <string name="call_to_action_keepandroidopen">F-Droid mehatxupean dago. Google zure gailuan aplikazioak instalatzeko modua aldatzen ari da. Zure laguntza behar dugu.</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org</string>

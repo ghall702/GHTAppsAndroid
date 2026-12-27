@@ -26,7 +26,7 @@
     <string name="pref_language">භාෂාව</string>
     <string name="install_history">ස්ථාපන ඉතිහාසය</string>
     <string name="menu_add_repo">නව ගබඩාව</string>
-    <string name="crash_dialog_title">F-Droid බිඳ වැටී ඇත</string>
+    <string name="crash_dialog_title">GHT Apps බිඳ වැටී ඇත</string>
     <string name="notification_title_single_update_available">අප්ඩේට් ඇත</string>
     <string name="notification_title_summary_install_error">ඉන්ස්ටොල් කිරීම අසාර්ථකයි</string>
     <string name="less">අඩු</string>

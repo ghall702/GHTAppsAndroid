@@ -25,7 +25,7 @@
     <string name="not_on_same_wifi">Ton periferic es pas sul meteis Wi Fi que lo depaus local que venes d\'ajustar ! Ensajas de jónher aquela ret : %s</string>
     <string name="wifi">Wi-Fi</string>
     <string name="swap_send_fdroid">Enviar F-Droid</string>
-    <string name="crash_dialog_title">F-Droid s\'es plantat</string>
+    <string name="crash_dialog_title">GHT Apps s\'es plantat</string>
     <string name="notification_title_single_update_available">Actualizada disponibla</string>
     <string name="notification_title_summary_install_error">L\'installacion a mal escasut</string>
     <string name="app_name_basic">Aqueste es lo nom de l\'aplicacion de la version de basa del client F-Droid.</string>

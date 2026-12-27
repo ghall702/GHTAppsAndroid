@@ -112,7 +112,7 @@
     <string name="not_on_same_wifi">நீங்கள் சேர்த்த உள்ளக களஞ்சியத்தின் அதே Wi-Fi இல் உங்கள் சாதனம் இல்லை! இப்பிணையத்தில் சேர முயற்சிக்கவும்: %s</string>
     <string name="notification_title_summary_install_error">நிறுவுதல் தோல்வியுற்றது</string>
     <string name="notification_title_single_update_available">புதுப்பிப்பு உள்ளது</string>
-    <string name="crash_dialog_title">எஃப்-ட்ராய்டு (F-Droid) செயலிழந்தது</string>
+    <string name="crash_dialog_title">எஃப்-ட்ராய்டு (GHT Apps) செயலிழந்தது</string>
     <string name="swap_send_fdroid">F-Droid அனுப்பு</string>
     <string name="apps">செயலிகள்</string>
     <string name="swap_welcome">எஃப்-ட்ராய்டுக்கு (F-Droid) வரவேற்கிறோம்!</string>

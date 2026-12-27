@@ -179,7 +179,7 @@
     <string name="swap_banner_message">За да разменяте приложения и двамата се свържете към една безжична мрежа.</string>
     <string name="turn_on_wifi">Включване на безжична мрежа</string>
     <string name="repo_add_new_title">Добавяне на хранилище</string>
-    <string name="repo_intro">Хранилището е допълнителен източник на приложения. Тези хранилища, които добавяте имат различни изисквания към приложенията от вграденото във F-Droid.\n\nДобавяйте само хранилища, на които имате доверие.</string>
+    <string name="repo_intro">Хранилището е допълнителен източник на приложения. Тези хранилища, които добавяте имат различни изисквания към приложенията от вграденото във GHT Apps.\n\nДобавяйте само хранилища, на които имате доверие.</string>
     <string name="repo_state_fetching">Зареждане на хранилище…</string>
     <string name="repo_state_adding">Добавяне на хранилище…</string>
     <string name="repo_enter_url">Ръчно въведете адреса на хранилището</string>
@@ -248,7 +248,7 @@
         <item quantity="one">%1$d налично издание</item>
         <item quantity="other">%1$d налични издания</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid се срина</string>
+    <string name="crash_dialog_title_old">GHT Apps се срина</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
     <string name="menu_about">Относно</string>

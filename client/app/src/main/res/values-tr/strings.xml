@@ -89,7 +89,7 @@
     <string name="swap_qr_isnt_for_swap">Taradığınız QR kodu bir takas kodu gibi görünmüyor.</string>
     <string name="theme_light">Aydınlık</string>
     <string name="theme_dark">Karanlık</string>
-    <string name="crash_dialog_title">F-Droid çöktü</string>
+    <string name="crash_dialog_title">GHT Apps çöktü</string>
     <string name="wifi_ap">Erişim noktası</string>
     <string name="swap_join_same_wifi_desc">Kablosuz ağ üzerinden takas yapmak istiyorsanız, aynı ağda olduğunuzdan emin olun. Eğer aynı ağa erişiminiz yoksa, biriniz bir kablosuz ağ erişim noktası oluşturabilir.</string>
     <string name="swap_join_this_hotspot">Arkadaşınızın bağlantı noktanıza bağlanmasına yardım edin</string>
@@ -189,7 +189,7 @@
     <string name="repo_state_fetching">Depo getiriliyor…</string>
     <string name="repo_io_error">Depoya bağlanırken hata oluştu.</string>
     <string name="repo_enter_url">Depo URL\'sini elle girin</string>
-    <string name="repo_intro">Depo, ek bir uygulama kaynağıdır. Buraya eklediğiniz üçüncü tarafların standartları, F-Droid\'in kendisi tarafından oluşturulan uygulamaları sağlayanlardan farklı standartlara sahiptir.
+    <string name="repo_intro">Depo, ek bir uygulama kaynağıdır. Buraya eklediğiniz üçüncü tarafların standartları, GHT Apps\'in kendisi tarafından oluşturulan uygulamaları sağlayanlardan farklı standartlara sahiptir.
 \n
 \nLütfen eklediğiniz deponun güvenilir olduğundan emin olun.</string>
     <string name="swap_banner_message">Uygulamaları paylaşmak için Wi-Fi\'nizi açın ve arkadaşınızla aynı ağa bağlanın.</string>
@@ -256,7 +256,7 @@
         <item quantity="one">%1$d güncelleme var</item>
         <item quantity="other">%1$d güncelleme var</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid çöktü</string>
+    <string name="crash_dialog_title_old">GHT Apps çöktü</string>
     <string name="menu_about">Hakkında</string>
     <string name="menu_discover">Keşfet</string>
     <string name="menu_apps_my">Uygulamalarım</string>

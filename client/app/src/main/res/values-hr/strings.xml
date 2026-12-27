@@ -101,7 +101,7 @@
     <string name="installing">Instaliranje…</string>
     <string name="theme_light">Svijetla</string>
     <string name="theme_dark">Tamna</string>
-    <string name="crash_dialog_title">F-Droid je prekinuo raditi</string>
+    <string name="crash_dialog_title">GHT Apps je prekinuo raditi</string>
     <string name="update_auto_install">Automatski instaliraj nove verzije</string>
     <string name="notification_title_single_update_available">Dostupna je nova verzija</string>
     <string name="notification_title_summary_install_error">Instalacija nije uspjela</string>
@@ -218,7 +218,7 @@
     <string name="export_log_success">Logcat je uspješno spremljen</string>
     <string name="export_log_error">Greška pri spremanju logcata</string>
     <string name="app_details_more_apps_by_author">Više aplikacija od %1$s</string>
-    <string name="repo_intro">Repozitorij je dodatni izvor aplikacija. Aplikacije trećih strana koje ovdje dodaš imaju drugačije standarde od onih koje pružaju aplikacije koje je izradio sam F-Droid.\n\nOsiguraj da je repozitorij koji dodaješ pouzdan.</string>
+    <string name="repo_intro">Repozitorij je dodatni izvor aplikacija. Aplikacije trećih strana koje ovdje dodaš imaju drugačije standarde od onih koje pružaju aplikacije koje je izradio sam GHT Apps.\n\nOsiguraj da je repozitorij koji dodaješ pouzdan.</string>
     <string name="repo_scan_qr_code">Snimi QR kod</string>
     <string name="repo_state_fetching">Preuzimanje repozitorija …</string>
     <string name="repo_state_adding">Dodavanje repozitorija …</string>
@@ -254,7 +254,7 @@
     <string name="auto_update_time">Najranije sljedeće aktualiziranje: %s</string>
     <string name="auto_update_time_past">Sljedeće aktualiziranje kada su uvjeti ispunjeni</string>
     <string name="repo_list_info_text">Repozitorij je izvor aplikacija. Ovaj popis prikazuje sve trenutačno dodane repozitorije. Deaktivirani repozitoriji se ne koriste.\n\nAko se aplikacija nalazi u više repozitorija, automatski se preferira repozitorij koji je viši u popisu. Redoslijed repozitorija se može promijeniti dugim pritiskom i povlačenjem.</string>
-    <string name="crash_dialog_title_old">F-Droid je prekinuo raditi</string>
+    <string name="crash_dialog_title_old">GHT Apps je prekinuo raditi</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
     <string name="menu_about">Informacije</string>

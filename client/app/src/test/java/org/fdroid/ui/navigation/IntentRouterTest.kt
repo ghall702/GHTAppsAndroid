@@ -96,7 +96,7 @@ class IntentRouterTest {
   }
 
   @Test
-  fun testRepoUris() {
+  fun testRepoUrisAreIgnored() {
     listOf(
         "fdroidrepos://example.org/repo",
         "FDROIDREPOS://example.org/repo",
@@ -106,7 +106,7 @@ class IntentRouterTest {
       .forEach { uri ->
         val i = Intent(ACTION_VIEW).apply { data = uri.toUri() }
         intentRouter.accept(i)
-        assertEquals(NavigationKey.AddRepo(uri), navigator.last)
+        assertEquals(NavigationKey.Discover, navigator.last)
       }
   }
 }

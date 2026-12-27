@@ -92,7 +92,7 @@
     <string name="theme_dark">深色</string>
     <string name="about_license">许可证</string>
     <string name="menu_email">发邮件给作者</string>
-    <string name="crash_dialog_title">F-Droid 已停止运行</string>
+    <string name="crash_dialog_title">GHT Apps 已停止运行</string>
     <string name="swap_stopping_wifi">正在停止 Wi-Fi…</string>
     <string name="install_error_notify_title">安装 %s 出错</string>
     <string name="installing">正在安装…</string>
@@ -185,7 +185,7 @@
     <string name="repo_add_new_title">添加仓库</string>
     <string name="turn_on_wifi">打开 Wi-Fi</string>
     <string name="swap_banner_message">要交换应用，请启动 Wi-Fi，并连接到和你的好友相同的网络。</string>
-    <string name="repo_intro">仓库是额外的应用来源。 你在此添加的第三方仓库和那些提供由 F-Droid 自行构建应用的仓库在标准方面并不一样。
+    <string name="repo_intro">仓库是额外的应用来源。 你在此添加的第三方仓库和那些提供由 GHT Apps 自行构建应用的仓库在标准方面并不一样。
 \n
 \n请确保你正添加的仓库是可信的。</string>
     <string name="nearby_splace__external_storage_permission_button">试一试</string>
@@ -248,7 +248,7 @@
     <plurals name="notification_summary_app_updates">
         <item quantity="other">有 %1$d 个更新可用</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid 崩溃了</string>
+    <string name="crash_dialog_title_old">GHT Apps 崩溃了</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly 基础版</string>
     <string name="call_to_action_keepandroidopen">F-Droid 正面临威胁。Google 正在改变您在您的设备上安装应用的方式。我们需要您的帮助。</string>

@@ -40,12 +40,6 @@ class IntentRouter(private val navigator: Navigator) : Consumer<Intent> {
       } else if (uri.path?.matches(packagesUrlRegex) == true) {
         val packageName = uri.lastPathSegment ?: return
         navigator.navigate(NavigationKey.AppDetails(packageName))
-      } else if (
-        uri.scheme == "fdroidrepos" ||
-          uri.scheme == "FDROIDREPOS" ||
-          (uri.scheme == "https" && uri.host == "fdroid.link")
-      ) {
-        navigator.navigate(NavigationKey.AddRepo(uri.toString()))
       }
     } else if (ACTION_MY_APPS == intent.action) {
       val lastOnBackStack = navigator.last

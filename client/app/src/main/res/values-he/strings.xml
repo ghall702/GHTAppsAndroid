@@ -94,7 +94,7 @@
     <string name="repo_details">מאגר</string>
     <string name="about_license">רישיון</string>
     <string name="menu_email">שליחת דוא״ל ליוצר</string>
-    <string name="crash_dialog_title">‏F-Droid קרסה</string>
+    <string name="crash_dialog_title">‏GHT Apps קרסה</string>
     <string name="swap_stopping_wifi">חיבור הרשת האלחוטי מופסק…</string>
     <string name="update_auto_install">התקנת עדכונים אוטומטית</string>
     <string name="app__install_downloaded_update">עדכון</string>
@@ -182,7 +182,7 @@
     <string name="swap_banner_message">כדי להחליף יישומונים, יש להפעיל את הרשת האלחוטית ולהתחבר לאותה רשת אלחוטית כמו חבריך.</string>
     <string name="turn_on_wifi">הפעלת רשת אלחוטית</string>
     <string name="repo_add_new_title">הוספת מאגר</string>
-    <string name="repo_intro">מאגר הוא מקור נוסף של יישומונים. ליישומוני צד־שלישי שיתווספו כאן יש תקנים אחרים לעומת אלו שמספקים יישומונים שנבנו על ידי F-Droid עצמם.
+    <string name="repo_intro">מאגר הוא מקור נוסף של יישומונים. ליישומוני צד־שלישי שיתווספו כאן יש תקנים אחרים לעומת אלו שמספקים יישומונים שנבנו על ידי GHT Apps עצמם.
 \n
 \nנא לוודא שהמאגר שבחרת להוסיף מהימן.</string>
     <string name="repo_state_fetching">המאגר נמשך…</string>
@@ -251,7 +251,7 @@
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly בסיסי</string>
     <string name="app_details_more_apps_by_author">יישומונים נוספים מאת %1$s</string>
-    <string name="crash_dialog_title_old">F-Droid קרסה</string>
+    <string name="crash_dialog_title_old">GHT Apps קרסה</string>
     <plurals name="notification_summary_app_updates">
         <item quantity="one">יש עדכון</item>
         <item quantity="two">יש שני עדכונים</item>

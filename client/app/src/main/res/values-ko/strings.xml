@@ -97,7 +97,7 @@
     <string name="swap_stopping_wifi">Wi-Fi 중지 중…</string>
     <string name="install_error_notify_title">%s 설치 중 오류</string>
     <string name="installing">설치 중…</string>
-    <string name="crash_dialog_title">F-Droid가 중지됨</string>
+    <string name="crash_dialog_title">GHT Apps가 중지됨</string>
     <string name="main_menu__categories">카테고리</string>
     <string name="main_menu__swap_nearby">Nearby</string>
     <string name="notification_title_single_update_available">업데이트 사용 가능</string>
@@ -199,7 +199,7 @@
     <string name="repo_list_info_text">저장소는 앱의 소스입니다. 이 목록은 현재 추가한 저장소를 보여줍니다. 비활성화한 저장소는 사용되지 않습니다.\n \n앱이 여러 저장소에 있는 경우 목록의 상단에 있는 저장소를 자동으로 우선합니다. 길게 누른 뒤 드래그하여 저장소의 순서를 바꿀 수 있습니다.</string>
     <string name="nearby_splach__external_storage_permission_explainer">F-Droid는 SD 카드의 저장소 및 미러를 검색할 수 있지만, 권한이 필요합니다.</string>
     <string name="turn_on_wifi">Wi-Fi 켜기</string>
-    <string name="repo_intro">저장소는 앱의 추가적인 소스입니다. 서드파티 저장소를 추가하면 F-Droid에서 자체적으로 빌드하여 제공하는 앱과는 다른 기준이 적용됩니다.\n\n신뢰할 수 있는 저장소만 추가하십시오.</string>
+    <string name="repo_intro">저장소는 앱의 추가적인 소스입니다. 서드파티 저장소를 추가하면 GHT Apps에서 자체적으로 빌드하여 제공하는 앱과는 다른 기준이 적용됩니다.\n\n신뢰할 수 있는 저장소만 추가하십시오.</string>
     <string name="repo_exists">이 저장소는 이미 추가되었습니다.</string>
     <string name="repo_error_adding_archive">아카이브 저장소는 직접 추가할 수 없습니다. 목록에서 저장소를 누른 뒤 그곳에서 아카이브를 활성화하십시오.</string>
     <string name="repositories_last_update_never">한 적 없음</string>
@@ -279,7 +279,7 @@
     <string name="technical_info">기술적 정보</string>
     <string name="package_name">패키지 이름:</string>
     <string name="installed_version">설치된 버전:</string>
-    <string name="crash_dialog_title_old">F-Droid에서 충돌이 일어났습니다</string>
+    <string name="crash_dialog_title_old">GHT Apps에서 충돌이 일어났습니다</string>
     <string name="call_to_action_keepandroidopen">F-Droid가 위험에 처했습니다. 구글이 여러분의 기기에 앱을 설치하는 방식을 바꾸려고 합니다. 여러분의 도움이 필요합니다.</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org</string>
     <string name="app_name_full_nightly">F-Nightly</string>

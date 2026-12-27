@@ -1,0 +1,11 @@
+# Settings for `fdroid update`. The keystore password comes from the environment.
+repo_url: https://ghall702.github.io/GHTAppsAndroid/fdroid/repo
+repo_name: GEORGEHALLTUITION
+repo_description: Apps from GEORGEHALLTUITION.
+repo_icon: icon.png
+archive_older: 0
+repo_keyalias: repo
+keystore: keystore.p12
+keystorepass: {env: GHT_KEYSTORE_PASSWORD}
+keypass: {env: GHT_KEYSTORE_PASSWORD}
+keydname: CN=GEORGEHALLTUITION Apps repo, O=GEORGEHALLTUITION

@@ -1,1 +1,69 @@
+<div align="center">
+
+<img src="marketplace/icon.png" width="112" height="112" alt="GHT Apps icon">
+
 # GHT Apps
+
+**The GEORGEHALLTUITION app store for Android and Fire tablets.**<br>
+It installs your apps, then keeps them and itself up to date.
+
+**[Install page](https://ghall702.github.io/GHTAppsAndroid/)**
+
+</div>
+
+## What's in it
+
+| App | Where updates come from |
+| --- | --- |
+| **GHT Apps** (this store) | Built here whenever `client/` changes |
+| **George Hall Library** | [GHTLibraryAndroid releases](https://github.com/ghall702/GHTLibraryAndroid/releases) |
+| **Moodle** | Moodle's official Android download, signed by Moodle |
+| **Aegis Authenticator** | [Aegis releases](https://github.com/beemdevelopment/Aegis/releases). Makes 6-digit sign-in codes without Google services |
+| **Private apps** | Your own server, with an access code. See [private/](private/README.md) |
+
+## Switch it on (once)
+
+1. **Settings → Pages → Source:** choose **GitHub Actions**.
+2. **Settings → Secrets and variables → Actions:** add `GHT_KEYSTORE_BASE64` and `GHT_KEYSTORE_PASSWORD` from your saved copy.
+3. **Actions → Marketplace → Run workflow.**
+
+The repository must stay public, or tablets can't download from it.
+
+**Back up the signing key and its password.** Without them you can't update the store on tablets that already have it. Never commit them.
+
+## How updates work
+
+- Every two hours, GitHub looks for new versions of each app and republishes the catalogue.
+- An app is only published if it is the right app, signed by the key listed in [`marketplace/apps.json`](marketplace/apps.json). If anything doesn't match, nothing changes on the tablets and GitHub emails you.
+- Tablets check about every four hours on Wi-Fi. Once a day, while idle, they install what's new.
+- **Android 12 and newer** installs updates silently for apps that came from this store. **Older versions, including Fire OS 7 and 8,** ask someone to tap Install, unless the store is the tablet's device owner. See [tablets/](tablets/README.md).
+
+## Add one of your own apps
+
+Add it to `marketplace/apps.json`, with a description in `marketplace/metadata/<app ID>.yml`. Its APK must be on that repository's GitHub releases, tagged with a rising version such as `v1.0.5`.
+
+```json
+{ "id": "com.example.app", "github": "ghall702/Example", "tag": "v", "signer": "<SHA-256 from: apksigner verify --print-certs app.apk>" }
+```
+
+This catalogue is public, so only add apps you may share with anyone.
+
+## For developers
+
+```
+client/       The store: a fork of the F-Droid client 2.0.3
+marketplace/  App list, descriptions, and the script that builds the signed catalogue
+private/      Server setup for apps behind an access code
+tablets/      Setting up tablets over USB
+```
+
+```
+cd client && ./gradlew :app:testBasicDefaultDebugUnitTest :app:assembleBasicDefaultDebug
+python3 -m unittest discover -s marketplace
+```
+
+To bring in a newer F-Droid: `git subtree pull --prefix client https://gitlab.com/fdroid/fdroidclient.git <version> --squash`
+
+What differs from F-Droid: name, icon and colours; only these repositories, with no way to add others; the access code; and the device owner receiver.
+
+GHT Apps is a modified version of the [F-Droid client](https://gitlab.com/fdroid/fdroidclient), under the [GPL 3.0 or later](client/LICENSE). F-Droid doesn't make, endorse or support it.

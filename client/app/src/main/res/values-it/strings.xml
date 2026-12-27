@@ -100,7 +100,7 @@
     <string name="apps">Applicazioni</string>
     <string name="swap_nearby">Scambio nelle vicinanze</string>
     <string name="menu_email">Invia una mail all\'autore</string>
-    <string name="crash_dialog_title">Arresto anomalo di F-Droid</string>
+    <string name="crash_dialog_title">Arresto anomalo di GHT Apps</string>
     <string name="swap_stopping_wifi">Spegnimento del Wi-Fi…</string>
     <string name="install_error_notify_title">Errore durante l\'installazione di %s</string>
     <string name="installing">Installazione…</string>
@@ -188,7 +188,7 @@
     <string name="swap_banner_message">Per scambiare le app, accendi il Wi-Fi e connettiti alla stessa rete del tuo amico.</string>
     <string name="turn_on_wifi">Accendi il wifi</string>
     <string name="repo_add_new_title">Aggiungi repository</string>
-    <string name="repo_intro">Un repository è una fonte aggiuntiva di app. Quelli di terze parti che aggiungi qui, hanno standard diversi rispetto a quelli che forniscono app compilate da F-Droid stesso. \n \nAssicurati che il repository che stai aggiungendo sia affidabile.</string>
+    <string name="repo_intro">Un repository è una fonte aggiuntiva di app. Quelli di terze parti che aggiungi qui, hanno standard diversi rispetto a quelli che forniscono app compilate da GHT Apps stesso. \n \nAssicurati che il repository che stai aggiungendo sia affidabile.</string>
     <string name="repo_state_fetching">Recupero repository…</string>
     <string name="repo_state_adding">Aggiunta del repository in corso…</string>
     <string name="repo_enter_url">Inserisci l\'URL del repository a mano</string>
@@ -259,7 +259,7 @@
         <item quantity="other">%1$d aggiornamenti disponibili</item>
     </plurals>
     <string name="pref_export_log_title">Registrazione debug</string>
-    <string name="crash_dialog_title_old">F-Droid si è arrestato in maniera anomala</string>
+    <string name="crash_dialog_title_old">GHT Apps si è arrestato in maniera anomala</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
     <string name="menu_discover">Scopri</string>

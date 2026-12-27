@@ -12,7 +12,7 @@ import org.fdroid.settings.SettingsManager
 @InstallIn(SingletonComponent::class)
 object DownloadModule {
 
-  private const val USER_AGENT = "F-Droid ${BuildConfig.VERSION_NAME}"
+  private const val USER_AGENT = "GHTApps ${BuildConfig.VERSION_NAME}"
 
   @Provides
   @Singleton

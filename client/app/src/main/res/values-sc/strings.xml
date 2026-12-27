@@ -89,7 +89,7 @@
     <string name="less">Prus pagu</string>
     <string name="menu_settings">Preferèntzias</string>
     <string name="about_license">Litzèntzia</string>
-    <string name="crash_dialog_title">F-Droid s\'est serradu</string>
+    <string name="crash_dialog_title">GHT Apps s\'est serradu</string>
     <string name="menu_email">Iscrie a s’autore</string>
     <string name="swap_stopping_wifi">Firmende su Wi-Fi…</string>
     <string name="install_error_notify_title">Errore installende %s</string>
@@ -191,7 +191,7 @@
     <string name="repo_io_error">Errore de connessione a su depòsitu.</string>
     <string name="ipfsgw_caption_custom_gateways">Ghennas de collegamentu personalizadas IPFS</string>
     <string name="paste">Incolla</string>
-    <string name="repo_intro">Unu depòsitu est una fonte additzionale de aplicatziones. Sos de tertzos chi annanghes inoghe tenent istandards diferentes cunfronta a sos chi frunint sas aplicatziones cumpiladas dae F-Droid matessi. \n \nAssegura·ti chi su depòsitu chi ses annanghende siat fidadu.</string>
+    <string name="repo_intro">Unu depòsitu est una fonte additzionale de aplicatziones. Sos de tertzos chi annanghes inoghe tenent istandards diferentes cunfronta a sos chi frunint sas aplicatziones cumpiladas dae GHT Apps matessi. \n \nAssegura·ti chi su depòsitu chi ses annanghende siat fidadu.</string>
     <string name="swap_connection_indexv0_error">Ses chirchende de ti collegare a calicunu cun una versione betza de F-Droid. Pro si collegare depet agiornare s\'aplicatzione F-Droid sua. Podet impreare su cuncàmbiu pro agiornare s\'aplicatzione de F-Droid sua pro mèdiu de tene.</string>
     <string name="repo_num_apps_button">Mustra sas aplicatziones</string>
     <string name="ipfsgw_add_add">Annanghe</string>

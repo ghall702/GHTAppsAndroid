@@ -82,7 +82,7 @@
     <string name="installing">Setur upp…</string>
     <string name="theme_light">Ljóst</string>
     <string name="theme_dark">Dökkt</string>
-    <string name="crash_dialog_title">F-Droid hrundi</string>
+    <string name="crash_dialog_title">GHT Apps hrundi</string>
     <string name="swap_join_same_wifi">Tengstu sama þráðlausa Wi-Fi netinu og vinur þinn</string>
     <string name="swap_intro">Tengstu fólki í nágrenninu og skipstu á forritum við það.</string>
     <string name="swap_qr_isnt_for_swap">QR-kóðinn sem þú skannaðir lítur ekki út eins og býttikóði.</string>
@@ -192,7 +192,7 @@
     <string name="ipfsgw_caption_custom_gateways">Sérsniðnar IPFS-netgáttir</string>
     <string name="repo_enter_url">Settu handvirkt inn slóð hugbúnaðarsafns</string>
     <string name="paste">Líma</string>
-    <string name="repo_intro">Hugbúnaðarsafn er viðbótaruppspretta fyrir forrit og fleira. Hugbúnaðarsöfn frá utanaðkomandi aðilum sem þú bætir við hér, gætu verið með önnur viðmið og staðla en þau sem byggja forrit fyrir sjálft F-Droid safnið. \n \nGakktu úr skugga um að hugbúnaðarsafninu sem þú ert að bæta við sé treystandi.</string>
+    <string name="repo_intro">Hugbúnaðarsafn er viðbótaruppspretta fyrir forrit og fleira. Hugbúnaðarsöfn frá utanaðkomandi aðilum sem þú bætir við hér, gætu verið með önnur viðmið og staðla en þau sem byggja forrit fyrir sjálft GHT Apps safnið. \n \nGakktu úr skugga um að hugbúnaðarsafninu sem þú ert að bæta við sé treystandi.</string>
     <string name="swap_connection_indexv0_error">Þú ert að reyna að tengjast einhverjum sem er með úrelta útgáfu af F-Droid. Til að tenging geti komist á þurfa viðkomandi að uppfæra F-Droid-forritið. Þeir geta notað forritaskipti til að uppfæra F-Droid forritið frá þér.</string>
     <string name="repo_num_apps_button">Birta forrit</string>
     <string name="ipfsgw_add_add">Bæta við</string>
@@ -250,7 +250,7 @@
     <string name="export_log_error">Villa við að vista logcat-atvikaskrá</string>
     <string name="app_name_full_nightly">F-Nightly dagleg útgáfa</string>
     <string name="app_name_basic_nightly">F-Nightly dagleg grunnútgáfa</string>
-    <string name="crash_dialog_title_old">F-Droid hrundi</string>
+    <string name="crash_dialog_title_old">GHT Apps hrundi</string>
     <string name="call_to_action_keepandroidopen">F-Droid er núna ógnað. Google ætlar að breyta því hvernig þú mátt setja upp forrit á tækjunum þínum. Við þörfnumst hjálpar frá þér.</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org</string>
     <string name="menu_about">Um hugbúnaðinn</string>

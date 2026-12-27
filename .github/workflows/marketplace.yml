@@ -1,0 +1,122 @@
+# Keeps the store up to date by itself:
+#  1. when client/ has changed, builds, signs and releases a new GHT Apps
+#  2. collects the newest version of every app in marketplace/apps.json
+#  3. publishes the signed catalogue on GitHub Pages, where the tablets look for updates
+name: Marketplace
+
+on:
+  push:
+    branches-ignore: ["claude/**"]
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: marketplace
+
+jobs:
+  ready:
+    runs-on: ubuntu-latest
+    if: github.ref_name == github.event.repository.default_branch
+    outputs:
+      signing: ${{ steps.check.outputs.signing }}
+      store: ${{ steps.check.outputs.store }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - id: check
+        env:
+          KEYSTORE: ${{ secrets.GHT_KEYSTORE_BASE64 }}
+          PASSWORD: ${{ secrets.GHT_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE" ] || [ -z "$PASSWORD" ]; then
+            echo "::warning::Nothing published: add the two signing secrets first (see README)."
+            exit 0
+          fi
+          echo "signing=true" >> "$GITHUB_OUTPUT"
+          last=$(git tag --list 'store-v*' --sort=-v:refname | head -1)
+          if [ -z "$last" ] || ! git diff --quiet "$last" HEAD -- client; then
+            echo "store=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  store:
+    needs: ready
+    if: needs.ready.outputs.store == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v6
+      - name: Test
+        working-directory: client
+        run: ./gradlew :app:testBasicDefaultDebugUnitTest
+      - name: Build the signed store
+        working-directory: client
+        env:
+          KEYSTORE: ${{ secrets.GHT_KEYSTORE_BASE64 }}
+          GHT_KEYSTORE_FILE: ${{ runner.temp }}/keystore.p12
+          GHT_KEYSTORE_PASSWORD: ${{ secrets.GHT_KEYSTORE_PASSWORD }}
+          GHT_SUPPORT_EMAIL: ${{ vars.GHT_SUPPORT_EMAIL }}
+        run: |
+          export GHT_VERSION_CODE=$((100 + GITHUB_RUN_NUMBER))
+          printf '%s' "$KEYSTORE" | base64 -d > "$GHT_KEYSTORE_FILE"
+          ./gradlew :app:assembleBasicDefaultRelease
+          rm "$GHT_KEYSTORE_FILE"
+          cp app/build/outputs/apk/basicDefault/release/app-basic-default-release.apk "$RUNNER_TEMP/GHTApps.apk"
+      - name: Release it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=1.0.$((100 + GITHUB_RUN_NUMBER))
+          gh release create "store-v$version" "$RUNNER_TEMP/GHTApps.apk" \
+            --target "$GITHUB_SHA" --title "GHT Apps $version" --notes "A new version of the store."
+
+  publish:
+    needs: [ready, store]
+    # A store that fails to build mustn't hold up updates to the other apps.
+    if: ${{ !cancelled() && needs.ready.outputs.signing == 'true' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+      actions: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install fdroidserver==2.4.6
+      - name: Build the catalogue
+        env:
+          KEYSTORE: ${{ secrets.GHT_KEYSTORE_BASE64 }}
+          GHT_KEYSTORE_FILE: ${{ runner.temp }}/keystore.p12
+          GHT_KEYSTORE_PASSWORD: ${{ secrets.GHT_KEYSTORE_PASSWORD }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          printf '%s' "$KEYSTORE" | base64 -d > "$GHT_KEYSTORE_FILE"
+          marketplace/build_site.py "$RUNNER_TEMP/site"
+          rm "$GHT_KEYSTORE_FILE"
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+      - name: Stay switched on
+        # GitHub stops scheduled runs after 60 days without a commit. This resets the clock.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable marketplace.yml

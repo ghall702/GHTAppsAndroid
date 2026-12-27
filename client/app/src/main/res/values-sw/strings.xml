@@ -46,7 +46,7 @@
     <string name="menu_install">Simika</string>
     <string name="next">Inayofuata</string>
     <string name="repo_details">Ghala</string>
-    <string name="crash_dialog_title">F-Droid imepata hitilafu</string>
+    <string name="crash_dialog_title">GHT Apps imepata hitilafu</string>
     <string name="notification_title_single_update_available">Sasisho Linapatikana</string>
     <string name="SignatureMismatch">Toleo jipya limetiwa saini na ufunguo tofauti na wa zamani. Ili kusimika toleo jipya, la zamani lazima liondolewe kwanza. Tafadhali fanya hivi na ujaribu tena. (Kumbuka kuwa kusimikua kutafuta data yoyote ya ndani iliyohifadhiwa na apu)</string>
     <string name="version">Toleo</string>
@@ -182,7 +182,7 @@
     <string name="theme_light">Angavu</string>
     <string name="theme_dark">Giza</string>
     <string name="repo_add_new_title">Ongeza ghala</string>
-    <string name="repo_intro">Ghala ni chanzo cha nyongeza cha apu. Yale ya wahusika wa tatu unayoyaongeza hapa yana viwango tofauti na yale yanayotoa api zilizoundwa na F-Droid yenyewe.
+    <string name="repo_intro">Ghala ni chanzo cha nyongeza cha apu. Yale ya wahusika wa tatu unayoyaongeza hapa yana viwango tofauti na yale yanayotoa api zilizoundwa na GHT Apps yenyewe.
 \n
 \nTafadhali hakikisha kuwa ghala unaloongeza linaaminika.</string>
     <string name="repo_state_fetching">Inaleta ghala…</string>

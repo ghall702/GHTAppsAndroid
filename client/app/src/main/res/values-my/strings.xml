@@ -71,7 +71,7 @@
     <string name="installing">ထည့်သွင်းနေပါသည်</string>
     <string name="theme_light">အလင္း</string>
     <string name="theme_dark">အေမွာင္</string>
-    <string name="crash_dialog_title">F-Droid ခဏရပ္သြားပါသည္</string>
+    <string name="crash_dialog_title">GHT Apps ခဏရပ္သြားပါသည္</string>
     <string name="update_auto_install">အသစ်ထွက်ရှိမှုများကိုအလိုအလျောက်သွင်းမည်</string>
     <string name="app__install_downloaded_update">အသစ်ထွက်ရှိခြင်း</string>
     <string name="installed_apps__activity_title">သွင်းခဲ့သော အက်ပ်စ်များ</string>

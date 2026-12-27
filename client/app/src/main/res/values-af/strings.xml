@@ -103,7 +103,7 @@
     <string name="installing">Installeer tans…</string>
     <string name="theme_light">Lig</string>
     <string name="theme_dark">Donker</string>
-    <string name="crash_dialog_title">F-Droid het ineengestort</string>
+    <string name="crash_dialog_title">GHT Apps het ineengestort</string>
     <string name="notification_title_single_update_available">Opdatering beskikbaar</string>
     <string name="notification_title_summary_installing">Installering van</string>
     <string name="notification_title_summary_install_error">Installering het misluk</string>

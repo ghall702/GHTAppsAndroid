@@ -117,7 +117,7 @@
     <string name="installing">Yn gosod…</string>
     <string name="theme_light">Golau</string>
     <string name="theme_dark">Tywyll</string>
-    <string name="crash_dialog_title">Mae F-Droid wedi chwalu</string>
+    <string name="crash_dialog_title">Mae GHT Apps wedi chwalu</string>
     <string name="notification_title_single_update_available">Diweddariad ar gael</string>
     <string name="notification_title_summary_installing">Yn gosod</string>
     <string name="notification_title_summary_install_error">Methwyd gosod</string>

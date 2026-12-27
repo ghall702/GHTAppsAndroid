@@ -100,6 +100,7 @@ fun Settings(
   model: SettingsModel,
   onChangeAppIcon: (AppIcon) -> Unit,
   onSaveLogcat: (Uri?) -> Unit,
+  privateApps: @Composable () -> Unit = {},
   onBackClicked: () -> Unit,
 ) {
   Scaffold(
@@ -119,6 +120,7 @@ fun Settings(
       val showProxyError = remember { mutableStateOf(false) }
       val proxyState = rememberPreferenceState(PREF_KEY_PROXY, PREF_DEFAULT_PROXY)
       LazyColumn(modifier = Modifier.padding(paddingValues).fillMaxSize()) {
+        item(key = "ght_private_apps") { privateApps() }
         preferenceCategory(
           key = "pref_category_display",
           title = { Text(stringResource(R.string.display)) },

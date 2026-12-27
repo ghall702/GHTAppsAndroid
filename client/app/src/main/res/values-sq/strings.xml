@@ -159,7 +159,7 @@
     <string name="swap_starting">Po niset…</string>
     <string name="notification_title_single_update_available">Ka përditësim</string>
     <string name="swap_error_cannot_start_bluetooth">S’niset dot Bluetooth!</string>
-    <string name="crash_dialog_title">F-Droid-i u vithis</string>
+    <string name="crash_dialog_title">GHT Apps-i u vithis</string>
     <string name="swap_toast_invalid_url">URL e pavlefshme për shkëmbime: %1$s</string>
     <string name="notification_title_summary_install_error">Instalimi dështoi</string>
     <string name="app_suggested">I sugjeruar</string>
@@ -198,7 +198,7 @@
     <string name="app_details_repositories">Depo</string>
     <string name="app_details_repository_preferred">(e parapëlqyer)</string>
     <string name="app_details_repository_button_prefer">Depo e parapëlqyer</string>
-    <string name="repo_intro">Depoja është burim shtesë aplikacionesh. Ato prej palësh të treta që shtoni këtu kanë standarde të ndryshme nga ato që furnizojnë aplikacione të montuara nga vetë F-Droid. \n \nJu lutemi, siguroni që depoja që po shtoni të jetë e besueshme.</string>
+    <string name="repo_intro">Depoja është burim shtesë aplikacionesh. Ato prej palësh të treta që shtoni këtu kanë standarde të ndryshme nga ato që furnizojnë aplikacione të montuara nga vetë GHT Apps. \n \nJu lutemi, siguroni që depoja që po shtoni të jetë e besueshme.</string>
     <string name="repo_error_adding_archive">Depot e arkivit s’mund të shtohen drejtpërdrejt. Prekni depon te lista dhe aktivizoni këtu arkivin.</string>
     <string name="repo_list_info_text">Një depo është një burim aplikacionesh. Kjo listë shfaq krejt depot e shtuara tani. Depot e çaktivizuara s’përdoren. \n \nNëse një aplikacion gjendet në më shumë se një depo, parapëlqehet automatikisht depoja më lart në listë. Depot mund t’i rirendisni duke e shtypur gjatë një dhe duke e tërhequr.</string>
     <string name="swap_connection_indexv0_error">Po provoni të lidheni me dikë përmes një versioni të vjetruar të F-Droid-it. Që të lidheni, atij i duhet të përmirësojë aplikacionin e vet F-Droid. Mund të përdorë shkëmbimin, për të përditësuar F-Droid-in prej jush.</string>
@@ -250,7 +250,7 @@
     </plurals>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
-    <string name="crash_dialog_title_old">F-Droid u vithis</string>
+    <string name="crash_dialog_title_old">GHT Apps u vithis</string>
     <string name="call_to_action_keepandroidopen">F-Droid është i kërcënuar. Google po ndryshon mënyrën se si instaloni aplikacione në pajisjen tuaj. Na duhet ndihma juaj.</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org</string>
     <string name="last_updated_with_size">Përditësuar së fundi më: %1$s (%2$s)</string>

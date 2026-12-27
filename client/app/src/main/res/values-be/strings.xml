@@ -97,7 +97,7 @@
     <string name="installing">Усталяванне…</string>
     <string name="theme_light">Светлая</string>
     <string name="theme_dark">Цёмная</string>
-    <string name="crash_dialog_title">F-Droid даў хібу</string>
+    <string name="crash_dialog_title">GHT Apps даў хібу</string>
     <string name="notification_title_single_update_available">Даступна абнаўленне</string>
     <string name="notification_title_summary_installing">Усталяванне</string>
     <string name="notification_title_summary_install_error">Не атрымалася ўсталяваць</string>
@@ -185,7 +185,7 @@
     <string name="repo_state_fetching">Атрыманне рэпазіторыя…</string>
     <string name="repo_io_error">Памылка падключэння да рэпазіторыя.</string>
     <string name="repo_enter_url">Увесці URL-спасылку на рэпазіторый уласнаручна</string>
-    <string name="repo_intro">Рэпазіторый — гэта дадатковая крыніца праграм. Стандарты старонніх рэпазіторыяў, якія дадаюцца вамі, адрозніваюцца ад тых, што збіраюцца праз F-Droid. \n \nПераканайцеся, што рэпазіторыю, які вы дадаяце можна давяраць.</string>
+    <string name="repo_intro">Рэпазіторый — гэта дадатковая крыніца праграм. Стандарты старонніх рэпазіторыяў, якія дадаюцца вамі, адрозніваюцца ад тых, што збіраюцца праз GHT Apps. \n \nПераканайцеся, што рэпазіторыю, які вы дадаяце можна давяраць.</string>
     <string name="swap_banner_message">Каб падзяліцца праграмамі, уключыце Wi-Fi і злучыцеся з той жа сеткай, што і ваш сябар.</string>
     <string name="nearby_splace__external_storage_permission_button">Паспрабаваць</string>
     <string name="nearby_splach__external_storage_permission_explainer">F-Droid можа шукаць рэпазіторыі і люстэркі на SD-картцы, але патрабуе для таго вашага дазволу.</string>
@@ -365,7 +365,7 @@
     <string name="repo_basicauth_password">Пароль</string>
     <string name="repo_basicauth_edit">Захаваць змены</string>
     <string name="repo_force_update">Праверыць абнаўленні</string>
-    <string name="crash_dialog_title_old">F-Droid зламаўся</string>
+    <string name="crash_dialog_title_old">GHT Apps зламаўся</string>
     <string name="crash_report_text">Узнікла нечаканая памылка. Гэта не ваша віна. Ці вы хочаце даслаць нам электронны ліст з дэталямі, каб дапамагчы выправіць праблему?</string>
     <string name="crash_report_comment_hint">Раскажыце нам, што здарылася роўна перад паломкаю</string>
     <string name="crash_report_button_send">Адаслаць справаздачу</string>

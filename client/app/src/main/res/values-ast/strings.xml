@@ -92,7 +92,7 @@
     <string name="less">Menos</string>
     <string name="menu_settings">Axustes</string>
     <string name="about_license">Llicencia</string>
-    <string name="crash_dialog_title">F-Droid cascó</string>
+    <string name="crash_dialog_title">GHT Apps cascó</string>
     <string name="swap_stopping_wifi">Parando la Wi-Fi…</string>
     <string name="install_error_notify_title">Hebo un fallu al instalar «%s»</string>
     <string name="installing">Instalando…</string>

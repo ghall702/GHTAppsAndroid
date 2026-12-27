@@ -36,7 +36,7 @@
     <string name="SignatureMismatch">नवी आवृत्ती इतर कोणाद्वारे दुसऱ्या \'की\' ने साईन केलेली आहे. या नव्या आवृत्तीला स्थापित करण्यासाठी जुन्या आवृत्तीला काढून कृपया पुन्हा प्रयत्न करा. लक्षात असूद्या या प्रक्रियेत अँपची सर्व माहिती नष्ट होईल</string>
     <string name="notification_title_summary_install_error">स्थापना असफल</string>
     <string name="notification_title_single_update_available">अद्ययाव उपलब्ध</string>
-    <string name="crash_dialog_title">F-Droid कोसळला</string>
+    <string name="crash_dialog_title">GHT Apps कोसळला</string>
     <string name="swap_send_fdroid">F-Droid</string>
     <string name="wifi">वाय-फाय</string>
     <string name="not_on_same_wifi">तुमचे यंत्र तुमच्याद्वारे जोडल्या गेलेल्या स्थानीक भांडाराच्या वाई-फाई वर नाही ! या नेटवर्क मध्ये सामील होण्याचा प्रयत्न करा: %s</string>

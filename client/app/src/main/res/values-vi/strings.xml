@@ -93,7 +93,7 @@
     <string name="menu_email">Gửi email đến tác giả</string>
     <string name="main_menu__swap_nearby">Gần đây</string>
     <string name="main_menu__categories">Thể loại</string>
-    <string name="crash_dialog_title">F-Droid đã bị treo</string>
+    <string name="crash_dialog_title">GHT Apps đã bị treo</string>
     <string name="notification_title_single_update_available">Có bản cập nhật</string>
     <string name="notification_title_summary_install_error">Cài đặt thất bại</string>
     <string name="by_author_format">bởi %s</string>
@@ -194,7 +194,7 @@
     <string name="repo_archive_toggle_description">Hiển thị các ứng dụng đã lưu trữ và các phiên bản lỗi thời</string>
     <string name="repo_disable_warning_button">Vô hiệu hóa</string>
     <string name="repo_list_info_title">Kho ứng dụng</string>
-    <string name="repo_intro">Kho ứng dụng (repository) là nguồn cung cấp ứng dụng. Kho từ bên thứ ba mà bạn thêm vào sẽ có những tiêu chuẩn khác với kho của F-Droid. \n \nHãy đảm bảo Kho ứng dụng bạn sắp thêm là đáng tin cậy.</string>
+    <string name="repo_intro">Kho ứng dụng (repository) là nguồn cung cấp ứng dụng. Kho từ bên thứ ba mà bạn thêm vào sẽ có những tiêu chuẩn khác với kho của GHT Apps. \n \nHãy đảm bảo Kho ứng dụng bạn sắp thêm là đáng tin cậy.</string>
     <string name="repo_exists">Kho này đã được thêm từ trước.</string>
     <string name="repositories_last_update_never">chưa từng cập nhật</string>
     <string name="repo_list_info_text">Kho ứng dụng (repository) lưu giữ thông tin cài đặt và cập nhật cho các ứng dụng, Danh sách này hiển thị tất cả các kho đã thêm. Các kho bị vô hiệu hóa sẽ không cung cấp được thông tin cài đặt và cập nhật cho các ứng dụng trong kho ấy.\n \nNếu một ứng dụng tồn tại trong nhiều kho, kho có vị trí cao hơn trong danh sách sẽ được ưu tiên. Bạn có thể sắp xếp vị trí kho bằng cách nhấn giữ và kéo thả chúng.</string>
@@ -246,7 +246,7 @@
     <string name="ipfsgw_caption_custom_gateways">Tùy chỉnh cổng IPFS</string>
     <string name="expand">Mở rộng</string>
     <string name="collapse">Thu gọn</string>
-    <string name="crash_dialog_title_old">F-Droid đã bị treo</string>
+    <string name="crash_dialog_title_old">GHT Apps đã bị treo</string>
     <string name="technical_info">Thông tin kỹ thuật</string>
     <string name="category_group_productivity">Năng suất</string>
     <string name="category_group_tools">Công cụ</string>

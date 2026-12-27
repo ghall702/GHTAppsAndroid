@@ -141,7 +141,7 @@
     <string name="SignatureMismatch">The new version is signed with a different key to the old one. To install the new version, the old one must be uninstalled first. Please do this and try again. (Note that uninstalling will erase any internal data stored by the app)</string>
     <string name="notification_title_summary_install_error">Install failed</string>
     <string name="notification_title_single_update_available">Update available</string>
-    <string name="crash_dialog_title">F-Droid has crashed</string>
+    <string name="crash_dialog_title">GHT Apps has crashed</string>
     <string name="swap_send_fdroid">Send F-Droid</string>
     <string name="wifi">Wi-Fi</string>
     <string name="not_on_same_wifi">Your device is not on the same Wi-Fi as the Local Repo you just added! Try joining this network: %s</string>
@@ -188,7 +188,7 @@
     <string name="repo_state_fetching">Fetching repository…</string>
     <string name="repo_io_error">Error connecting to the repository.</string>
     <string name="repo_enter_url">Enter repository URL manually</string>
-    <string name="repo_intro">A repository is an additional source of apps. Third-party ones you add here have different standards than those providing apps built by F-Droid itself.
+    <string name="repo_intro">A repository is an additional source of apps. Third-party ones you add here have different standards than those providing apps built by GHT Apps itself.
 \n
 \nPlease ensure that the repository you are adding is trustworthy.</string>
     <string name="swap_banner_message">To swap apps, start your Wi-Fi and connect to the same network as your friend.</string>
@@ -256,7 +256,7 @@
         <item quantity="one">%1$d update available</item>
         <item quantity="other">%1$d updates available</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid had crashed</string>
+    <string name="crash_dialog_title_old">GHT Apps had crashed</string>
     <string name="menu_discover">Discover</string>
     <string name="menu_apps_my">My apps</string>
     <string name="first_start_loading">Fetching app repositories…</string>

@@ -68,7 +68,7 @@
     <string name="swap_welcome">¡Bienvenido a F-Droid!</string>
     <string name="swap_send_fdroid">Enviar F-Droid</string>
     <string name="apps">Aplicaciones</string>
-    <string name="crash_dialog_title">F-Droid se detuvo</string>
+    <string name="crash_dialog_title">GHT Apps se detuvo</string>
     <string name="notification_title_single_update_available">Actualización disponible</string>
     <string name="notification_title_summary_install_error">Falló la instalación</string>
     <string name="antiknownvulnlist">Esta aplicación contiene una vulnerabilidad de seguridad conocida</string>
@@ -294,7 +294,7 @@
     <string name="swap_connection_indexv0_error">Estás intentando conectarte con alguien que tiene una versión antigua de F-Droid. Para conectarse, esa persona tiene que actualizar su aplicación F-Droid. Podes usar la función de intercambio para actualizarla desde tu dispositivo.</string>
     <string name="auto_update_time">Próxima actualización: %s</string>
     <string name="auto_update_time_past">Próxima actualización cuando se cumplan las condiciones</string>
-    <string name="crash_dialog_title_old">F-Droid se había estrellado</string>
+    <string name="crash_dialog_title_old">GHT Apps se había estrellado</string>
     <string name="crash_report_text">Se producio un error inesperado. No es culpa tuya. ¿Te gustaría enviarnos los detalles por correo electrónico para que podamos ayudarte a solucionar el problema?</string>
     <string name="crash_report_comment_hint">Cuéntanos qué sucedió justo antes del accidente</string>
     <string name="crash_report_button_send">Enviar informe</string>

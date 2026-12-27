@@ -36,7 +36,7 @@
     <string name="repo_details">Zbirka</string>
     <string name="wifi">Wi-Fi</string>
     <string name="swap_send_fdroid">Pošlji F-Droid</string>
-    <string name="crash_dialog_title">F-Droid se je zrušil</string>
+    <string name="crash_dialog_title">GHT Apps se je zrušil</string>
     <string name="notification_title_single_update_available">Posodobitev na voljo</string>
     <string name="notification_title_summary_install_error">Namestitev neuspešna</string>
     <string name="by_author_format">od avtorja %s</string>
@@ -229,7 +229,7 @@
     <string name="repo_add_new_title">Dodaj repozitorij</string>
     <string name="repo_add_repo_and_mirror">Dodaj repozitorij in zrcalo</string>
     <string name="repo_view_repo">Ogled repozitorija</string>
-    <string name="repo_intro">Repozitorij je dodaten vir aplikacij. Aplikacije tretjih oseb, ki jih dodate tukaj, imajo drugačne standarde kot aplikacije, ki jih je zgradil sam F-Droid.\n\nPrepričajte se, da je repozitorij, ki ga dodajate, vreden zaupanja.</string>
+    <string name="repo_intro">Repozitorij je dodaten vir aplikacij. Aplikacije tretjih oseb, ki jih dodate tukaj, imajo drugačne standarde kot aplikacije, ki jih je zgradil sam GHT Apps.\n\nPrepričajte se, da je repozitorij, ki ga dodajate, vreden zaupanja.</string>
     <string name="repo_scan_qr_code">Skenirajte QR kodo</string>
     <string name="repo_state_fetching">Pridobivanje repozitorija…</string>
     <string name="repo_state_adding">Dodajanje repozitorija…</string>
@@ -274,7 +274,7 @@
     <string name="swap_connection_indexv0_error">Poskušate se povezati z nekom, ki ima zastarelo različico F-Droida. Za povezavo mora ta oseba nadgraditi svojo aplikacijo F-Droid. Za posodobitev aplikacije F-Droid lahko uporabi storitev swap.</string>
     <string name="auto_update_time">Najzgodnejša naslednja posodobitev: %s</string>
     <string name="auto_update_time_past">Naslednja posodobitev, ko bodo pogoji izpolnjeni</string>
-    <string name="crash_dialog_title_old">F-Droid se je sesul</string>
+    <string name="crash_dialog_title_old">GHT Apps se je sesul</string>
     <plurals name="notification_summary_app_updates">
         <item quantity="one">Na voljo je %1$d posodobitev</item>
         <item quantity="two">Na voljo so %1$d posodobitvi</item>

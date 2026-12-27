@@ -1,0 +1,12 @@
+*.apk
+*.apks
+*.xapk
+*.p12
+*.jks
+private/apps/
+private/www/
+private/.env
+tablets/apks/*
+!tablets/apks/.gitkeep
+__pycache__/
+.kotlin/

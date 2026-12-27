@@ -51,7 +51,7 @@
     <string name="menu_ignore_this">Dizze Fernijing Negearre</string>
     <string name="menu_ignore_all">Alle Fernijingen Negearre</string>
     <string name="installIncompatible">De app is ynkompatibel mei jo apparaat, dochs ynstallearje\?</string>
-    <string name="crash_dialog_title">F-Droid is fêstrûn</string>
+    <string name="crash_dialog_title">GHT Apps is fêstrûn</string>
     <string name="swap_send_fdroid">F-Droid Stjoere</string>
     <string name="not_on_same_wifi">Jo apparaat sit net op itselde Wi-Fi as it lokale bewarplak dy jo krekt ta foecht ha! Probearje mei dit netwurk te ferbinen: %s</string>
     <string name="repo_details">Bewarplak</string>

@@ -18,10 +18,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Code
-import androidx.compose.material.icons.filled.Forum
 import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.MonetizationOn
-import androidx.compose.material.icons.filled.Translate
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -67,7 +64,7 @@ fun About(version: String = VERSION_NAME, onBackClicked: (() -> Unit)?) {
               )
             }
         },
-        title = { Text(stringResource(R.string.about_title_full), maxLines = 1) },
+        title = { Text(stringResource(R.string.ght_about_title), maxLines = 1) },
         scrollBehavior = scrollBehavior,
       )
     },
@@ -99,7 +96,7 @@ fun AboutContent(
 private fun AboutHeader(version: String, modifier: Modifier = Modifier) {
   Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = modifier.fillMaxWidth()) {
     Image(
-      painter = painterResource(id = R.drawable.ic_launcher_foreground),
+      painter = painterResource(id = R.drawable.ght_logo),
       contentDescription = null, // decorative element
       modifier = Modifier.fillMaxWidth(0.25f).aspectRatio(1f).semantics { hideFromAccessibility() },
     )
@@ -117,7 +114,7 @@ private fun AboutHeader(version: String, modifier: Modifier = Modifier) {
 private fun AboutText() {
   SelectionContainer {
     Text(
-      text = stringResource(R.string.about_text),
+      text = stringResource(R.string.ght_about_text),
       style = MaterialTheme.typography.bodyLarge,
       modifier = Modifier.padding(top = 16.dp),
     )
@@ -132,29 +129,12 @@ private fun AboutText() {
   AboutLink(
     text = stringResource(R.string.menu_website),
     icon = Icons.Default.Home,
-    onClick = { uriHandler.openUriSafe("https://f-droid.org") },
-  )
-  AboutLink(
-    text = stringResource(R.string.about_forum),
-    icon = Icons.Default.Forum,
-    onClick = { uriHandler.openUriSafe("https://forum.f-droid.org") },
-  )
-  AboutLink(
-    text = stringResource(R.string.menu_translation),
-    icon = Icons.Default.Translate,
-    onClick = {
-      uriHandler.openUriSafe("https://f-droid.org/en/docs/Translation_and_Localization/")
-    },
-  )
-  AboutLink(
-    text = stringResource(R.string.donate_title),
-    icon = Icons.Default.MonetizationOn,
-    onClick = { uriHandler.openUriSafe("https://f-droid.org/donate/") },
+    onClick = { uriHandler.openUriSafe("https://ghall702.github.io/GHTAppsAndroid/") },
   )
   AboutLink(
     text = stringResource(R.string.about_source),
     icon = Icons.Default.Code,
-    onClick = { uriHandler.openUriSafe("https://gitlab.com/fdroid/fdroidclient") },
+    onClick = { uriHandler.openUriSafe("https://github.com/ghall702/GHTAppsAndroid") },
   )
   Text(
     text = stringResource(R.string.about_license),

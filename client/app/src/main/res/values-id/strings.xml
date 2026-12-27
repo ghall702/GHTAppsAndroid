@@ -95,7 +95,7 @@
     <string name="swap_qr_isnt_for_swap">Kode QR yang Anda pindai tidak terlihat seperti kode untuk bertukar.</string>
     <string name="theme_light">Terang</string>
     <string name="theme_dark">Gelap</string>
-    <string name="crash_dialog_title">F-Droid mogok</string>
+    <string name="crash_dialog_title">GHT Apps mogok</string>
     <string name="install_error_notify_title">Kesalahan memasang %s</string>
     <string name="installing">Memasang…</string>
     <string name="update_auto_install">Otomatis memasang pembaruan</string>
@@ -179,7 +179,7 @@
     <string name="menu_release_channel_beta">Perbolehkan pembaruan beta</string>
     <string name="app_name_basic">F‐Droid Basic</string>
     <string name="about_title_basic">Tentang F‐Droid Basic</string>
-    <string name="repo_intro">Sebuah repositori adalah sumber aplikasi tambahan. Repositori pihak ketiga yang Anda tambahkan di sini memiliki standar yang berbeda daripada aplikasi yang dibuat oleh F-Droid sendiri.
+    <string name="repo_intro">Sebuah repositori adalah sumber aplikasi tambahan. Repositori pihak ketiga yang Anda tambahkan di sini memiliki standar yang berbeda daripada aplikasi yang dibuat oleh GHT Apps sendiri.
 \n
 \nPastikan bahwa repositori yang Anda tambahkan dapat dipercayai.</string>
     <string name="repo_state_fetching">Mendapatkan repositori…</string>
@@ -254,7 +254,7 @@
     <plurals name="notification_summary_app_updates">
         <item quantity="other">%1$d pembaruan tersedia</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid telah mengalami kerusakan</string>
+    <string name="crash_dialog_title_old">GHT Apps telah mengalami kerusakan</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Dasar</string>
     <string name="menu_about">Tentang</string>

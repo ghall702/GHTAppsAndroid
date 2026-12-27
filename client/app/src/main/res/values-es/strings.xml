@@ -93,7 +93,7 @@
     <string name="repo_details">Repositorio</string>
     <string name="menu_settings">Ajustes</string>
     <string name="about_license">Licencia</string>
-    <string name="crash_dialog_title">F-Droid se ha detenido</string>
+    <string name="crash_dialog_title">GHT Apps se ha detenido</string>
     <string name="menu_email">Escribir al autor por correo electrónico</string>
     <string name="swap_stopping_wifi">Deteniendo wifi…</string>
     <string name="install_error_notify_title">Error instalando %s</string>
@@ -180,7 +180,7 @@
     <string name="app_name_basic">F-Droid Basic</string>
     <string name="about_title_basic">Acerca de F-Droid Basic</string>
     <string name="turn_on_wifi">Activa el wifi</string>
-    <string name="repo_intro">Un repositorio es una fuente adicional de aplicaciones. Los repositorios de terceros que agregues aquí tienen estándares diferentes a los de las aplicaciones compiladas por F-Droid. \n \nPor favor, asegúrate de que el repositorio que vas a agregar es confiable.</string>
+    <string name="repo_intro">Un repositorio es una fuente adicional de aplicaciones. Los repositorios de terceros que agregues aquí tienen estándares diferentes a los de las aplicaciones compiladas por GHT Apps. \n \nPor favor, asegúrate de que el repositorio que vas a agregar es confiable.</string>
     <string name="repo_enter_url">Escribe la URL del repositorio manualmente</string>
     <string name="repo_exists">Este repositorio ya estaba añadido.</string>
     <string name="repo_invalid">Repositorio inválido.
@@ -255,7 +255,7 @@
         <item quantity="other">%1$d actualizaciones disponibles</item>
     </plurals>
     <string name="app_details_more_apps_by_author">Más aplicaciones de %1$s</string>
-    <string name="crash_dialog_title_old">F-Droid ha fallado inesperadamente</string>
+    <string name="crash_dialog_title_old">GHT Apps ha fallado inesperadamente</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
     <string name="call_to_action_keepandroidopen">F-Droid está bajo amenaza. Google está cambiando la manera en la que instala las apps en su dispositivo. Necesitamos su ayuda.</string>

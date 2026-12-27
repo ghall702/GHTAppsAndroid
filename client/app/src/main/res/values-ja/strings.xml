@@ -93,7 +93,7 @@
     <string name="less">詳細を隠す</string>
     <string name="menu_settings">設定</string>
     <string name="about_license">ライセンス</string>
-    <string name="crash_dialog_title">F-Droid がクラッシュしました</string>
+    <string name="crash_dialog_title">GHT Apps がクラッシュしました</string>
     <string name="menu_email">作者に電子メールを送信</string>
     <string name="swap_stopping_wifi">Wi-Fiを停止しています…</string>
     <string name="install_error_notify_title">%sをインストールする際にエラーが発生しました</string>
@@ -184,7 +184,7 @@
     <string name="repo_add_new_title">リポジトリの追加</string>
     <string name="repo_state_fetching">リポジトリを取得しています…</string>
     <string name="repo_enter_url">リポジトリの URL を入力</string>
-    <string name="repo_intro">リポジトリは、アプリ入手の追加ソースです。ここに追加したサードパーティーのリポジトリは、F-Droid 自身がビルドして提供するアプリとは異なる基準で運用されています。
+    <string name="repo_intro">リポジトリは、アプリ入手の追加ソースです。ここに追加したサードパーティーのリポジトリは、GHT Apps 自身がビルドして提供するアプリとは異なる基準で運用されています。
 \n
 \n追加しているリポジトリが信頼できることを確認してください。</string>
     <string name="paste">貼り付け</string>PluralsCandidate
@@ -255,7 +255,7 @@
     <plurals name="notification_summary_app_updates">
         <item quantity="other">%1$d 個の更新</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droidがクラッシュしました</string>
+    <string name="crash_dialog_title_old">GHT Appsがクラッシュしました</string>
     <string name="app_name_full_nightly">完全なナイトリー</string>
     <string name="app_name_basic_nightly">完全な基本ナイトリー</string>
     <string name="menu_about">このアプリについて</string>

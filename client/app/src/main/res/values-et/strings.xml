@@ -94,7 +94,7 @@
     <string name="installing">Paigaldan …</string>
     <string name="theme_light">Hele kujundus</string>
     <string name="theme_dark">Tume kujundus</string>
-    <string name="crash_dialog_title">F-Droidi tabas krahh</string>
+    <string name="crash_dialog_title">GHT Appsi tabas krahh</string>
     <string name="swap_join_same_wifi_desc">WiFi kaudu vahetamiseks peate olema samas võrgus. Kui sul puudub ligipääs samasse võrku, siis saab üks teist luua oma nutiseadmes WiFi pääsupunkt.</string>
     <string name="main_menu__categories">Kategooriad</string>
     <string name="main_menu__swap_nearby">Läheduses</string>
@@ -182,7 +182,7 @@
     <string name="swap_banner_message">Rakenduste vahetamiseks lülita sisse oma nutiseadme Wi-Fi ja liitu samasse võrku oma sõbraga.</string>
     <string name="paste">Aseta</string>PluralsCandidate
 
-    <string name="repo_intro">Lisatav hoidla on täiendavaks allikaks rakenduste laadimisel. Kolmandate osapoolte hallatavad hoidlad võivad aga põhineda standarditel ja reeglitel, mis on oluliselt erinevad F-Droid\'i omadest.
+    <string name="repo_intro">Lisatav hoidla on täiendavaks allikaks rakenduste laadimisel. Kolmandate osapoolte hallatavad hoidlad võivad aga põhineda standarditel ja reeglitel, mis on oluliselt erinevad GHT Apps\'i omadest.
 \n
 \nPalun kontrolli, et sinu lisatav hoidla on usaldusväärne.</string>
     <string name="ipfsgw_caption_custom_gateways">Kohandatud IPFSi lüüsid</string>
@@ -253,7 +253,7 @@
         <item quantity="one">Saadaval on %1$d uuendus</item>
         <item quantity="other">Saadaval on %1$d uuendust</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid on jooksnud kokku</string>
+    <string name="crash_dialog_title_old">GHT Apps on jooksnud kokku</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
     <string name="call_to_action_keepandroidopen">F-Droid on ohus. Google on muutmas seda viisi, kuidas rakendusi sinu nutiseadmesse saab paigaldada. Sinu abi on väga oluline.</string>

@@ -28,6 +28,6 @@
     <string name="pref_language">Ziman</string>
     <string name="swap_welcome">Bi xêr hatî F-Droid!</string>
     <string name="swap_send_fdroid">F-Droid bişîne</string>
-    <string name="crash_dialog_title">F-Droid têk çû</string>
+    <string name="crash_dialog_title">GHT Apps têk çû</string>
     <string name="about_title_full">Derbarê F-Droid</string>
 </resources>

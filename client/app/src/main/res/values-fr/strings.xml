@@ -91,7 +91,7 @@
     <string name="less">Moins</string>
     <string name="menu_settings">Paramètres</string>
     <string name="about_license">Licence</string>
-    <string name="crash_dialog_title">F-Droid s’est arrêté de manière inattendue</string>
+    <string name="crash_dialog_title">GHT Apps s’est arrêté de manière inattendue</string>
     <string name="menu_email">Envoyer un courriel à l’auteur</string>
     <string name="swap_stopping_wifi">Arrêt du Wi-Fi…</string>
     <string name="installing">Installation…</string>
@@ -180,7 +180,7 @@
     <string name="swap_banner_message">Pour échanger des applications, activez le Wi-Fi et connectez-vous au même réseau que votre ami.</string>
     <string name="turn_on_wifi">Activer le Wi-Fi</string>
     <string name="repo_add_new_title">Ajouter le dépôt</string>
-    <string name="repo_intro">Un dépôt est une source supplémentaire d\'applications. Les tiers que vous ajoutez ici ont des normes différentes de ceux fournissant des applications construites par F-Droid. \n \nAssurez-vous que le dépôt que vous ajoutez est digne de confiance.</string>
+    <string name="repo_intro">Un dépôt est une source supplémentaire d\'applications. Les tiers que vous ajoutez ici ont des normes différentes de ceux fournissant des applications construites par GHT Apps. \n \nAssurez-vous que le dépôt que vous ajoutez est digne de confiance.</string>
     <string name="repo_state_fetching">Récupération du dépôt …</string>
     <string name="repo_state_adding">Ajout d\'un dépôt …</string>
     <string name="repo_enter_url">Saisissez l\'URL du dépôt</string>
@@ -253,7 +253,7 @@
         <item quantity="many">%1$d mises à jour disponibles</item>
         <item quantity="other">%1$d mises à jour disponibles</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid avait planté</string>
+    <string name="crash_dialog_title_old">GHT Apps avait planté</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
     <string name="call_to_action_keepandroidopen">F-Droid est menacé. Google modifie la manière dont vous installez les applications sur votre appareil. Nous avons besoin de votre aide.</string>

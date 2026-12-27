@@ -77,7 +77,7 @@
     <string name="swap_connecting">Se conectează</string>
     <string name="swap_send_fdroid">Trimite F-Droid</string>
     <string name="apps">Aplicații</string>
-    <string name="crash_dialog_title">F-Droid s-a oprit</string>
+    <string name="crash_dialog_title">GHT Apps s-a oprit</string>
     <string name="theme_light">Luminoasă</string>
     <string name="theme_dark">Întunecată</string>
     <string name="swap_not_visible_wifi">Nu este vizibil prin Wi-Fi</string>
@@ -180,7 +180,7 @@
     <string name="swap_banner_message">Pentru a face schimb de aplicații, porniți Wi-Fi și conectați-vă la aceeași rețea ca și prietenul dvs.</string>
     <string name="turn_on_wifi">Porniți Wi-Fi</string>
     <string name="repo_add_new_title">Adaugă depozit</string>
-    <string name="repo_intro">Un depozit este o sursă suplimentară de aplicații. Cele terțe, pe care le adăugați aici, au standarde diferite față de cele care oferă aplicații construite de F-Droid însuși.\n\nVă rugăm să vă asigurați că depozitul pe care îl adăugați este de încredere.</string>
+    <string name="repo_intro">Un depozit este o sursă suplimentară de aplicații. Cele terțe, pe care le adăugați aici, au standarde diferite față de cele care oferă aplicații construite de GHT Apps însuși.\n\nVă rugăm să vă asigurați că depozitul pe care îl adăugați este de încredere.</string>
     <string name="repo_state_adding">Se adaugă depozitul…</string>
     <string name="repo_state_fetching">Se preia depozitul…</string>
     <string name="repo_enter_url">Introducere manuală a adresei URL a depozitului</string>
@@ -253,7 +253,7 @@
         <item quantity="few">%1$d actualizări disponibile</item>
         <item quantity="other">%1$d de actualizări disponibile</item>
     </plurals>
-    <string name="crash_dialog_title_old">F-Droid a dat o eroare</string>
+    <string name="crash_dialog_title_old">GHT Apps a dat o eroare</string>
     <string name="app_name_full_nightly">F-Nightly</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>
     <string name="menu_about">Despre</string>

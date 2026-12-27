@@ -8,7 +8,7 @@
     <string name="SignatureMismatch">La nueva versión está firmada con una clave diferente a la anterior. Para instalar la nueva versión, primero se debe desinstalar la antigua. Por favor, haga esto e inténtelo de nuevo. (Tenga en cuenta que la desinstalación borrará los datos internos almacenados por la aplicación)</string>
     <string name="notification_title_summary_install_error">Error al instalar</string>
     <string name="notification_title_single_update_available">Actualización disponible</string>
-    <string name="crash_dialog_title">F-Droid se ha estrellado</string>
+    <string name="crash_dialog_title">GHT Apps se ha estrellado</string>
     <string name="swap_send_fdroid">Enviar F-Droid</string>
     <string name="wifi">Wi-Fi</string>
     <string name="not_on_same_wifi">¡Tu dispositivo no está en la misma Conexión Wi-Fi que el repositorio local que acabas de agregar! Intente unirse a esta red: %s</string>
@@ -79,7 +79,7 @@
 \nContacta el administrador e infórmale el problema.</string>
     <string name="repo_error_adding_archive">Los repositorios de archivo no pueden ser añadidos directamente. Pulsa el repositorio en la lista y habilita el archivo allí.</string>
     <string name="repo_add_new_title">Añadir repositorio</string>
-    <string name="repo_intro">Un repositorio es una fuente adicional de aplicaciones. Los de terceros que agregues aquí tienen diferentes estándares que las aplicaciones compiladas por F-Droid
+    <string name="repo_intro">Un repositorio es una fuente adicional de aplicaciones. Los de terceros que agregues aquí tienen diferentes estándares que las aplicaciones compiladas por GHT Apps
 \n
 \nPor favor, asegúrese que el repositorio que está agregando sea de confianza.</string>
     <string name="has_disallow_install_unknown_sources_globally">El administrador de tu dispositivo no permite instalar aplicaciones de fuentes desconocidas, incluyendo repositorios nuevos</string>

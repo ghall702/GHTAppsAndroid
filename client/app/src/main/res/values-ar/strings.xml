@@ -178,7 +178,7 @@
     <string name="app_name_basic">إف-درويد البسيط</string>
     <string name="about_title_basic">حول إف-درويد البسيط</string>
     <string name="repo_add_new_title">أضف مستودع</string>
-    <string name="repo_intro">يعد المستودع مصدرًا إضافيًا للتطبيقات. تتمتع تطبيقات الجهات الخارجية التي تضيفها هنا بمعايير مختلفة عن تلك التي توفر التطبيقات بُنيت بواسطة F-Droid نفسها. \n \nيُرجى التأكد من أن المستودع الذي تضيفه جدير بالثقة.</string>
+    <string name="repo_intro">يعد المستودع مصدرًا إضافيًا للتطبيقات. تتمتع تطبيقات الجهات الخارجية التي تضيفها هنا بمعايير مختلفة عن تلك التي توفر التطبيقات بُنيت بواسطة GHT Apps نفسها. \n \nيُرجى التأكد من أن المستودع الذي تضيفه جدير بالثقة.</string>
     <string name="repo_state_fetching">جارٍ جلب المستودع…</string>
     <string name="repo_invalid">مستودع غير صالح.
 \n
@@ -299,7 +299,7 @@
     <string name="technical_info">معلومات تقنية</string>
     <string name="package_name">اسم الحزمة:</string>
     <string name="installed_version">الإصدار المُثبَّت:</string>
-    <string name="crash_dialog_title_old">F-Droid إنهار</string>
+    <string name="crash_dialog_title_old">GHT Apps إنهار</string>
     <string name="call_to_action_keepandroidopen">متجر F-Droid مهدد بالخطر. جوجل بصدد تغيير الطريقة التي تثبت بها التطبيقات على جهازك. نحن بحاجة لمساعدتكم.</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org</string>
     <string name="app_name_basic_nightly">F-Nightly Basic</string>

@@ -70,7 +70,7 @@
     <string name="theme_dark">Темна</string>
     <string name="theme_light">Светла</string>
     <string name="notification_title_single_update_available">Достапно ажурирање</string>
-    <string name="crash_dialog_title">F-Droid се урна</string>
+    <string name="crash_dialog_title">GHT Apps се урна</string>
     <string name="swap_send_fdroid">Испрати F-Droid</string>
     <string name="not_on_same_wifi">Вашиот уред не е на истиот Wi-Fi како и локалното складиште што го додадовте! Обидете се да се приклучите на оваа мрежа: %s</string>
     <string name="repo_details">Складиште</string>

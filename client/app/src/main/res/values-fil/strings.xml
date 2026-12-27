@@ -49,7 +49,7 @@
     <string name="pref_language">Wika</string>
     <string name="not_on_same_wifi">Wala ka sa Wi-Fi ng lokal na repo na kadaragdag mo lang! Subukan mong sumali sa network na ito: %s</string>
     <string name="wifi">Wi-Fi</string>
-    <string name="crash_dialog_title">Nag-crash ang F-Droid</string>
+    <string name="crash_dialog_title">Nag-crash ang GHT Apps</string>
     <string name="notification_title_single_update_available">May update</string>
     <string name="notification_title_summary_install_error">Pumalya ang pag-install</string>
     <string name="no">Hindi</string>

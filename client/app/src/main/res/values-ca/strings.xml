@@ -91,7 +91,7 @@
     <string name="swap_confirm">Confirmeu l\'intercanvi</string>
     <string name="swap_qr_isnt_for_swap">El codi QR que heu escanejat no sembla un codi d\'intercanvi.</string>
     <string name="about_license">Llicència</string>
-    <string name="crash_dialog_title">L\'F-Droid ha fallat</string>
+    <string name="crash_dialog_title">L\'GHT Apps ha fallat</string>
     <string name="menu_email">Enviar correu electrònic a l\'autora</string>
     <string name="swap_stopping_wifi">S\'està aturant la connexió Wi-Fi…</string>
     <string name="install_error_notify_title">Error instal·lant %s</string>
@@ -203,7 +203,7 @@
     <string name="repo_archive_toggle_description">Mostra les aplicacions arxivades i les versions obsoletes de les aplicacions</string>
     <string name="repo_list_info_text">Un dipòsit és una font d’aplicacions. Aquesta llista mostra tots els dipòsits afegits actualment. No s\'utilitzen els inactius.\n\nSi una aplicació es troba en més d\'un dipòsit, es prefereix automàticament el superior en la llista. Podeu reordenar-los amb una pressió llarga i arrossegant-los.</string>
     <string name="repo_num_apps_button">Mostra les aplicacions</string>
-    <string name="repo_intro">Un repositori és una font addicional d\'aplicacions. Les aplicacions de tercers que afegiu aquí tenen diferents estàndards que els que proporcionen les aplicacions construïdes pel propi F-Droid. \n \nSi us plau, assegureu-vos que el repositori que esteu afegint és fiable.</string>
+    <string name="repo_intro">Un repositori és una font addicional d\'aplicacions. Les aplicacions de tercers que afegiu aquí tenen diferents estàndards que els que proporcionen les aplicacions construïdes pel propi GHT Apps. \n \nSi us plau, assegureu-vos que el repositori que esteu afegint és fiable.</string>
     <string name="swap_connection_indexv0_error">Esteu intentant connectar amb algú que té una versió obsoleta de l\'F-Droid. Per a connectar cal actualitzar la seva aplicació F-Droid. Per a actualitzar l\'F-Droid, poden utilitzar l\'intercanvi des del vostre.</string>
     <string name="ipfsgw_caption_official_gateways">Passarel·les IPFS Oficials</string>
     <string name="ipfsgw_caption_custom_gateways">Passarel·les IPFS personalitzades</string>
@@ -289,7 +289,7 @@
     <string name="technical_info">Informació tècnica</string>
     <string name="package_name">Nom del paquet:</string>
     <string name="installed_version">Versió instal·lada:</string>
-    <string name="crash_dialog_title_old">L\'F-Droid ha fallat</string>
+    <string name="crash_dialog_title_old">L\'GHT Apps ha fallat</string>
     <string name="call_to_action_keepandroidopen">F-Droid està sota amenaça. Google està canviant la manera d\'instal·lar apps al dispositiu. Necessitem la vostra ajuda.</string>
     <string name="call_to_action_keepandroidopen_url">https://keepandroidopen.org/ca/</string>
     <string name="ipfsgw_summary_new">Baixar apps des de nodes IPFS</string>

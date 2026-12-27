@@ -148,7 +148,7 @@
     <string name="SignatureMismatch">Шинэ хувилбар нь хуучин түлхүүрийн өөр түлхүүрээр гарын үсэг зурсан болно. Шинэ хувилбарыг суулгахын тулд эхлээд хуучин хувилбарыг нь устгах хэрэгтэй. Үүнийг хийгээд дахин оролдоно уу. (Устгаснаар програмд хадгалагдсан бүх дотоод өгөгдөл устах болно гэдгийг анхаарна уу)</string>
     <string name="notification_title_summary_install_error">Суулгаж чадсангүй</string>
     <string name="notification_title_single_update_available">Шинэчлэх боломжтой</string>
-    <string name="crash_dialog_title">F-Droid осолдсон</string>
+    <string name="crash_dialog_title">GHT Apps осолдсон</string>
     <string name="swap_send_fdroid">F-Droid илгээнэ үү</string>
     <string name="not_on_same_wifi">Таны төхөөрөмж таны сая нэмсэн орон нутгийн репо-той ижил Wi-Fi сүлжээнд холбогдоогүй байна! Энэ сүлжээнд нэгдэж үзээрэй: %s</string>
     <string name="repo_details">Хадгалах сан</string>

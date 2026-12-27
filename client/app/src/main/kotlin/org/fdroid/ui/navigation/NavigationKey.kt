@@ -94,4 +94,5 @@ sealed class NavDestinations(
     )
 }
 
-val topBarMenuItems = listOf(NavDestinations.Repos, NavDestinations.Settings)
+// GHT Apps only offers its own repository, so there is no way to the repository screens.
+val topBarMenuItems = listOf(NavDestinations.Settings)

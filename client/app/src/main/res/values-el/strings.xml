@@ -99,7 +99,7 @@
     <string name="swap_stopping_wifi">Διακοπή ασύρματου δικτύου Wi-Fi…</string>
     <string name="install_error_notify_title">Λάθος κατά την εγκατάσταση %s</string>
     <string name="installing">Εγκατάσταση…</string>
-    <string name="crash_dialog_title">Το F-Droid σταμάτησε να λειτουργεί</string>
+    <string name="crash_dialog_title">Το GHT Apps σταμάτησε να λειτουργεί</string>
     <string name="main_menu__categories">Κατηγορίες</string>
     <string name="notification_title_single_update_available">Διαθέσιμη ενημέρωση</string>
     <string name="notification_title_summary_install_error">Η εγκατάσταση απέτυχε</string>
@@ -184,7 +184,7 @@
     <string name="app_details_repository_button_prefer">Χρήση αποθετηρίου</string>
     <string name="repo_enter_url">Εισάγετε χειροκίνητα τη διεύθυνση URL του αποθετηρίου</string>
     <string name="app_details_repository_expand">Επέκταση της λίστας αποθετηρίων</string>
-    <string name="repo_intro">Ένα αποθετήριο είναι μια πρόσθετη πηγή εφαρμογών. Οι εφαρμογές τρίτων που προσθέτετε εδώ έχουν διαφορετικά πρότυπα από αυτά που παρέχουν εφαρμογές που έχουν κατασκευαστεί από το ίδιο το F-Droid.
+    <string name="repo_intro">Ένα αποθετήριο είναι μια πρόσθετη πηγή εφαρμογών. Οι εφαρμογές τρίτων που προσθέτετε εδώ έχουν διαφορετικά πρότυπα από αυτά που παρέχουν εφαρμογές που έχουν κατασκευαστεί από το ίδιο το GHT Apps.
 \n
 \nΒεβαιωθείτε ότι το αποθετήριο που προσθέτετε είναι αξιόπιστο.</string>
     <string name="repo_state_fetching">Λήψη αποθετηρίου…</string>
@@ -289,7 +289,7 @@
     <string name="collapse">Σύμπτυξη</string>
     <string name="anti_features_title">Αυτή η εφαρμογή έχει ανεπιθύμητα χαρακτηριστικά</string>
     <string name="repo_basic_auth_title">Βασικός έλεγχος ταυτότητας</string>
-    <string name="crash_dialog_title_old">Το F-Droid είχε σταματήσει να λειτουργεί</string>
+    <string name="crash_dialog_title_old">Το GHT Apps είχε σταματήσει να λειτουργεί</string>
     <string name="call_to_action_keepandroidopen">Το F-Droid είναι υπό απειλή. Η Google αλλάζει τον τρόπο με τον οποίο εγκαθιστάτε εφαρμογές στη συσκευή σας. Χρειαζόμαστε τη βοήθειά σας.</string>
     <string name="export_log_error">Σφάλμα αποθήκευσης logcat</string>
     <string name="export_log_success">Το logcat αποθηκεύτηκε με επιτυχία</string>

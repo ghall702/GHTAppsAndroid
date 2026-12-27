@@ -185,7 +185,7 @@
     <string name="repo_add_new_title">রিপোজিটরি যোগ করুন</string>
     <string name="repo_enter_url">রিপোজিটরির ইউআরএল নিজে যোগ করুন</string>
     <string name="repo_num_apps_button">অ্যাপগুলো দেখান</string>
-    <string name="repo_intro">রিপোজিটরি হলো বাড়তি অ্যাপের উৎস। আপনার যুক্ত করা তৃতীয় পক্ষের রিপোজিটরিগুলোর স্ট্যান্ডার্ড সেসব রিপোজিটরি থেকে ভিন্ন যেগুলো F-Droid ই বিল্ড করা অ্যাপ সরবরাহ করে।
+    <string name="repo_intro">রিপোজিটরি হলো বাড়তি অ্যাপের উৎস। আপনার যুক্ত করা তৃতীয় পক্ষের রিপোজিটরিগুলোর স্ট্যান্ডার্ড সেসব রিপোজিটরি থেকে ভিন্ন যেগুলো GHT Apps ই বিল্ড করা অ্যাপ সরবরাহ করে।
 \n
 \nঅনুগ্রহ করে নিশ্চিত করুন যে আপনার যুক্ত করা রিপোজিটরিগুলো নির্ভরযোগ্য।</string>
     <string name="app_details_repository_expand">রিপোজিটরির তালিকা বিস্তৃত করুন</string>
@@ -407,7 +407,7 @@
     <string name="nearby_splach__external_storage_permission_explainer">F-Droid আপনার এসডি কার্ডে রিপোজিটরি এবং মিরর খুঁজতে পারে, তবে এর জন্য আপনার অনুমতির প্রয়োজন।</string>
     <string name="swap_banner_message">অ্যাপ অদলবদল করতে, আপনার Wi-Fi চালু করুন এবং আপনার বন্ধুর মতো একই নেটওয়ার্কে যুক্ত হোন।</string>
     <string name="swap_connection_indexv0_error">আপনি এমন কারও সাথে সংযোগের চেষ্টা করছেন যার F-Droid সংস্করণটি পুরোনো। সংযোগ করতে তাদের F-Droid অ্যাপটি আপগ্রেড করতে হবে। তারা আপনার কাছ থেকে সোয়াপ ব্যবহার করে তাদের অ্যাপ আপডেট করতে পারে।</string>
-    <string name="crash_dialog_title_old">F-Droid ক্র্যাশ করেছে</string>
+    <string name="crash_dialog_title_old">GHT Apps ক্র্যাশ করেছে</string>
     <string name="crash_report_text">একটি অপ্রত্যাশিত ত্রুটি ঘটেছে।\nএটি আপনার দোষ নয়।\nসমস্যাটি সমাধানের সুবিধার্থে আপনি কি ইমেইলের মাধ্যমে বিস্তারিত পাঠাতে চান?</string>
     <string name="crash_report_comment_hint">ক্র্যাশ করার ঠিক আগে কী ঘটেছিল তা আমাদের জানান</string>
     <string name="crash_report_button_send">প্রতিবেদন পাঠান</string>

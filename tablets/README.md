@@ -32,7 +32,7 @@ Allow these packages, or installing and updating will be blocked:
 | Package | Why |
 | --- | --- |
 | `com.georgehalltuition.apps` | The store |
-| `com.georgehalltuition.library`, `com.moodle.moodlemobile`, `com.beemdevelopment.aegis`, `com.azure.authenticator` | The apps |
+| `com.georgehalltuition.library`, `com.georgehalltuition.browser`, `com.moodle.moodlemobile`, `com.beemdevelopment.aegis`, `com.azure.authenticator` | The apps |
 | `com.android.packageinstaller` or `com.google.android.packageinstaller` | The Install prompt. Check which one the tablet has |
 
 The store can't be used to add other app sources, but the launcher should still block the browser, Amazon Appstore and Settings.

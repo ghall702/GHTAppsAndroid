@@ -14,9 +14,9 @@ def release(tag, **extra):
 
 
 class NewestRelease(unittest.TestCase):
-    def newest(self, releases, prefix="v"):
+    def newest(self, releases, prefix="v", **options):
         with mock.patch.object(build_site, "get", lambda *_: io.BytesIO(json.dumps(releases).encode())):
-            found = build_site.newest_release("a/b", prefix)
+            found = build_site.newest_release("a/b", prefix, **options)
         return found and found["tag"]
 
     def test_compares_numbers_not_text(self):
@@ -29,6 +29,12 @@ class NewestRelease(unittest.TestCase):
     def test_only_uses_the_right_tags(self):
         self.assertEqual("store-v1", self.newest([release("v5"), release("store-v1"), release("store-v2-rc1")], "store-v"))
         self.assertIsNone(self.newest([release("other-1")]))
+
+    def test_test_builds_only_when_asked_for(self):
+        tests = [release("v2.0-test2", prerelease=True), release("v2.0-test10", prerelease=True), release("v1.9")]
+        self.assertEqual("v1.9", self.newest(tests))
+        self.assertEqual("v2.0-test10", self.newest(tests, test_builds=True))
+        self.assertEqual("v2.0", self.newest([release("v2.0"), *tests], test_builds=True))
 
 
 class Signers(unittest.TestCase):

@@ -12,6 +12,13 @@
     "signer": "325294573eba6129e30a1edd6888bbaa32e66213f31e056cf1a1a4fe82f6ee8e"
   },
   {
+    "id": "com.georgehalltuition.browser",
+    "github": "ghall702/GHTLearningBrowserAndroid",
+    "tag": "v",
+    "test_builds": true,
+    "signer": "6250cebc39907d13803fd0b393e2cf3c55c7805121535858ca24d7346209d93b"
+  },
+  {
     "id": "com.moodle.moodlemobile",
     "url": "https://packaging.moodle.org/desktop/download.php?platform=android",
     "signer": "58a37258542eb40513483adff24e62708a53c034ea5cf1ceb42a294b47f6378a"

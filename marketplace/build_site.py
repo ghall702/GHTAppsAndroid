@@ -39,18 +39,23 @@ def get(url, accept="*/*", key=None):
     return urllib.request.urlopen(request, timeout=120)
 
 
-def newest_release(repo, tag_prefix):
-    """The release with the highest version, like v1.0.103, that has an APK."""
+def newest_release(repo, tag_prefix, test_builds=False):
+    """The release with the highest version, like v1.0.103, that has an APK.
+
+    With test_builds, also pre-releases and tags like v1.0.103-test2. The finished v1.0.103 beats those.
+    """
     found = []
     for page in range(1, 11):
         with get(f"https://api.github.com/repos/{repo}/releases?per_page=100&page={page}",
                  "application/vnd.github+json") as response:
             releases = json.load(response)
         for release in releases:
-            version = re.fullmatch(re.escape(tag_prefix) + r"(\d+(?:\.\d+)*)", release["tag_name"])
+            version = re.fullmatch(re.escape(tag_prefix) + r"(\d+(?:\.\d+)*)(?:-test(\d+))?", release["tag_name"])
             apks = [a for a in release["assets"] if a["name"].endswith(".apk")]
-            if version and apks and not release["draft"] and not release["prerelease"]:
-                found.append(([int(n) for n in version[1].split(".")], apks[0]))
+            is_test = release["prerelease"] or (version and version[2])
+            if version and apks and not release["draft"] and (test_builds or not is_test):
+                number = [int(n) for n in version[1].split(".")]
+                found.append(((number, float(version[2] or "inf")), apks[0]))
         if len(releases) < 100:
             break
     return max(found, key=lambda f: f[0])[1] if found else None
@@ -65,7 +70,7 @@ def download(app, target):
             return None
         url = f"{SERVER}/{app['server']}"
     elif "github" in app:
-        asset = newest_release(app["github"], app["tag"])
+        asset = newest_release(app["github"], app["tag"], app.get("test_builds", False))
         if not asset:
             return None
         url, digest = asset["browser_download_url"], asset.get("digest")

@@ -17,6 +17,7 @@ It installs your apps, then keeps them and itself up to date.
 | --- | --- |
 | **GHT Apps** (this store) | Built here whenever `client/` changes |
 | **George Hall Library** | [GHTLibraryAndroid releases](https://github.com/ghall702/GHTLibraryAndroid/releases) |
+| **GHT Learning Browser** | [GHTLearningBrowserAndroid releases](https://github.com/ghall702/GHTLearningBrowserAndroid/releases), test builds included |
 | **Moodle** | Moodle's official Android download, signed by Moodle |
 | **Aegis Authenticator** | [Aegis releases](https://github.com/beemdevelopment/Aegis/releases). Makes 6-digit sign-in codes without Google services |
 | **Microsoft Authenticator** | Your own server. Listed here, but only tablets with the key can download it |
@@ -45,6 +46,10 @@ Add it to `marketplace/apps.json`, with a description in `marketplace/metadata/<
 ```json
 { "id": "com.example.app", "github": "ghall702/Example", "tag": "v", "signer": "<SHA-256 from: apksigner verify --print-certs app.apk>" }
 ```
+
+Add `"test_builds": true` to also accept pre-releases and tags like `v1.0.5-test2`.
+
+If an app's signing key changes, update `signer` here. Android won't update across that change, so the old app has to be uninstalled from each tablet first. **GHT Learning Browser's test builds use a temporary key, so this will happen once.**
 
 This catalogue is public, so only add apps you may share with anyone.
 

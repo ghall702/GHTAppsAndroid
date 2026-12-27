@@ -1,0 +1,15 @@
+Categories:
+  - Browser
+License: MPL-2.0
+AuthorName: GEORGEHALLTUITION
+SourceCode: https://github.com/ghall702/GHTLearningBrowserAndroid
+IssueTracker: https://github.com/ghall702/GHTLearningBrowserAndroid/issues
+
+Name: GHT Learning Browser
+Summary: A web browser that only opens learning sites
+Description: |-
+    A web browser for George Hall Tuition learners. It starts at Student Zone
+    and only opens approved learning sites, such as George Hall Library and
+    Twinkl.
+
+    Made from Firefox. Not made or endorsed by Mozilla.

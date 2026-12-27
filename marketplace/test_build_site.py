@@ -38,10 +38,17 @@ class NewestRelease(unittest.TestCase):
 
 
 class Signers(unittest.TestCase):
-    def test_leaves_out_the_play_source_stamp(self):
-        self.assertEqual({"a" * 64}, build_site.parse_signers(
-            f"Signer #1 certificate SHA-256 digest: {'a' * 64}\n"
-            f"Source Stamp Signer certificate SHA-256 digest: {'b' * 64}\n"))
+    def test_reads_old_and_new_apksigner_but_not_the_play_source_stamp(self):
+        for signer, stamp in [("Signer #1", "Source Stamp Signer"),  # build-tools 36
+                              ("V2 Signer:", "Source Stamp Signer:"), ("V3.0 Signer:", "Source Stamp Signer:")]:  # 37
+            with self.subTest(signer):
+                self.assertEqual({"a" * 64}, build_site.parse_signers(
+                    f"{signer} certificate SHA-256 digest: {'a' * 64}\n"
+                    f"{stamp} certificate SHA-256 digest: {'b' * 64}\n"))
+
+    def test_sees_every_signer(self):
+        self.assertEqual({"a" * 64, "b" * 64}, build_site.parse_signers(
+            f"V2 Signer: certificate SHA-256 digest: {'a' * 64}\nV3.1 Signer: certificate SHA-256 digest: {'b' * 64}\n"))
 
 
 class ServerApps(unittest.TestCase):

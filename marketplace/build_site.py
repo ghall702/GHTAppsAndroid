@@ -95,7 +95,7 @@ def tool(name):
 
 def parse_signers(certs):
     """The app's own signers. Leaves out Google Play's "Source Stamp Signer", which isn't one."""
-    return set(re.findall(r"^Signer .*certificate SHA-256 digest: ([0-9a-f]{64})", certs, re.M))
+    return set(re.findall(r"^(?!Source Stamp).*certificate SHA-256 digest: ([0-9a-f]{64})", certs, re.M))
 
 
 def inspect(apk):

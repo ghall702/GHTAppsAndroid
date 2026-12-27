@@ -79,6 +79,7 @@ import androidx.compose.material.icons.filled.Password
 import androidx.compose.material.icons.filled.PermPhoneMsg
 import androidx.compose.material.icons.filled.PhotoSizeSelectActual
 import androidx.compose.material.icons.filled.Podcasts
+import androidx.compose.material.icons.filled.Print
 import androidx.compose.material.icons.filled.Psychology
 import androidx.compose.material.icons.filled.Radio
 import androidx.compose.material.icons.filled.RecordVoiceOver
@@ -192,6 +193,7 @@ data class CategoryItem(val id: String, val name: String, val description: Strin
         "Phone & SMS" -> Icons.Default.PermPhoneMsg
         "Platformer Game" -> Icons.Default.CrueltyFree
         "Podcast" -> Icons.Default.Podcasts
+        "Printing & PDF" -> Icons.Default.Print
         "Public Transport" -> Icons.Default.DirectionsBus
         "Push" -> Icons.Default.NotificationImportant
         "Puzzle Game" -> Icons.Default.Extension
@@ -313,6 +315,7 @@ data class CategoryItem(val id: String, val name: String, val description: Strin
         "Phone & SMS" -> CategoryGroups.communication
         "Platformer Game" -> CategoryGroups.games
         "Podcast" -> CategoryGroups.media
+        "Printing & PDF" -> CategoryGroups.printing
         "Public Transport" -> CategoryGroups.tools
         "Push" -> CategoryGroups.device
         "Puzzle Game" -> CategoryGroups.games

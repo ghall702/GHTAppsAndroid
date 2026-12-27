@@ -21,6 +21,8 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -36,7 +38,16 @@ def get(url, accept="*/*", key=None):
     if key:
         # Unredirected, so the key never follows a redirect to another site.
         request.add_unredirected_header("Authorization", f"Bearer {key}")
-    return urllib.request.urlopen(request, timeout=120)
+    for wait in (5, 20, 0):
+        try:
+            return urllib.request.urlopen(request, timeout=120)
+        except urllib.error.HTTPError as error:
+            if error.code < 500 or not wait:
+                raise
+        except urllib.error.URLError:
+            if not wait:
+                raise
+        time.sleep(wait)
 
 
 def newest_release(repo, tag_prefix, test_builds=False):
@@ -90,6 +101,19 @@ def download(app, target):
     return published
 
 
+def downloads(app):
+    """What to download for this app: usually itself, but F-Droid can have an APK for each kind of processor."""
+    if not app.get("fdroid"):
+        return [app]
+    with get(f"https://f-droid.org/api/v1/packages/{app['id']}") as response:
+        found = json.load(response)
+    newest = found["suggestedVersionCode"]
+    name = next(p["versionName"] for p in found["packages"] if p["versionCode"] == newest)
+    codes = [p["versionCode"] for p in found["packages"]
+             if p["versionCode"] == newest or (app.get("per_cpu") and p["versionName"] == name)]
+    return [{**app, "url": f"https://f-droid.org/repo/{app['id']}_{code}.apk"} for code in codes]
+
+
 def tool(name):
     folders = sorted((Path(os.environ["ANDROID_HOME"]) / "build-tools").iterdir(),
                      key=lambda p: [int(n) for n in re.findall(r"\d+", p.name)])
@@ -124,7 +148,7 @@ def check(app, apk):
 
 def add_apps(work):
     shutil.copytree(HERE / "metadata", work / "metadata")
-    for app in json.loads((HERE / "apps.json").read_text()):
+    for app in [d for app in json.loads((HERE / "apps.json").read_text()) for d in downloads(app)]:
         apk = work / "download.apk"
         published = download(app, apk)
         if published is None:

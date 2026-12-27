@@ -10,6 +10,7 @@ import androidx.compose.material.icons.filled.Forum
 import androidx.compose.material.icons.filled.MonitorHeart
 import androidx.compose.material.icons.filled.NetworkCheck
 import androidx.compose.material.icons.filled.PhoneAndroid
+import androidx.compose.material.icons.filled.Print
 import androidx.compose.material.icons.filled.SdStorage
 import androidx.compose.material.icons.filled.SportsEsports
 import androidx.compose.material.icons.filled.VideogameAsset
@@ -80,6 +81,13 @@ object CategoryGroups {
       name = R.string.category_group_network,
       summary = R.string.category_group_summary_network,
       imageVector = Icons.Default.NetworkCheck,
+    )
+  val printing =
+    CategoryGroup(
+      id = "printing",
+      name = R.string.ght_category_group_printing,
+      summary = R.string.ght_category_group_summary_printing,
+      imageVector = Icons.Default.Print,
     )
   val productivity =
     CategoryGroup(

@@ -1,7 +1,10 @@
 package org.fdroid.download
 
+import java.io.File
 import kotlin.test.assertEquals
 import kotlin.test.assertNull
+import kotlin.test.assertTrue
+import kotlinx.serialization.json.Json
 import org.fdroid.IndexFile
 import org.junit.Test
 
@@ -25,6 +28,13 @@ class ServerAppsTest {
       password = "pass",
       tryFirstMirror = public,
     )
+
+  @Test
+  fun testReadsTheRealConfig() {
+    val json = File("src/main/assets/server_apps.json").readText()
+    val real = Json.decodeFromString<ServerAppsConfig>(json)
+    assertTrue(real.has("/" + real.checkFile))
+  }
 
   @Test
   fun testServerFileComesOnlyFromServerWithKey() {

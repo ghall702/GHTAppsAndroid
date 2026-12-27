@@ -18,6 +18,9 @@ import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 
+// not in a companion object, because the serializer below lives there and has to be public
+private val PUBLIC_APK_NAME = Regex("_[0-9]+\\.apk$")
+
 /**
  * The APKs that are listed in our catalogue, but downloaded from our own server with a key.
  *
@@ -44,10 +47,6 @@ data class ServerAppsConfig(val address: String, val checkFile: String) {
     } else {
       request
     }
-
-  private companion object {
-    val PUBLIC_APK_NAME = Regex("_[0-9]+\\.apk$")
-  }
 }
 
 enum class KeyResult {

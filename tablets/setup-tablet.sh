@@ -74,7 +74,12 @@ for tablet in $tablets; do
     [ -e "$apk" ] || continue
     echo "Installing $(basename "$apk")"
     # -i makes the store the installer, so it may update the app later.
-    on install -r -i "$package" "$apk" || failed=1
+    if ! result=$(on install -r -i "$package" "$apk" 2>&1); then
+      case "$result" in
+        *NO_MATCHING_ABIS*|*OLDER_SDK*|*VERSION_DOWNGRADE*) echo "Skipped: not for this tablet, or it has a newer one" ;;
+        *) echo "$result"; failed=1 ;;
+      esac
+    fi
   done
 
   if $owner; then

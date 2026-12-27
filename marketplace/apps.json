@@ -43,5 +43,41 @@
     "id": "com.whiterosemaths.questionstore_pupil",
     "server": "white-rose-infinity.apk",
     "signer": "c53ec3eb5af5a11e8d8391d3d41fa498f4bebee399caa3c06456c8446380b128"
+  },
+  {
+    "id": "com.artifex.mupdf.mini.app",
+    "fdroid": true,
+    "signer": "a886f9238d09334766adb32d161fe7ad42ae5786a34b8de6a48ea28ffa973b6e"
+  },
+  {
+    "id": "io.github.ukpratik.folio",
+    "fdroid": true,
+    "per_cpu": true,
+    "signer": "350ca3d75cdb72f2ee69ceb54386c26ce1c3273c38d52d8157426751bd6f8bb4"
+  },
+  {
+    "id": "org.billthefarmer.print",
+    "fdroid": true,
+    "signer": "b6ece1ea0199f5c5fd8cec6d0934dc877c0d8314642e0da4739257cc53162428"
+  },
+  {
+    "id": "org.fossify.camera",
+    "fdroid": true,
+    "signer": "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+  },
+  {
+    "id": "org.fossify.gallery",
+    "fdroid": true,
+    "signer": "affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292"
+  },
+  {
+    "id": "com.example.barcodescanner",
+    "fdroid": true,
+    "signer": "b0d083c9519c6da533dc13096aec27e349168294656a928ffce646c2adcca6e0"
+  },
+  {
+    "id": "me.zhanghai.android.files",
+    "fdroid": true,
+    "signer": "9c22a742fa200c85bafbc9924a02ddc8f3a0b975d4d7b5a8da21d7cf34ce2b20"
   }
 ]

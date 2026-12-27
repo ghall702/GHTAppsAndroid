@@ -1,0 +1,16 @@
+Categories:
+  - Camera
+License: GPL-3.0-only
+AuthorName: Fossify
+WebSite: https://www.fossify.org
+SourceCode: https://github.com/FossifyOrg/Camera
+
+Name: Camera
+Summary: Take photos and videos
+Description: |-
+    A simple camera for photos and videos. No adverts and no internet access.
+
+    Needs Android 10 or newer.
+
+    This is Fossify Camera from F-Droid, unchanged, so the tablet may show it under that
+    name.

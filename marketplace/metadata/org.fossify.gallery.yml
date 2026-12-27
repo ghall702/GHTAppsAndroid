@@ -1,0 +1,15 @@
+Categories:
+  - Gallery
+License: GPL-3.0-only
+AuthorName: Fossify
+WebSite: https://www.fossify.org
+SourceCode: https://github.com/FossifyOrg/Gallery
+
+Name: Gallery
+Summary: Look at and edit photos and videos
+Description: |-
+    Shows the photos and videos on the tablet, and can crop, rotate and draw on
+    them. No adverts.
+
+    This is Fossify Gallery from F-Droid, unchanged, so the tablet may show it under that
+    name.

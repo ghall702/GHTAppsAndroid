@@ -1,0 +1,13 @@
+Categories:
+  - File Manager
+License: GPL-3.0-or-later
+AuthorName: Hai Zhang
+SourceCode: https://github.com/zhanghai/MaterialFiles
+
+Name: Files
+Summary: Find, open, move and share files
+Description: |-
+    A simple file manager for the files on the tablet. No adverts.
+
+    This is Material Files from F-Droid, unchanged, so the tablet may show it
+    under that name.

@@ -2,6 +2,7 @@ import io
 import json
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
 from unittest import mock
 
@@ -35,6 +36,31 @@ class NewestRelease(unittest.TestCase):
         self.assertEqual("v1.9", self.newest(tests))
         self.assertEqual("v2.0-test10", self.newest(tests, test_builds=True))
         self.assertEqual("v2.0", self.newest([release("v2.0"), *tests], test_builds=True))
+
+
+class Download(unittest.TestCase):
+    def test_gets_the_suggested_version_from_fdroid(self):
+        found = {"suggestedVersionCode": 12, "packages": [
+            {"versionName": "2-beta", "versionCode": 21}, {"versionName": "1", "versionCode": 12},
+            {"versionName": "1", "versionCode": 11}, {"versionName": "0.9", "versionCode": 2}]}
+
+        def codes(**app):
+            with mock.patch.object(build_site, "get", lambda _: io.BytesIO(json.dumps(found).encode())):
+                return [d["url"] for d in build_site.downloads({"id": "a.b", "fdroid": True, **app})]
+        self.assertEqual(["https://f-droid.org/repo/a.b_12.apk"], codes())
+        self.assertEqual(["https://f-droid.org/repo/a.b_12.apk", "https://f-droid.org/repo/a.b_11.apk"],
+                         codes(per_cpu=True))
+
+    def test_retries_connection_errors_but_not_a_refusal(self):
+        down = urllib.error.URLError("refused")
+        refused = urllib.error.HTTPError("https://a", 401, "", {}, None)
+        with mock.patch("time.sleep"), mock.patch("urllib.request.urlopen") as urlopen:
+            urlopen.side_effect = [down, "ok"]
+            self.assertEqual("ok", build_site.get("https://a"))
+            urlopen.side_effect = [down, down, down]
+            self.assertRaises(urllib.error.URLError, build_site.get, "https://a")
+            urlopen.side_effect = [refused, "ok"]
+            self.assertRaises(urllib.error.HTTPError, build_site.get, "https://a")
 
 
 class Signers(unittest.TestCase):

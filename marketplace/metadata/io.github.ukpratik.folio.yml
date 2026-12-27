@@ -1,0 +1,15 @@
+Categories:
+  - Printing & PDF
+License: GPL-3.0-or-later
+AuthorName: Pratik Ukey
+WebSite: https://ukpratik.github.io/folio/
+SourceCode: https://github.com/ukpratik/folio
+
+Name: PDF Scanner
+Summary: Scan paper or photos into a PDF
+Description: |-
+    Scans pages with the camera, straightens them and saves them as one PDF. Can
+    shrink the PDF to fit an upload limit. Works offline.
+
+    This is Folio from F-Droid, unchanged, so the tablet may show it under that
+    name.

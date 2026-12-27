@@ -32,7 +32,7 @@ Allow these packages, or installing and updating will be blocked:
 | Package | Why |
 | --- | --- |
 | `com.georgehalltuition.apps` | The store |
-| `com.georgehalltuition.library`, `com.georgehalltuition.browser`, `com.moodle.moodlemobile`, `com.beemdevelopment.aegis`, `com.azure.authenticator`, `com.blake.readingeggs.android`, `com.whiterosemaths.questionstore_pupil` | The apps |
+| `com.georgehalltuition.library`, `com.georgehalltuition.browser`, `com.moodle.moodlemobile`, `com.beemdevelopment.aegis`, `com.artifex.mupdf.mini.app`, `io.github.ukpratik.folio`, `org.billthefarmer.print`, `org.fossify.camera`, `org.fossify.gallery`, `com.example.barcodescanner`, `me.zhanghai.android.files`, `com.azure.authenticator`, `com.blake.readingeggs.android`, `com.whiterosemaths.questionstore_pupil` | The apps |
 | `com.android.packageinstaller` or `com.google.android.packageinstaller` | The Install prompt. Check which one the tablet has |
 
 The store can't be used to add other app sources, but the launcher should still block the browser, Amazon Appstore and Settings.

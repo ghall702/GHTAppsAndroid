@@ -22,6 +22,8 @@
         <item quantity="one">%1$d app update is ready</item>
         <item quantity="other">%1$d app updates are ready</item>
     </plurals>
+    <string name="ght_category_group_printing">Printing &amp; PDF</string>
+    <string name="ght_category_group_summary_printing">Print, scan and read documents</string>
     <string name="ght_server_key">App server key</string>
     <string name="ght_server_key_enter">Needed for some apps, like Microsoft Authenticator</string>
     <string name="ght_server_key_on">Saved. Tap to change it</string>

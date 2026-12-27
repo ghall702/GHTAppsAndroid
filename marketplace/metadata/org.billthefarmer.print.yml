@@ -1,0 +1,15 @@
+Categories:
+  - Printing & PDF
+License: GPL-3.0-only
+AuthorName: Bill Farmer
+WebSite: https://billthefarmer.github.io/print/
+SourceCode: https://github.com/billthefarmer/print
+
+Name: Print tools
+Summary: Print a file or some text
+Description: |-
+    Open a document, or share one from another app, then print it or save it as a
+    PDF.
+
+    This is Print from F-Droid, unchanged, so the tablet may show it under that
+    name.

@@ -1,0 +1,15 @@
+Categories:
+  - Printing & PDF
+License: AGPL-3.0-or-later
+AuthorName: Artifex Software
+WebSite: https://mupdf.com/
+SourceCode: https://github.com/ArtifexSoftware/mupdf-android-viewer-mini
+
+Name: PDF Reader
+Summary: Read PDFs and e-books
+Description: |-
+    Opens PDF, EPUB, XPS, CBZ and FB2 files. Works offline, with no adverts and
+    no account. Tap the sides of the screen to turn the page.
+
+    This is MuPDF mini from F-Droid, unchanged, so the tablet may show it under that
+    name.

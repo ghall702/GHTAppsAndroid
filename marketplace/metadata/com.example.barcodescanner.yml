@@ -1,0 +1,13 @@
+Categories:
+  - Camera
+License: Unlicense
+SourceCode: https://github.com/wewewe718/QrAndBarcodeScanner
+
+Name: QR Scanner
+Summary: Scan and make QR codes and barcodes
+Description: |-
+    Scans QR codes and barcodes with the camera or from a picture, and can make
+    new ones. No adverts.
+
+    This is QR & Barcode Scanner from F-Droid, unchanged, so the tablet may show it under that
+    name.

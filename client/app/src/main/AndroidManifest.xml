@@ -155,6 +155,11 @@
         </receiver>
 
         <!-- Only used when set as device owner over USB, for silent updates before Android 12 -->
+        <!-- Only adb can use this: apps can't get the DUMP permission. -->
+        <receiver
+            android:name="org.fdroid.download.ServerKeyReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP" />
         <receiver
             android:name="org.fdroid.StoreDeviceAdmin"
             android:exported="true"

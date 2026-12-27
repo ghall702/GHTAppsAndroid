@@ -1,9 +1,0 @@
-# Serves the private apps over HTTPS, only to tablets with the access code.
-{$PRIVATE_HOST} {
-	root * /srv
-	basic_auth {
-		tablet {$ACCESS_CODE_HASH}
-	}
-	header X-Robots-Tag noindex
-	file_server
-}

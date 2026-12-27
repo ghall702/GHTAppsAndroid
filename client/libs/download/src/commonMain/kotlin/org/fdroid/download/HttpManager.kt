@@ -10,6 +10,7 @@ import io.ktor.client.plugins.compression.ContentEncoding
 import io.ktor.client.plugins.timeout
 import io.ktor.client.request.HttpRequestBuilder
 import io.ktor.client.request.basicAuth
+import io.ktor.client.request.bearerAuth
 import io.ktor.client.request.head
 import io.ktor.client.request.header
 import io.ktor.client.request.parameter
@@ -230,6 +231,7 @@ constructor(
   private fun HttpMessageBuilder.basicAuth(request: DownloadRequest) {
     // non-null if hasCredentials is true
     if (request.hasCredentials) basicAuth(request.username!!, request.password!!)
+    else request.bearerToken?.let { bearerAuth(it) }
   }
 
   private fun HttpRequestBuilder.addQueryParameters() {

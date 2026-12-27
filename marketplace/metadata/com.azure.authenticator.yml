@@ -1,0 +1,13 @@
+Categories:
+  - Security
+License: Proprietary
+AuthorName: Microsoft Corporation
+WebSite: https://www.microsoft.com/security/mobile-authenticator-app
+
+Name: Microsoft Authenticator
+Summary: Sign in to Microsoft 365 and other accounts
+Description: |-
+    Microsoft's own app for signing in to work, school and personal accounts.
+
+    This is Microsoft's app, unchanged and signed by Microsoft. If it won't
+    download, the tablet needs its key: Settings, then App server key.

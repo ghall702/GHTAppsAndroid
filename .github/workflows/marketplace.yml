@@ -104,6 +104,7 @@ jobs:
           KEYSTORE: ${{ secrets.GHT_KEYSTORE_BASE64 }}
           GHT_KEYSTORE_FILE: ${{ runner.temp }}/keystore.p12
           GHT_KEYSTORE_PASSWORD: ${{ secrets.GHT_KEYSTORE_PASSWORD }}
+          GHT_SERVER_KEY: ${{ secrets.GHT_SERVER_KEY }}
           GH_TOKEN: ${{ github.token }}
         run: |
           printf '%s' "$KEYSTORE" | base64 -d > "$GHT_KEYSTORE_FILE"

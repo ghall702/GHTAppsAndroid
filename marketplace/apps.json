@@ -21,5 +21,10 @@
     "github": "beemdevelopment/Aegis",
     "tag": "v",
     "signer": "c6db80a8e14e5230c1de8415ef820d13dc901d8fe33cf3acb57b6862d858a823"
+  },
+  {
+    "id": "com.azure.authenticator",
+    "server": "microsoft-authenticator.apk",
+    "signer": "eebd0f16e629af8b8381bfedfdd649605fe90f763f5cb7ba473eb9eef94d9af1"
   }
 ]

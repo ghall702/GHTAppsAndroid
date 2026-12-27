@@ -41,7 +41,7 @@ import org.fdroid.ui.search.SearchActions
 import org.fdroid.ui.search.SearchInfo
 import org.fdroid.ui.search.SearchResults
 import org.fdroid.ui.search.SearchViewModel
-import org.fdroid.ui.settings.PrivateAppsSetting
+import org.fdroid.ui.settings.ServerKeySetting
 import org.fdroid.ui.settings.Settings
 import org.fdroid.ui.settings.SettingsViewModel
 
@@ -109,7 +109,7 @@ fun Main(onListeningForIntent: () -> Unit = {}) {
           viewModel.onSaveLogcat(it)
           navigator.goBack()
         },
-        privateApps = { PrivateAppsSetting() },
+        serverKey = { ServerKeySetting() },
         onBackClicked = { navigator.goBack() },
       )
     }

@@ -20,6 +20,8 @@ constructor(
    * no effect.
    */
   val tryFirstMirror: Mirror? = null,
+  /** Sent as an Authorization header instead of [username] and [password]. */
+  val bearerToken: String? = null,
 ) {
   @JvmOverloads
   @Deprecated("Use other constructor instead")

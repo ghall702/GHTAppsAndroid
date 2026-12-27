@@ -19,12 +19,12 @@ It installs your apps, then keeps them and itself up to date.
 | **George Hall Library** | [GHTLibraryAndroid releases](https://github.com/ghall702/GHTLibraryAndroid/releases) |
 | **Moodle** | Moodle's official Android download, signed by Moodle |
 | **Aegis Authenticator** | [Aegis releases](https://github.com/beemdevelopment/Aegis/releases). Makes 6-digit sign-in codes without Google services |
-| **Private apps** | Your own server, with an access code. See [private/](private/README.md) |
+| **Microsoft Authenticator** | Your own server. Listed here, but only tablets with the key can download it |
 
 ## Switch it on (once)
 
 1. **Settings → Pages → Source:** choose **GitHub Actions**.
-2. **Settings → Secrets and variables → Actions:** add `GHT_KEYSTORE_BASE64` and `GHT_KEYSTORE_PASSWORD` from your saved copy.
+2. **Settings → Secrets and variables → Actions:** add `GHT_KEYSTORE_BASE64` and `GHT_KEYSTORE_PASSWORD` from your saved copy, and `GHT_SERVER_KEY`, the key for your app server.
 3. **Actions → Marketplace → Run workflow.**
 
 The repository must stay public, or tablets can't download from it.
@@ -48,12 +48,13 @@ Add it to `marketplace/apps.json`, with a description in `marketplace/metadata/<
 
 This catalogue is public, so only add apps you may share with anyone.
 
+**Apps on your own server** are listed the same way, but GitHub never publishes the APK. Put the APK on the server next to `microsoft-authenticator.apk`, add its file name to [`server_apps.json`](client/app/src/main/assets/server_apps.json), and use `"server": "<file name>"` instead of `github` and `tag`. To update one, overwrite the file on the server. It must be a single `.apk`.
+
 ## For developers
 
 ```
 client/       The store: a fork of the F-Droid client 2.0.3
 marketplace/  App list, descriptions, and the script that builds the signed catalogue
-private/      Server setup for apps behind an access code
 tablets/      Setting up tablets over USB
 ```
 
@@ -66,6 +67,6 @@ To bring in a newer F-Droid: `git subtree pull --prefix client https://gitlab.co
 
 Then delete the folders F-Droid keeps in Git LFS (`client/app/src/screenshotTest*Debug` and `client/src/basic/fastlane/metadata/android/en-US/images`), or GitHub refuses the push. They only show F-Droid's own look.
 
-What differs from F-Droid: name, icon and colours; only these repositories, with no way to add others; the access code; and the device owner receiver.
+What differs from F-Droid: name, icon and colours; only our own repository, with no way to add others; apps from our own server with a key; and the device owner receiver.
 
 GHT Apps is a modified version of the [F-Droid client](https://gitlab.com/fdroid/fdroidclient), under the [GPL 3.0 or later](client/LICENSE). F-Droid doesn't make, endorse or support it.

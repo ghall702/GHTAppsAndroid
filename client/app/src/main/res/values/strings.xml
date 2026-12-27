@@ -5,12 +5,12 @@
     <string name="app_name_ght" translatable="false">GHT Apps</string>
     <string name="ght_about_title">About GHT Apps</string>
     <string name="ght_about_text">Apps from GEORGEHALLTUITION, kept up to date for you.\n\nGHT Apps is a modified version of the F-Droid client. It is not made, endorsed or supported by F-Droid.</string>
-    <string name="ght_private_apps">Private apps</string>
-    <string name="ght_private_apps_enter">Enter access code</string>
-    <string name="ght_private_apps_on">Unlocked. Tap to change the access code</string>
-    <string name="ght_private_apps_code">Access code</string>
-    <string name="ght_private_apps_wrong">That code isn\'t right.</string>
-    <string name="ght_private_apps_offline">Couldn\'t reach the server. Check the Wi-Fi and try again.</string>
+    <string name="ght_server_key">App server key</string>
+    <string name="ght_server_key_enter">Needed to install Microsoft Authenticator</string>
+    <string name="ght_server_key_on">Saved. Tap to change it</string>
+    <string name="ght_server_key_label">Key</string>
+    <string name="ght_server_key_wrong">That key isn\'t right.</string>
+    <string name="ght_server_key_offline">Couldn\'t reach the server. Check the Wi-Fi and try again.</string>
     <string name="app_name_full">F-Droid</string>
     <string name="app_name_basic">F-Droid Basic</string>
     <!-- The app name of nightly builds, shortened to fit reduced space for app names -->

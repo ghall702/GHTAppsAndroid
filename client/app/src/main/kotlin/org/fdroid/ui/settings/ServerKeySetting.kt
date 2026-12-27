@@ -27,51 +27,42 @@ import dagger.hilt.android.lifecycle.HiltViewModel
 import javax.inject.Inject
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import org.fdroid.R
-import org.fdroid.index.RepoManager
-import org.fdroid.repo.PrivateRepo
-import org.fdroid.repo.UnlockResult
+import org.fdroid.download.KeyResult
+import org.fdroid.download.ServerApps
 
-data class UnlockState(val isChecking: Boolean = false, val result: UnlockResult? = null)
+data class KeyState(val isChecking: Boolean = false, val result: KeyResult? = null)
 
 @HiltViewModel
-class PrivateAppsViewModel
-@Inject
-constructor(private val privateRepo: PrivateRepo, repoManager: RepoManager) : ViewModel() {
-  val isAvailable = privateRepo.config != null
-  val isUnlocked =
-    repoManager.repositoriesState.map { repos ->
-      repos?.any { it.certificate == privateRepo.config?.certificate } == true
-    }
-  private val _state = MutableStateFlow(UnlockState())
+class ServerKeyViewModel @Inject constructor(private val serverApps: ServerApps) : ViewModel() {
+  val hasKey = serverApps.hasKey
+  private val _state = MutableStateFlow(KeyState())
   val state = _state.asStateFlow()
 
-  fun unlock(code: String) {
+  fun save(key: String) {
     if (_state.value.isChecking) return
-    _state.value = UnlockState(isChecking = true)
-    viewModelScope.launch { _state.value = UnlockState(result = privateRepo.unlock(code)) }
+    _state.value = KeyState(isChecking = true)
+    viewModelScope.launch { _state.value = KeyState(result = serverApps.checkAndSave(key)) }
   }
 
   fun reset() {
-    _state.value = UnlockState()
+    _state.value = KeyState()
   }
 }
 
-/** Lets staff unlock the private apps. Shows nothing until there is a server for them. */
+/** The key for the apps on our own server. Usually set by tablets/setup-tablet.sh instead. */
 @Composable
-fun PrivateAppsSetting(viewModel: PrivateAppsViewModel = hiltViewModel()) {
-  if (!viewModel.isAvailable) return
-  val isUnlocked by viewModel.isUnlocked.collectAsStateWithLifecycle(false)
+fun ServerKeySetting(viewModel: ServerKeyViewModel = hiltViewModel()) {
+  val hasKey by viewModel.hasKey.collectAsStateWithLifecycle()
   val state by viewModel.state.collectAsStateWithLifecycle()
   var showDialog by rememberSaveable { mutableStateOf(false) }
   ListItem(
-    headlineContent = { Text(stringResource(R.string.ght_private_apps)) },
+    headlineContent = { Text(stringResource(R.string.ght_server_key)) },
     supportingContent = {
       Text(
         stringResource(
-          if (isUnlocked) R.string.ght_private_apps_on else R.string.ght_private_apps_enter
+          if (hasKey) R.string.ght_server_key_on else R.string.ght_server_key_enter
         )
       )
     },
@@ -82,29 +73,29 @@ fun PrivateAppsSetting(viewModel: PrivateAppsViewModel = hiltViewModel()) {
         showDialog = true
       },
   )
-  if (showDialog && state.result != UnlockResult.Unlocked) {
-    AccessCodeDialog(state, onCode = viewModel::unlock, onDismiss = { showDialog = false })
+  if (showDialog && state.result != KeyResult.Saved) {
+    ServerKeyDialog(state, onKey = viewModel::save, onDismiss = { showDialog = false })
   }
 }
 
 @Composable
-fun AccessCodeDialog(state: UnlockState, onCode: (String) -> Unit, onDismiss: () -> Unit) {
-  var code by rememberSaveable { mutableStateOf("") }
+fun ServerKeyDialog(state: KeyState, onKey: (String) -> Unit, onDismiss: () -> Unit) {
+  var key by rememberSaveable { mutableStateOf("") }
   AlertDialog(
     onDismissRequest = onDismiss,
-    title = { Text(stringResource(R.string.ght_private_apps_enter)) },
+    title = { Text(stringResource(R.string.ght_server_key)) },
     text = {
       OutlinedTextField(
-        value = code,
-        onValueChange = { code = it },
+        value = key,
+        onValueChange = { key = it },
         singleLine = true,
         enabled = !state.isChecking,
         isError = state.result != null,
-        label = { Text(stringResource(R.string.ght_private_apps_code)) },
+        label = { Text(stringResource(R.string.ght_server_key_label)) },
         supportingText = {
           when (state.result) {
-            UnlockResult.WrongCode -> Text(stringResource(R.string.ght_private_apps_wrong))
-            UnlockResult.NoConnection -> Text(stringResource(R.string.ght_private_apps_offline))
+            KeyResult.WrongKey -> Text(stringResource(R.string.ght_server_key_wrong))
+            KeyResult.NoConnection -> Text(stringResource(R.string.ght_server_key_offline))
             else -> {}
           }
         },
@@ -113,7 +104,7 @@ fun AccessCodeDialog(state: UnlockState, onCode: (String) -> Unit, onDismiss: ()
       )
     },
     confirmButton = {
-      TextButton(onClick = { onCode(code.trim()) }, enabled = code.isNotBlank() && !state.isChecking) {
+      TextButton(onClick = { onKey(key.trim()) }, enabled = key.isNotBlank() && !state.isChecking) {
         Text(stringResource(android.R.string.ok))
       }
     },

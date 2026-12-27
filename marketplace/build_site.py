@@ -6,8 +6,8 @@ right developer, then has fdroidserver write and sign the catalogue.
 
     GHT_KEYSTORE_FILE=... GHT_KEYSTORE_PASSWORD=... marketplace/build_site.py OUTPUT_FOLDER
 
-With --private APK_FOLDER ADDRESS OUTPUT_FOLDER it builds the private catalogue instead, from the APKs in that
-folder (see private/README.md). Never publish that one on GitHub.
+Apps marked "server" are listed too, but their APK is left out: tablets get it from our own server
+(client/app/src/main/assets/server_apps.json) with a key. Reading it here needs that key, GHT_SERVER_KEY.
 
 Needs `fdroid` on the PATH and ANDROID_HOME. GH_TOKEN is optional.
 """
@@ -26,12 +26,16 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 STORE = "com.georgehalltuition.apps"
+SERVER = json.loads((HERE.parent / "client/app/src/main/assets/server_apps.json").read_text())["address"]
 
 
-def get(url, accept="*/*"):
+def get(url, accept="*/*", key=None):
     request = urllib.request.Request(url, headers={"Accept": accept, "User-Agent": "GHTApps-marketplace"})
     if url.startswith("https://api.github.com/") and os.environ.get("GH_TOKEN"):
         request.add_header("Authorization", f"Bearer {os.environ['GH_TOKEN']}")
+    if key:
+        # Unredirected, so the key never follows a redirect to another site.
+        request.add_unredirected_header("Authorization", f"Bearer {key}")
     return urllib.request.urlopen(request, timeout=120)
 
 
@@ -54,8 +58,13 @@ def newest_release(repo, tag_prefix):
 
 def download(app, target):
     """Save the app's APK. Returns when it was published, or None if there isn't one yet."""
-    digest = None
-    if "github" in app:
+    digest = key = None
+    if "server" in app:
+        key, published = os.environ.get("GHT_SERVER_KEY"), None
+        if not key:
+            return None
+        url = f"{SERVER}/{app['server']}"
+    elif "github" in app:
         asset = newest_release(app["github"], app["tag"])
         if not asset:
             return None
@@ -63,7 +72,7 @@ def download(app, target):
         published = datetime.datetime.fromisoformat(asset["updated_at"].replace("Z", "+00:00"))
     else:
         url, published = app["url"], None
-    with get(url) as response, open(target, "wb") as out:
+    with get(url, key=key) as response, open(target, "wb") as out:
         if not response.url.startswith("https://"):
             raise SystemExit(f"{app['id']}: refusing a download that isn't HTTPS")
         shutil.copyfileobj(response, out)
@@ -85,20 +94,19 @@ def parse_signers(certs):
 
 
 def inspect(apk):
-    """The APK's app ID, version code, name and the keys it is signed with. Stops if it isn't signed."""
+    """The APK's app ID, version code and the keys it is signed with. Stops if it isn't signed."""
     certs = subprocess.run([tool("apksigner"), "verify", "--print-certs", apk],
                            check=True, capture_output=True, text=True).stdout
     signers = parse_signers(certs)
     badging = subprocess.run([tool("aapt2"), "dump", "badging", apk],
                              check=True, capture_output=True, text=True).stdout
     package, code = re.search(r"^package: name='([^']+)' versionCode='(\d+)'", badging, re.M).groups()
-    label = re.search(r"^application-label:'(.*)'$", badging, re.M)
-    return package, int(code), label[1] if label else package, signers
+    return package, int(code), signers
 
 
 def check(app, apk):
     """Stop unless this is the right app, signed only by the key we expect. Returns its version code."""
-    package, code, _, signers = inspect(apk)
+    package, code, signers = inspect(apk)
     if signers != {app["signer"]}:
         raise SystemExit(f"{app['id']}: signed by {signers or 'nobody'}, expected {app['signer']}")
     if package != app["id"]:
@@ -106,82 +114,59 @@ def check(app, apk):
     return code
 
 
-def add_public_apps(work):
+def add_apps(work):
     shutil.copytree(HERE / "metadata", work / "metadata")
     for app in json.loads((HERE / "apps.json").read_text()):
         apk = work / "download.apk"
         published = download(app, apk)
         if published is None:
-            print(f"::warning::{app['id']} has no release yet, so it isn't in the store")
+            print(f"::warning::{app['id']} {'needs GHT_SERVER_KEY' if 'server' in app else 'has no release yet'}, so it isn't in the store")
             continue
         code = check(app, apk)
-        target = work / "repo" / f"{app['id']}_{code}.apk"
+        target = work / "repo" / app.get("server", f"{app['id']}_{code}.apk")
         apk.rename(target)
         # fdroidserver uses the file's date as the update's date.
         os.utime(target, (published.timestamp(),) * 2)
         print(f"{app['id']} {code}, published {published:%Y-%m-%d}")
 
 
-def add_private_apps(work, folder):
-    """Add the newest version of each app in the folder. Remembers who signed each one."""
-    known_file = folder / "signers.json"
-    known = json.loads(known_file.read_text()) if known_file.exists() else {}
-    newest = {}
-    for apk in sorted(folder.glob("*.apk")):
-        package, code, name, signers = inspect(apk)
-        if not signers or signers != set(known.setdefault(package, sorted(signers))):
-            raise SystemExit(f"{apk.name}: {package} used to be signed by a different key. Don't trust it.")
-        if package not in newest or code > newest[package][0]:
-            newest[package] = (code, name, apk)
-    if not newest:
-        raise SystemExit(f"There are no .apk files in {folder}")
-    (work / "metadata").mkdir()
-    for package, (code, name, apk) in newest.items():
-        shutil.copy2(apk, work / "repo" / f"{package}_{code}.apk")
-        # JSON is valid YAML, and quotes the name safely.
-        (work / "metadata" / f"{package}.yml").write_text(
-            f"Categories: [Education]\nLicense: Proprietary\nName: {json.dumps(name, ensure_ascii=False)}\n")
-        print(f"{name}: {package} {code}")
-    known_file.write_text(json.dumps(known, indent=2, sort_keys=True) + "\n")
-
-
 def main():
-    args = sys.argv[1:]
-    private = args[:1] == ["--private"]
-    if len(args) != (4 if private else 1):
+    if len(sys.argv) != 2:
         raise SystemExit(__doc__)
-    site = Path(args[-1]).resolve()
+    site = Path(sys.argv[1]).resolve()
     if site.exists() and any(site.iterdir()):
         raise SystemExit(f"{site} isn't empty")
     with tempfile.TemporaryDirectory() as temp:
         work = Path(temp)
         repo = work / "repo"
         repo.mkdir()
-        config = (HERE / "config.yml").read_text()
-        if private:
-            add_private_apps(work, Path(args[1]).resolve())
-            config = re.sub(r"(?m)^repo_url: .*", f"repo_url: {json.dumps(args[2])}", config)
-            config = re.sub(r"(?m)^(repo_name|repo_description): .*", r"\1: GEORGEHALLTUITION private apps", config)
-        else:
-            add_public_apps(work)
-        (work / "config.yml").write_text(config)
+        add_apps(work)
+        shutil.copy(HERE / "config.yml", work)
         shutil.copy(HERE / "icon.png", work)
         shutil.copy(os.environ["GHT_KEYSTORE_FILE"], work / "keystore.p12")
         for secret in ("keystore.p12", "config.yml"):
             (work / secret).chmod(0o600)
 
         subprocess.run(["fdroid", "update", "--pretty", "--use-date-from-apk"], cwd=work, check=True)
+        publish(repo, site)
 
-        if not private:
-            shutil.copytree(HERE / "site", site, dirs_exist_ok=True)
-            shutil.copy(HERE / "icon.png", site)
-        shutil.copytree(repo, site / "fdroid" / "repo")
-        if not private:
-            for store in repo.glob(f"{STORE}_*.apk"):
-                shutil.copy(store, site / "GHTApps.apk")
-            # What tablets/setup-tablet.sh installs besides the store.
-            apps = sorted(p.name for p in repo.glob("*.apk") if not p.name.startswith(f"{STORE}_"))
-            (site / "apps.txt").write_text("".join(f"fdroid/repo/{name}\n" for name in apps))
+
+def publish(repo, site):
+    """Copy everything tablets need to the site, except the APKs that only our own server hands out."""
+    on_server = {app["server"] for app in json.loads((HERE / "apps.json").read_text()) if "server" in app}
+    shutil.copytree(HERE / "site", site, dirs_exist_ok=True)
+    shutil.copy(HERE / "icon.png", site)
+    shutil.copytree(repo, site / "fdroid" / "repo", ignore=lambda *_: on_server)
+    # What tablets/setup-tablet.sh installs besides the store.
+    apps = []
+    for apk in sorted(repo.glob("*.apk")):
+        if apk.name in on_server:
+            apps.append(f"{SERVER}/{apk.name}")
+        elif apk.name.startswith(f"{STORE}_"):
+            shutil.copy(apk, site / "GHTApps.apk")
+        else:
+            apps.append(f"fdroid/repo/{apk.name}")
+    (site / "apps.txt").write_text("".join(f"{app}\n" for app in apps))
 
 
 if __name__ == "__main__":

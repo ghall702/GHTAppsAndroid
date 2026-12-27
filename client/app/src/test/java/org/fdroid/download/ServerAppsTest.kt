@@ -1,0 +1,47 @@
+package org.fdroid.download
+
+import kotlin.test.assertEquals
+import kotlin.test.assertNull
+import org.fdroid.IndexFile
+import org.junit.Test
+
+class ServerAppsTest {
+  private val config = ServerAppsConfig("https://server.example/dl", setOf("secret.apk"))
+  private val public = Mirror("https://public.example/repo")
+
+  private fun request(fileName: String) =
+    DownloadRequest(
+      indexFile =
+        object : IndexFile {
+          override val name = fileName
+          override val sha256: String? = null
+          override val size = 0L
+          override val ipfsCidV1: String? = null
+
+          override fun serialize(): String = error("unused")
+        },
+      mirrors = listOf(public),
+      username = "user",
+      password = "pass",
+      tryFirstMirror = public,
+    )
+
+  @Test
+  fun testServerFileComesOnlyFromServerWithKey() {
+    val result = config.redirect(request("/secret.apk"), "key")
+    assertEquals(
+      "https://server.example/dl/secret.apk",
+      result.mirrors.single().getUrl(result.indexFile.name).toString(),
+    )
+    assertEquals("key", result.bearerToken)
+    assertNull(result.username)
+    assertNull(result.tryFirstMirror)
+  }
+
+  @Test
+  fun testKeyIsNotSentAnywhereElse() {
+    val request = request("/other.apk")
+    assertEquals(request, config.redirect(request, "key"))
+    assertNull(request.bearerToken)
+  }
+}

@@ -17,6 +17,7 @@ constructor(
   private val httpManager: HttpManager,
   private val settingsManager: SettingsManager,
   private val interceptor: DownloadRequestInterceptor,
+  private val serverApps: ServerApps,
 ) : DownloaderFactory() {
   override fun create(
     repo: Repository,
@@ -36,13 +37,15 @@ constructor(
     tryFirst: Mirror?,
   ): Downloader {
     val request =
-      DownloadRequest(
-        indexFile = indexFile,
-        mirrors = mirrors,
-        proxy = settingsManager.proxyConfig,
-        username = repo.username,
-        password = repo.password,
-        tryFirstMirror = tryFirst,
+      serverApps.redirect(
+        DownloadRequest(
+          indexFile = indexFile,
+          mirrors = mirrors,
+          proxy = settingsManager.proxyConfig,
+          username = repo.username,
+          password = repo.password,
+          tryFirstMirror = tryFirst,
+        )
       )
     val v1OrUnknown = repo.formatVersion == null || repo.formatVersion == IndexFormatVersion.ONE
     return if (uri.scheme == SCHEME_FILE) {

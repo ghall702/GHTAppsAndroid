@@ -5,19 +5,28 @@
 #   tablets/setup-tablet.sh            install or update the apps
 #   tablets/setup-tablet.sh --owner    also let the store update apps without anyone tapping Install
 #
+# Add --key-file FILE to include the apps on our own server. The file has a line MEDIAHUB_DL_KEY=...
+# The store on each tablet gets the key too, so it can update them.
+#
 # Read tablets/README.md before using --owner. Needs adb and curl.
 set -euo pipefail
-cd "$(dirname "$0")"
-
 site=${GHT_SITE:-https://ghall702.github.io/GHTAppsAndroid}
 package=com.georgehalltuition.apps
 owner=false
-case "${1:-}" in
-  --owner) owner=true ;;
-  "") ;;
-  *) echo "Unknown option: $1" >&2; exit 2 ;;
-esac
+key=
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --owner) owner=true ;;
+    --key-file)
+      key=$(sed -nE 's/^(export )?MEDIAHUB_DL_KEY=//p' "${2:?--key-file needs a file}" | tr -d "\"'\r")
+      [[ $key =~ ^[A-Za-z0-9._~+/=-]+$ ]] || { echo "No usable MEDIAHUB_DL_KEY in $2" >&2; exit 2; }
+      shift ;;
+    *) echo "Unknown option: $1" >&2; exit 2 ;;
+  esac
+  shift
+done
 
+cd "$(dirname "$0")"
 temp=$(mktemp -d)
 trap 'rm -rf "$temp"' EXIT
 store=$temp/GHTApps.apk
@@ -25,7 +34,17 @@ echo "Downloading the apps"
 curl -fsSL -o "$store" "$site/GHTApps.apk"
 mkdir "$temp/apps"
 curl -fsSL "$site/apps.txt" | while read -r path; do
-  curl -fsSL -o "$temp/apps/$(basename "$path")" "$site/$path"
+  file=$temp/apps/$(basename "$path")
+  case "$path" in
+    https://*)
+      if [ -z "$key" ]; then
+        echo "Skipping $(basename "$path"): it needs --key-file"
+      else
+        # From stdin, so the key doesn't show in the process list. No -L: it must not go elsewhere.
+        printf 'header = "Authorization: Bearer %s"\n' "$key" | curl -fsS -K - -o "$file" "$path"
+      fi ;;
+    *) curl -fsSL -o "$file" "$site/$path" ;;
+  esac
 done
 
 tablets=$(adb devices | awk '$2 == "device" { print $1 }')
@@ -45,6 +64,11 @@ for tablet in $tablets; do
   on shell appops set "$package" REQUEST_INSTALL_PACKAGES allow || failed=1
   # Keeps update checks running when the tablet is idle.
   on shell dumpsys deviceidle whitelist "+$package" >/dev/null || failed=1
+
+  if [ -n "$key" ]; then
+    on shell am broadcast --include-stopped-packages -n "$package/org.fdroid.download.ServerKeyReceiver" --es key "$key" |
+      grep -q 'data="saved"' || { echo "The store didn't accept the key"; failed=1; }
+  fi
 
   for apk in "$temp"/apps/*.apk apks/*.apk; do
     [ -e "$apk" ] || continue

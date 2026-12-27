@@ -1,6 +1,8 @@
 import io
 import json
+import tempfile
 import unittest
+from pathlib import Path
 from unittest import mock
 
 import build_site
@@ -36,11 +38,31 @@ class Signers(unittest.TestCase):
             f"Source Stamp Signer certificate SHA-256 digest: {'b' * 64}\n"))
 
 
+class ServerApps(unittest.TestCase):
+    def test_the_store_knows_which_files_are_on_the_server(self):
+        here = Path(build_site.__file__).parent
+        apps = json.loads((here / "apps.json").read_text())
+        client = json.loads((here.parent / "client/app/src/main/assets/server_apps.json").read_text())
+        self.assertEqual(sorted(client["files"]), sorted(a["server"] for a in apps if "server" in a))
+
+    def test_never_publishes_the_apk(self):
+        with tempfile.TemporaryDirectory() as temp:
+            repo, site = Path(temp, "repo"), Path(temp, "site")
+            repo.mkdir()
+            for name in ("microsoft-authenticator.apk", "a.b_1.apk", "com.georgehalltuition.apps_9.apk"):
+                (repo / name).write_text(name)
+            build_site.publish(repo, site)
+            self.assertEqual({"GHTApps.apk", "a.b_1.apk", "com.georgehalltuition.apps_9.apk"},
+                             {p.name for p in site.rglob("*.apk")})
+            self.assertEqual(f"fdroid/repo/a.b_1.apk\n{build_site.SERVER}/microsoft-authenticator.apk\n",
+                             (site / "apps.txt").read_text())
+
+
 class Check(unittest.TestCase):
     def test_refuses_the_wrong_signer_or_app(self):
         app = {"id": "a.b", "signer": "good"}
-        for apk, ok in [(("a.b", 7, "A", {"good"}), True), (("a.b", 7, "A", {"bad"}), False),
-                        (("a.b", 7, "A", {"good", "bad"}), False), (("x.y", 7, "A", {"good"}), False)]:
+        for apk, ok in [(("a.b", 7, {"good"}), True), (("a.b", 7, {"bad"}), False),
+                        (("a.b", 7, {"good", "bad"}), False), (("x.y", 7, {"good"}), False)]:
             with self.subTest(apk), mock.patch.object(build_site, "inspect", lambda _, a=apk: a):
                 if ok:
                     self.assertEqual(7, build_site.check(app, "x.apk"))

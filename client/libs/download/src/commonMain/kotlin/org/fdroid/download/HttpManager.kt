@@ -21,6 +21,7 @@ import io.ktor.client.request.url
 import io.ktor.client.statement.HttpResponse
 import io.ktor.client.statement.HttpStatement
 import io.ktor.client.statement.bodyAsChannel
+import io.ktor.http.HttpHeaders.AcceptEncoding
 import io.ktor.http.HttpHeaders.ContentType
 import io.ktor.http.HttpHeaders.ETag
 import io.ktor.http.HttpHeaders.LastModified
@@ -119,6 +120,8 @@ constructor(
             basicAuth(request)
             // increase connect timeout if using Tor mirror
             if (mirror.isOnion()) timeout { connectTimeoutMillis = 10_000 }
+            // there's no body, and ktor fails when it tries to decompress that
+            header(AcceptEncoding, "identity")
           }
         }
       } catch (e: ResponseException) {
@@ -177,7 +180,11 @@ constructor(
       // increase connect timeout if using Tor mirror
       if (mirror.isOnion()) timeout { connectTimeoutMillis = 20_000 }
       // add range header if set
-      if (skipFirstBytes > 0) header(Range, "bytes=$skipFirstBytes-")
+      if (skipFirstBytes > 0) {
+        header(Range, "bytes=$skipFirstBytes-")
+        // the range must count bytes of the file, not of its compressed form
+        header(AcceptEncoding, "identity")
+      }
     }
   }
 

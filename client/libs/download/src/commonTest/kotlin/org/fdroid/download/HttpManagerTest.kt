@@ -60,8 +60,12 @@ internal class HttpManagerTest {
 
     mockEngine.requestHistory.forEach { request ->
       assertEquals(userAgent, request.headers[UserAgent])
-      assertEquals("deflate,gzip", request.headers[AcceptEncoding])
     }
+    // HEAD has no body, and ktor fails when it tries to decompress that
+    assertEquals(
+      listOf("identity", "deflate,gzip"),
+      mockEngine.requestHistory.map { it.headers[AcceptEncoding] },
+    )
   }
 
   @Test

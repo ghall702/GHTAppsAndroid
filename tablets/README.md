@@ -4,6 +4,24 @@ Written for whoever does the setup, person or AI agent. It is made for Fire tabl
 
 **Needs Fire OS 7 or newer** (Android 9). George Hall Library needs Android 8, so Fire OS 6 and older can't run it.
 
+## Full setup (one command)
+
+For a brand-new tablet, `provision-tablet.sh` does everything in one go, on every tablet plugged in:
+
+```
+tablets/provision-tablet.sh --key-file <file>
+```
+
+It, per tablet: keeps the Fire keyboard as the input method, disables the Amazon apps listed in `amazon-disable.txt`, installs the **GHT Learn** launcher (from its latest GitHub release) and turns on its lock (accessibility) service, then runs `setup-tablet.sh` for the store, catalogue and key, and finally makes GHT Learn the home screen and opens it.
+
+- First do the one-time tablet prep in **Steps** below (USB debugging + authorise the cable).
+- `--no-store` skips the store/catalogue step; `--no-debloat` skips disabling Amazon apps; `--launcher-apk <file>` uses a local launcher APK instead of downloading one; `--owner` is passed through to `setup-tablet.sh`.
+- After it finishes: **change the parent PIN** (long-press the "Let's Learn!" title → Change parent PIN). The default is a placeholder.
+- The Home button still drops to the stripped-down Fire home — stock Fire OS won't let a non-device-owner app own the Home key.
+- **Signing note:** each launcher build is currently signed with a throwaway key, so updating the launcher over an older, differently-signed build fails; the script falls back to uninstall + reinstall (which resets the PIN). A stable release signing key is the proper fix if the launcher will be updated in the field.
+
+`setup-tablet.sh` below is the store-only step, and is still useful on its own to add or update apps on tablets that are already set up.
+
 ## Steps
 
 1. On the tablet: **Settings → Device Options → About**, tap the serial number seven times, then turn on **USB debugging** in Developer Options.

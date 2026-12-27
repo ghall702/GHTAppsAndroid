@@ -1,0 +1,48 @@
+# Amazon packages to disable on GHT learning tablets (Fire HD 8 2020 "onyx", Fire OS 7.3.3.1).
+# One package per line. Blank lines and lines starting with # are ignored. Anything protected
+# or not present fails harmlessly and is skipped.
+#
+# This set is validated against a fully-configured reference tablet (exactly the packages that
+# `pm disable-user` succeeded on). NEVER add com.amazon.redstone (the Fire keyboard — the only
+# input method) or com.amazon.firelauncher (the only home-screen fallback): disabling either
+# breaks the tablet.
+#
+# The Amazon Appstore (com.amazon.venezia) and the registration/web-search funnel
+# (com.amazon.kindle.otter.oobe) are PROTECTED and cannot be disabled here — the launcher's
+# lock service bounces them at runtime instead.
+
+# Store / reading / office we replace
+com.amazon.kindle                  # Kindle reader
+com.audible.application.kindle     # Audible
+com.kingsoft.office.amz            # WPS Office (preinstalled)
+com.android.email                  # Email
+
+# Browsers (replaced by the GHT Learning Browser)
+com.amazon.cloud9                  # Silk browser
+com.amazon.cloud9.kids             # Silk for Kids
+
+# Media / entertainment
+com.amazon.avod                    # Prime Video
+com.amazon.imdb.tv.mobile.app      # Amazon Freevee / IMDb TV
+com.amazon.bioscope                # IMDb / miniTV
+com.amazon.mp3                     # Amazon Music
+com.amazon.photos                  # Amazon Photos
+com.amazon.ags.app                 # Amazon Games / GameCircle
+
+# Alexa
+com.amazon.dee.app                 # Alexa app
+com.amazon.alexa.multimodal.gemini # Alexa multimodal UI
+
+# Amazon Kids (FreeTime) stack — we use our own launcher instead
+com.amazon.tahoe                   # Amazon Kids / FreeTime
+com.amazon.comms.kids             # Kids messaging
+
+# Shopping / content / nags / search surfaces
+com.amazon.windowshop              # Amazon Shopping
+com.amazon.weather                 # Weather
+com.amazon.webapp                  # Web app shortcuts
+com.amazon.firespotlight           # Home search / spotlight
+com.amazon.kindle.unifiedSearch    # Unified search
+com.amazon.sneakpeek               # Lock-screen content
+com.amazon.hedwig                  # Promotions
+com.amazon.kor.demo                # Retail demo mode

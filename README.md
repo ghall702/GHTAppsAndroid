@@ -64,6 +64,8 @@ python3 -m unittest discover -s marketplace
 
 To bring in a newer F-Droid: `git subtree pull --prefix client https://gitlab.com/fdroid/fdroidclient.git <version> --squash`
 
+Then delete the folders F-Droid keeps in Git LFS (`client/app/src/screenshotTest*Debug` and `client/src/basic/fastlane/metadata/android/en-US/images`), or GitHub refuses the push. They only show F-Droid's own look.
+
 What differs from F-Droid: name, icon and colours; only these repositories, with no way to add others; the access code; and the device owner receiver.
 
 GHT Apps is a modified version of the [F-Droid client](https://gitlab.com/fdroid/fdroidclient), under the [GPL 3.0 or later](client/LICENSE). F-Droid doesn't make, endorse or support it.

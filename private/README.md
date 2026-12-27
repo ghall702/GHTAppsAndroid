@@ -21,6 +21,25 @@ You need a server with Docker, and a (sub)domain pointing at it.
 3. Build the catalogue (below), then `cd private && docker compose up -d`.
 4. Put `https://<host>/fdroid/repo` as the `address` in `client/app/src/main/assets/private_repo.json` and push. The store shows **Private apps** from its next version.
 
+### If the server already runs Caddy
+
+Skip `compose.yml`. Clone this repository on the server, still create `private/.env` (step 2) and build the catalogue, then add this to the Caddyfile and reload:
+
+```
+apps.example.com {
+	handle /fdroid/* {
+		root * /path/to/GHTAppsAndroid/private/www
+		basic_auth {
+			tablet <hash from: caddy hash-password>
+		}
+		header X-Robots-Tag noindex
+		file_server
+	}
+}
+```
+
+Check it: `curl -I https://apps.example.com/fdroid/repo/entry.jar` must say **401**, and **200** with `-u tablet:<code>`. Don't keep a copy of the APKs in any public folder.
+
 Any other web server works too: static files at `/fdroid/repo/`, HTTPS, Basic Auth with the user name `tablet`, and no redirects.
 
 ## Add or update an app
